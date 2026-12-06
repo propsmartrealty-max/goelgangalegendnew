@@ -12,7 +12,7 @@ export interface SiloData {
 export const siloData: Record<string, SiloData> = {
   '3bhk-flats-bavdhan': {
     slug: '3bhk-flats-bavdhan',
-    title: 'Luxury 3 BHK Flats in Bavdhan Pune | Stadium Life at Legend County',
+    title: '3 BHK Flats in Bavdhan Pune | Legend County ₹1.77 Cr*',
     heading: 'Spacious 3 BHK Flats in Bavdhan',
     subheading: 'Live the Iconic Stadium Life near Chandni Chowk',
     description: 'Luxury 3 BHK flats in Bavdhan starting ₹1.77 Cr*. Discover Goel Ganga Legend County, Pune\'s premier 30-acre sports township with 9+ international academies.',
@@ -69,7 +69,7 @@ export const siloData: Record<string, SiloData> = {
   },
   'luxury-projects-bavdhan': {
     slug: 'luxury-projects-bavdhan',
-    title: 'Top Residential Projects in Bavdhan Pune | Goel Ganga Legend County',
+    title: 'Top Luxury Projects in Bavdhan Pune | Legend County',
     heading: 'The Best Project in Bavdhan for Luxury Living',
     subheading: 'Experience the Iconic 30-Acre Sports Township',
     description: 'Goel Ganga Legend County is the top residential project in Bavdhan, Pune. Featuring 9+ international sports academies and luxury 3 & 3.5 BHK homes.',
@@ -183,7 +183,7 @@ export const siloData: Record<string, SiloData> = {
   },
   'michael-phelps-swimming-pune': {
     slug: 'michael-phelps-swimming-pune',
-    title: 'Michael Phelps Swimming Academy in Pune | Legend County Bavdhan',
+    title: 'Michael Phelps Swimming Academy Pune | Legend County',
     heading: 'Train at the Michael Phelps Swimming Academy',
     subheading: 'World-Class Aquatics for All Skill Levels',
     description: 'Looking for professional swimming coaching in Pune? Legend County features the Michael Phelps Swimming Academy with Olympic-grade infrastructure and expert coaching.',
@@ -241,7 +241,7 @@ export const siloData: Record<string, SiloData> = {
   },
   '3.5-bhk-flats-bavdhan': {
     slug: '3.5-bhk-flats-bavdhan',
-    title: 'Luxury 3.5 BHK Flats in Bavdhan Pune | Premium Stadium Life Homes',
+    title: '3.5 BHK Flats in Bavdhan Pune | Legend County ₹2.10 Cr*',
     heading: 'Spacious 3.5 BHK Residences in Bavdhan',
     subheading: 'Elite Living with an Extra Room for Your Ambition',
     description: 'Luxury 3.5 BHK flats in Bavdhan starting ₹2.10 Cr*. Experience high-performance living in Pune\'s premier sports township near Ryan International School.',
@@ -299,7 +299,7 @@ export const siloData: Record<string, SiloData> = {
   },
   'rera-legal-compliance-bavdhan': {
     slug: 'rera-legal-compliance-bavdhan',
-    title: 'RERA & Legal Compliance | Goel Ganga Legend County Bavdhan Pune',
+    title: 'MahaRERA P52100054578 | Goel Ganga Legend County Bavdhan',
     heading: 'Transparent & RERA Compliant Living',
     subheading: 'Secure Your Future with a 100% Legally Clear Project',
     description: 'Verify the legal compliance and RERA status of Goel Ganga Legend County, Bavdhan. RERA No: P52100054578. Sanctioned sports township plans.',
@@ -384,7 +384,7 @@ export const siloData: Record<string, SiloData> = {
   },
   'luxury-real-estate-baner-pashan-link-road': {
     slug: 'luxury-real-estate-baner-pashan-link-road',
-    title: 'Luxury Real Estate in Baner Pashan Link Road Market | Elite Homes',
+    title: 'Baner Pashan Link Road Luxury Flats | Legend County',
     heading: 'High-End Luxury in Baner Pashan Link Road Market',
     subheading: 'Compare BPLR Congestion with Legend County\'s 30-Acre Sports Sanctuary',
     description: 'Explore luxury real estate on Baner Pashan Link Road. Compare high-end prices and congestion with Ganga Legend County\'s premium sports sanctuary.',

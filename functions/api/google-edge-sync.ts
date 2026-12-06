@@ -26,16 +26,15 @@ export const onRequestGet = async (context: {
     });
   }
 
-  const results: Record<string, any> = {
+  const results: Record<string, unknown> = {
     timestamp: new Date().toISOString(),
-    cloudflare_colo: (request as any).cf?.colo || 'BOM',
+    cloudflare_colo: (request as Request & { cf?: { colo?: string } }).cf?.colo || 'BOM',
     google_edge_peering: 'ACTIVE (Direct Interconnect via Equinix/GPX IXP)',
   };
 
   // 1. Ping Google's Official WebSub (PubSubHubbub) Hub
   try {
     const hubUrl = 'https://pubsubhubbub.appspot.com/';
-    const sitemapUrl = 'https://www.goelgangalegend.com/sitemap.xml';
     const feedUrl = 'https://www.goelgangalegend.com/feed.xml';
 
     const params = new URLSearchParams();
@@ -53,20 +52,20 @@ export const onRequestGet = async (context: {
       status: hubRes.status,
       ok: hubRes.ok || hubRes.status === 204
     };
-  } catch (hubErr: any) {
-    results.google_websub_ping = { error: hubErr.message };
+  } catch (hubErr: unknown) {
+    results.google_websub_ping = { error: hubErr instanceof Error ? hubErr.message : String(hubErr) };
   }
 
   // 2. Edge Google DNS Resolution Check (8.8.8.8)
   try {
     const dnsRes = await fetch('https://dns.google/resolve?name=www.goelgangalegend.com&type=A');
-    const dnsData = await dnsRes.json();
+    const dnsData = await dnsRes.json() as { Answer?: unknown[] };
     results.google_public_dns_check = {
       status: 'RESOLVED',
       records: dnsData.Answer || []
     };
-  } catch (dnsErr: any) {
-    results.google_public_dns_check = { error: dnsErr.message };
+  } catch (dnsErr: unknown) {
+    results.google_public_dns_check = { error: dnsErr instanceof Error ? dnsErr.message : String(dnsErr) };
   }
 
   return new Response(JSON.stringify({

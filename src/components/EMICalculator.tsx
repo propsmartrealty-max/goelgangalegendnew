@@ -76,6 +76,7 @@ export default function EMICalculator() {
               </div>
               <input
                 type="range"
+                aria-label="Loan Amount"
                 min="17700000"
                 max="30000000"
                 step="500000"
@@ -97,6 +98,7 @@ export default function EMICalculator() {
               </div>
               <input
                 type="range"
+                aria-label="Loan Tenure in Years"
                 min="15"
                 max="50"
                 step="5"
@@ -121,7 +123,7 @@ export default function EMICalculator() {
                       padding: '0.65rem 0.25rem',
                       borderRadius: 'var(--radius-md)',
                       background: tenureYears === t ? 'var(--accent-gradient-gold)' : 'rgba(255,255,255,0.06)',
-                      color: tenureYears === t ? '#0F172A' : 'var(--text-white)',
+                      color: tenureYears === t ? '#FEF08A' : 'var(--text-white)',
                       border: tenureYears === t ? 'none' : '1px solid rgba(255,255,255,0.1)',
                       fontWeight: 800,
                       fontSize: '0.82rem',
@@ -147,6 +149,7 @@ export default function EMICalculator() {
               </div>
               <input
                 type="range"
+                aria-label="Interest Rate Percentage"
                 min="8.0"
                 max="10.5"
                 step="0.05"
@@ -165,11 +168,11 @@ export default function EMICalculator() {
             style={{ display: 'grid', gap: '1.5rem' }}
           >
             {/* Primary EMI Display */}
-            <div className="glass-card-bold" style={{ padding: '2.5rem', background: 'linear-gradient(135deg, rgba(245, 158, 11, 0.12) 0%, rgba(15, 23, 42, 0.8) 100%)', border: '1px solid rgba(245, 158, 11, 0.4)' }}>
-              <div style={{ fontSize: '0.75rem', fontWeight: 800, color: 'var(--accent-gold-light)', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: '0.5rem' }}>
+            <div className="glass-card-bold" style={{ padding: '2.5rem', background: 'linear-gradient(135deg, #FFFFFF 0%, #FDF8EE 100%)', border: '1px solid rgba(180, 83, 9, 0.35)' }}>
+              <div style={{ fontSize: '0.75rem', fontWeight: 800, color: '#92400E', textTransform: 'uppercase', letterSpacing: '0.1em', marginBottom: '0.5rem' }}>
                 Estimated Monthly EMI
               </div>
-              <div style={{ fontSize: 'clamp(2.4rem, 5vw, 3.2rem)', fontWeight: 900, color: '#FCD34D', fontFamily: 'var(--font-display)', lineHeight: 1.1 }}>
+              <div style={{ fontSize: 'clamp(2.4rem, 5vw, 3.2rem)', fontWeight: 900, color: '#B45309', fontFamily: 'var(--font-display)', lineHeight: 1.1 }}>
                 ₹{monthlyEMI.toLocaleString('en-IN')}<span style={{ fontSize: '1rem', fontWeight: 600, color: 'var(--text-white-muted)' }}>/mo</span>
               </div>
 

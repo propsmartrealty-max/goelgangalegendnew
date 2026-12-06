@@ -35,7 +35,7 @@ export const onRequestGet = async (context: {
   if (env.MEDIA_BUCKET) {
     try {
       const rangeHeader = request.headers.get('Range');
-      let options: any = undefined;
+      let options: { range?: { offset: number; length?: number } } | undefined = undefined;
 
       if (rangeHeader) {
         // Parse simple range header

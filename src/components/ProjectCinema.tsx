@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import { motion, AnimatePresence } from 'framer-motion';
-import { Play, X, ShieldCheck } from 'lucide-react';
+import { motion } from 'framer-motion';
+import { Play, ShieldCheck } from 'lucide-react';
 
 export default function ProjectCinema() {
   const [isPlaying, setIsPlaying] = useState(false);

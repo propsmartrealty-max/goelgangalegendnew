@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Calendar, Clock, Car, ShieldCheck, CheckCircle2, Sparkles, Send } from 'lucide-react';
+import { Calendar, Clock, Car, ShieldCheck, CheckCircle2, Send } from 'lucide-react';
 import { vaultSave, getUtmParams, dispatchLead } from './ConversionEngine';
 
 export default function SiteVisitBooking() {
@@ -106,7 +106,7 @@ export default function SiteVisitBooking() {
                         padding: '1rem',
                         borderRadius: 'var(--radius-md)',
                         background: formData.date === d.label ? 'var(--accent-gradient-gold)' : 'rgba(255,255,255,0.04)',
-                        color: formData.date === d.label ? '#0F172A' : 'var(--text-white)',
+                        color: formData.date === d.label ? '#FEF08A' : 'var(--text-white)',
                         border: formData.date === d.label ? 'none' : '1px solid rgba(255,255,255,0.1)',
                         textAlign: 'left',
                         cursor: 'pointer',
@@ -164,6 +164,7 @@ export default function SiteVisitBooking() {
                   <label style={{ display: 'flex', alignItems: 'center', cursor: 'pointer', gap: '0.5rem' }}>
                     <input
                       type="checkbox"
+                      aria-label="Request Complimentary Chauffeur Pickup"
                       checked={formData.cabRequired}
                       onChange={(e) => setFormData({ ...formData, cabRequired: e.target.checked })}
                       style={{ width: '18px', height: '18px', accentColor: 'var(--accent-gold)', cursor: 'pointer' }}
@@ -177,6 +178,7 @@ export default function SiteVisitBooking() {
                     <label style={{ display: 'block', fontSize: '0.72rem', fontWeight: 700, color: 'var(--accent-gold-light)', textTransform: 'uppercase', marginBottom: '0.5rem' }}>Pickup Neighborhood / Locality</label>
                     <input
                       type="text"
+                      aria-label="Pickup Neighborhood or Locality"
                       value={formData.pickupLocation}
                       onChange={(e) => setFormData({ ...formData, pickupLocation: e.target.value })}
                       placeholder="e.g. Kothrud, Baner, Aundh, Hinjewadi, Viman Nagar..."
@@ -200,6 +202,7 @@ export default function SiteVisitBooking() {
                   <label style={{ display: 'block', fontSize: '0.72rem', fontWeight: 700, color: 'var(--accent-gold)', textTransform: 'uppercase', marginBottom: '0.5rem' }}>Your Name *</label>
                   <input
                     type="text"
+                    aria-label="Your Name"
                     required
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
@@ -219,6 +222,7 @@ export default function SiteVisitBooking() {
                   <label style={{ display: 'block', fontSize: '0.72rem', fontWeight: 700, color: 'var(--accent-gold)', textTransform: 'uppercase', marginBottom: '0.5rem' }}>Phone Number (WhatsApp) *</label>
                   <input
                     type="tel"
+                    aria-label="Phone Number"
                     required
                     value={formData.phone}
                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
@@ -237,6 +241,7 @@ export default function SiteVisitBooking() {
                 <div>
                   <label style={{ display: 'block', fontSize: '0.72rem', fontWeight: 700, color: 'var(--accent-gold)', textTransform: 'uppercase', marginBottom: '0.5rem' }}>Unit Interest</label>
                   <select
+                    aria-label="Unit Interest"
                     value={formData.unitType}
                     onChange={(e) => setFormData({ ...formData, unitType: e.target.value })}
                     style={{

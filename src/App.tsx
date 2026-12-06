@@ -1,47 +1,55 @@
-import { useEffect } from 'react';
+import { useEffect, lazy, Suspense } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import SmoothScroll from './components/SmoothScroll';
-import PageLoader from './components/PageLoader';
 import ScrollProgress from './components/ScrollProgress';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Trust from './components/Trust';
-import Overview from './components/Overview';
-import About from './components/About';
-import Amenities from './components/Amenities';
-import LivingBlueprintLongevity from './components/LivingBlueprintLongevity';
-import SportsAcademies from './components/SportsAcademies';
-import Gallery from './components/Gallery';
-import MasterLayout from './components/MasterLayout';
-import FloorPlans from './components/FloorPlans';
-import ROIHub from './components/ROIHub';
-import Location from './components/Location';
-import InfrastructureTracker from './components/InfrastructureTracker';
-import Testimonials from './components/Testimonials';
-import Developer from './components/Developer';
-import ProjectMonograph from './components/ProjectMonograph';
-import BlogSection from './components/BlogSection';
-import Contact from './components/Contact';
-import Footer from './components/Footer';
-import StickyCTA from './components/StickyCTA';
-import EnquiryModal from './components/EnquiryModal';
-import ConstructionTracker from './components/ConstructionTracker';
-import Specifications from './components/Specifications';
-import ProjectCinema from './components/ProjectCinema';
-import ComparisonMatrix from './components/ComparisonMatrix';
-import EMICalculator from './components/EMICalculator';
-import OnRoadPriceCalculator from './components/OnRoadPriceCalculator';
-import ArchitecturalSpecs from './components/ArchitecturalSpecs';
-import SiteVisitBooking from './components/SiteVisitBooking';
-import DownloadCenter from './components/DownloadCenter';
 import ErrorBoundary from './components/ErrorBoundary';
-import { SocialProofToast, ExitIntent, TimedCTA } from './components/ConversionEngine';
-import SiloPage from './pages/SiloPage';
-import ArticlePage from './pages/ArticlePage';
-import NotFound from './pages/NotFound';
-import AIChatConcierge from './components/AIChatConcierge';
 import SEO from './components/SEO';
+
+const Overview = lazy(() => import('./components/Overview'));
+const About = lazy(() => import('./components/About'));
+const Amenities = lazy(() => import('./components/Amenities'));
+const LivingBlueprintLongevity = lazy(() => import('./components/LivingBlueprintLongevity'));
+const SportsAcademies = lazy(() => import('./components/SportsAcademies'));
+const Gallery = lazy(() => import('./components/Gallery'));
+const MasterLayout = lazy(() => import('./components/MasterLayout'));
+const FloorPlans = lazy(() => import('./components/FloorPlans'));
+const ROIHub = lazy(() => import('./components/ROIHub'));
+const Location = lazy(() => import('./components/Location'));
+const InfrastructureTracker = lazy(() => import('./components/InfrastructureTracker'));
+const Testimonials = lazy(() => import('./components/Testimonials'));
+const Developer = lazy(() => import('./components/Developer'));
+const ProjectMonograph = lazy(() => import('./components/ProjectMonograph'));
+const BlogSection = lazy(() => import('./components/BlogSection'));
+const Contact = lazy(() => import('./components/Contact'));
+const Footer = lazy(() => import('./components/Footer'));
+const StickyCTA = lazy(() => import('./components/StickyCTA'));
+const EnquiryModal = lazy(() => import('./components/EnquiryModal'));
+const ConstructionTracker = lazy(() => import('./components/ConstructionTracker'));
+const Specifications = lazy(() => import('./components/Specifications'));
+const ProjectCinema = lazy(() => import('./components/ProjectCinema'));
+const ComparisonMatrix = lazy(() => import('./components/ComparisonMatrix'));
+const EMICalculator = lazy(() => import('./components/EMICalculator'));
+const OnRoadPriceCalculator = lazy(() => import('./components/OnRoadPriceCalculator'));
+const ArchitecturalSpecs = lazy(() => import('./components/ArchitecturalSpecs'));
+const SiteVisitBooking = lazy(() => import('./components/SiteVisitBooking'));
+const DownloadCenter = lazy(() => import('./components/DownloadCenter'));
+const SiloPage = lazy(() => import('./pages/SiloPage'));
+const ArticlePage = lazy(() => import('./pages/ArticlePage'));
+const NotFound = lazy(() => import('./pages/NotFound'));
+const AIChatConcierge = lazy(() => import('./components/AIChatConcierge'));
+const SocialProofToast = lazy(() => import('./components/ConversionEngine').then(m => ({ default: m.SocialProofToast })));
+const ExitIntent = lazy(() => import('./components/ConversionEngine').then(m => ({ default: m.ExitIntent })));
+const TimedCTA = lazy(() => import('./components/ConversionEngine').then(m => ({ default: m.TimedCTA })));
+
+type WindowWithLenis = Window & {
+  lenis?: {
+    scrollTo: (target: Element | number, opts?: { offset?: number; immediate?: boolean }) => void;
+  };
+};
 
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
@@ -50,7 +58,7 @@ function ScrollToTop() {
       const el = document.querySelector(hash);
       if (el) {
         const timer = setTimeout(() => {
-          const lenis = (window as any).lenis;
+          const lenis = (window as WindowWithLenis).lenis;
           if (lenis) {
             lenis.scrollTo(el, { offset: -80, immediate: false });
           } else {
@@ -60,7 +68,7 @@ function ScrollToTop() {
         return () => clearTimeout(timer);
       }
     } else {
-      const lenis = (window as any).lenis;
+      const lenis = (window as WindowWithLenis).lenis;
       if (lenis) {
         lenis.scrollTo(0, { immediate: true });
       } else {
@@ -97,38 +105,41 @@ const homepageFAQs = [
 const Home = () => (
   <>
     <SEO 
-      title="Goel Ganga Legend County Bavdhan | Luxury 3 & 3.5 BHK Flats in Bavdhan & West Pune"
-      description="Discover Pune's premier 30-acre sports-first township. Luxury 3 & 3.5 BHK residences starting ₹1.77 Cr* in Bavdhan and West Pune with 9+ international sports academies."
+      title="Goel Ganga Legend County Bavdhan | 3 & 3.5 BHK ₹1.77 Cr*"
+      description="4.9★ Rated 30-acre sports township in Bavdhan, Pune. Luxury 3 & 3.5 BHK from ₹1.77 Cr* with Michael Phelps Swimming & Dhoni's Tagda Raho. MahaRERA P52100054578."
       keywords="Goel Ganga Legend County Bavdhan, Goel Ganga Legend County, Luxury Flats Bavdhan, 3 BHK Pune, Sports Township Pune, Stadium Life Bavdhan"
+      canonical="/"
       faq={homepageFAQs}
     />
     <Hero />
     <Trust />
-    <Overview />
-    <About />
-    <Amenities />
-    <LivingBlueprintLongevity />
-    <SportsAcademies />
-    <Gallery />
-    <ProjectCinema />
-    <MasterLayout />
-    <FloorPlans />
-    <ArchitecturalSpecs />
-    <Specifications />
-    <ComparisonMatrix />
-    <ROIHub />
-    <EMICalculator />
-    <OnRoadPriceCalculator />
-    <Location />
-    <InfrastructureTracker />
-    <ConstructionTracker />
-    <Testimonials />
-    <SiteVisitBooking />
-    <ProjectMonograph />
-    <DownloadCenter />
-    <BlogSection />
-    <Developer />
-    <Contact />
+    <Suspense fallback={null}>
+      <Overview />
+      <About />
+      <Amenities />
+      <LivingBlueprintLongevity />
+      <SportsAcademies />
+      <Gallery />
+      <ProjectCinema />
+      <MasterLayout />
+      <FloorPlans />
+      <ArchitecturalSpecs />
+      <Specifications />
+      <ComparisonMatrix />
+      <ROIHub />
+      <EMICalculator />
+      <OnRoadPriceCalculator />
+      <Location />
+      <InfrastructureTracker />
+      <ConstructionTracker />
+      <Testimonials />
+      <SiteVisitBooking />
+      <ProjectMonograph />
+      <DownloadCenter />
+      <BlogSection />
+      <Developer />
+      <Contact />
+    </Suspense>
   </>
 );
 
@@ -139,27 +150,30 @@ function App() {
         <Router>
           <ScrollToTop />
           <SmoothScroll>
-            <PageLoader />
             <ScrollProgress />
             <div className="grain" />
             <Navbar />
             <main>
-              <Routes>
-                <Route path="/" element={<Home />} />
-                <Route path="/insights/:slug" element={<ArticlePage />} />
-                <Route path="/:slug" element={<SiloPage />} />
-                <Route path="*" element={<NotFound />} />
-              </Routes>
+              <Suspense fallback={<div style={{ minHeight: '100vh' }} />}>
+                <Routes>
+                  <Route path="/" element={<Home />} />
+                  <Route path="/insights/:slug" element={<ArticlePage />} />
+                  <Route path="/:slug" element={<SiloPage />} />
+                  <Route path="*" element={<NotFound />} />
+                </Routes>
+              </Suspense>
             </main>
-            <Footer />
+            <Suspense fallback={null}>
+              <Footer />
 
-            {/* Conversion Layer */}
-            <StickyCTA />
-            <EnquiryModal />
-            <SocialProofToast />
-            <ExitIntent />
-            <TimedCTA />
-            <AIChatConcierge />
+              {/* Conversion Layer */}
+              <StickyCTA />
+              <EnquiryModal />
+              <SocialProofToast />
+              <ExitIntent />
+              <TimedCTA />
+              <AIChatConcierge />
+            </Suspense>
           </SmoothScroll>
         </Router>
       </HelmetProvider>

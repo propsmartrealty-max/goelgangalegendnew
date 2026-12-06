@@ -8,12 +8,17 @@ interface SEOProps {
   image?: string;
   faq?: { question: string; answer: string }[];
   robots?: string;
+  type?: 'website' | 'article';
 }
 
-export default function SEO({ title, description, keywords, canonical, image, faq, robots }: SEOProps) {
-  const siteUrl = 'https://goelgangalegend.com';
-  const fullCanonical = canonical ? `${siteUrl}${canonical}` : siteUrl;
-  const ogImage = image || `${siteUrl}/hero-aerial.webp`;
+export default function SEO({ title, description, keywords, canonical, image, faq, robots, type = 'website' }: SEOProps) {
+  const siteUrl = 'https://www.goelgangalegend.com';
+  const fullCanonical = canonical && canonical !== '/' ? `${siteUrl}${canonical}` : `${siteUrl}/`;
+  const ogImage = image
+    ? image.startsWith('http')
+      ? image
+      : `${siteUrl}${image.startsWith('/') ? '' : '/'}${image}`
+    : `${siteUrl}/hero-aerial.webp`;
 
   const reviewsData = [
     {
@@ -560,7 +565,7 @@ export default function SEO({ title, description, keywords, canonical, image, fa
 
   // Consolidate all schemas into a single semantic @graph definition for deepest web data integration
   const getConsolidatedSchema = () => {
-    const graph: any[] = [];
+    const graph: Record<string, unknown>[] = [];
 
     if (breadcrumbsSchema) graph.push(breadcrumbsSchema);
     if (productSchema) graph.push(productSchema);
@@ -597,7 +602,8 @@ export default function SEO({ title, description, keywords, canonical, image, fa
 
     // Remove separate @context properties from individual nodes to conform with the single parent @context
     const cleanedGraph = graph.map(node => {
-      const { "@context": context, ...rest } = node;
+      const rest = { ...node };
+      delete rest["@context"];
       return rest;
     });
 
@@ -624,9 +630,9 @@ export default function SEO({ title, description, keywords, canonical, image, fa
       <meta property="og:description" content={description} />
       <meta property="og:image" content={ogImage} />
       <meta property="og:url" content={fullCanonical} />
-      <meta property="og:type" content="website" />
+      <meta property="og:type" content={type} />
       <meta property="og:site_name" content="Goel Ganga Legend County" />
-      <meta property="og:locale" content="en_US" />
+      <meta property="og:locale" content="en_IN" />
 
       {/* Twitter Card */}
       <meta name="twitter:card" content="summary_large_image" />

@@ -7,6 +7,7 @@ import { injectInternalLinks } from '../utils/seoLinker';
 
 interface Article {
   title: string;
+  seoTitle?: string;
   description: string;
   author: string;
   date: string;
@@ -395,6 +396,7 @@ By living in <strong>Goel Ganga Bavdhan</strong> or investing in <strong>Goel Ga
   },
   'baner-pashan-link-road-real-estate-guide': {
     title: 'Baner Pashan Link Road Market: The Ultimate Luxury Residential Guide for Pune West',
+    seoTitle: 'Baner Pashan Link Road Luxury Flats Guide [2026]',
     description: 'A deep-dive analysis of the Baner Pashan Link Road market, property rates, congestion index, and why luxury buyers are shifting to nearby premium townships.',
     author: 'Goel Ganga Research Team',
     date: 'June 03, 2026',
@@ -474,6 +476,7 @@ These limitations have forced sophisticated homebuyers to look for alternate pre
   },
   'pune-luxury-real-estate-demographics-2026': {
     title: 'Under-40 Homebuyers: Tech Wealth Reshaping Pune Luxury Real Estate',
+    seoTitle: 'Under-40 Tech Wealth & Pune Luxury Real Estate [2026]',
     description: 'An analysis of why tech-savvy professionals under 40 represent 55% of Pune\'s luxury real estate sales, and how they prioritize wellness-first sports townships.',
     author: 'Goel Ganga Research Team',
     date: 'June 03, 2026',
@@ -545,6 +548,7 @@ This demographic shift has created a high-value asset class: the sports-integrat
   },
   'pune-metro-line-3-bavdhan-connector': {
     title: 'Pune Metro Line 3: Hinjewadi-Shivajinagar Metro Progress & Bavdhan Connectivity',
+    seoTitle: 'Pune Metro Line 3 & Bavdhan Connectivity [2026 Update]',
     description: 'Track the progress of Pune Metro Line 3 (Hinjewadi-Shivajinagar) and how the planned connector and feeder services benefit Goel Ganga Legend County Bavdhan residents.',
     author: 'Goel Ganga Research Team',
     date: 'June 03, 2026',
@@ -611,6 +615,7 @@ This demographic shift has created a high-value asset class: the sports-integrat
   },
   'post-chandni-chowk-traffic-index-bavdhan': {
     title: 'Post-Chandni Chowk Traffic Index: Commute Times to Baner & Kothrud in 2026',
+    seoTitle: 'Chandni Chowk Traffic Index: Bavdhan Commute [2026]',
     description: 'An analysis of traffic index patterns, travel times, and connectivity benefits in Bavdhan following the multi-level Chandni Chowk flyover completion.',
     author: 'Goel Ganga Research Team',
     date: 'June 03, 2026',
@@ -677,6 +682,7 @@ This demographic shift has created a high-value asset class: the sports-integrat
   },
   'top-international-schools-pune-west-bavdhan': {
     title: 'Top International Schools in Pune West: Family Relocation Guide to Bavdhan',
+    seoTitle: 'Top International Schools Near Bavdhan, Pune [2026]',
     description: 'A comprehensive directory of top schools, universities, and healthcare facilities near Bavdhan, Pune West, for families planning to relocate.',
     author: 'Goel Ganga Research Team',
     date: 'June 03, 2026',
@@ -762,6 +768,7 @@ The presence of local pharmacies, diagnostic centers, and clinics ensures that d
   },
   'bavdhan-to-hinjewadi-it-park-commute-guide': {
     title: 'Bavdhan to Hinjewadi IT Park Commute Guide: Best Housing for IT Professionals',
+    seoTitle: 'Bavdhan to Hinjewadi IT Park Commute & Flats [2026]',
     description: 'A comprehensive connectivity and commute analysis between Bavdhan and Hinjewadi IT Park for software engineers, tech managers, and real estate investors in 2026.',
     author: 'Goel Ganga Research Team',
     date: 'June 4, 2026',
@@ -848,6 +855,7 @@ The presence of local pharmacies, diagnostic centers, and clinics ensures that d
   },
   'the-7-pillars-of-longevian-architecture-pune': {
     title: 'The 7 Pillars of Longevian Architecture: How The Living Blueprint™ Adds 15+ Years to Life in Pune',
+    seoTitle: '7 Pillars of Longevian Architecture | Legend County Pune',
     description: 'Discover India\'s First Longevity District at Ganga Legend County Bavdhan. An architectural deep-dive into PM2.5 filtration, structured alkaline water, circadian lighting, and cold plunge cryotherapy.',
     author: 'Goel Ganga Longevity Research Institute',
     date: 'June 12, 2026',
@@ -913,6 +921,7 @@ The presence of local pharmacies, diagnostic centers, and clinics ensures that d
   },
   'michael-phelps-swimming-academy-pune-bavdhan': {
     title: 'Michael Phelps Swimming Academy Bavdhan Pune: Olympic Infrastructure Inside Ganga Legend County',
+    seoTitle: 'Michael Phelps Swimming Academy Bavdhan | Legend County',
     description: 'Explore the international-standard swimming facility at Ganga Legend County Bavdhan. Learn about the Michael Phelps curriculum, coaching batches, heated pools, and family amenities.',
     author: 'Sports Infrastructure Cell',
     date: 'June 18, 2026',
@@ -934,14 +943,15 @@ The presence of local pharmacies, diagnostic centers, and clinics ensures that d
   <li><strong>Underwater Stroke Analysis Cameras:</strong> Certified coaches utilize digital playback telemetry to correct body positioning, kick tempo, and streamline efficiency in real time.</li>
 </ul>
 
-<h2>Synergy with Dhoni\'s Tagda Raho & South United Football Academy</h2>
-<p>The swimming academy operates synergistically with the township\'s other elite training centers. Swimmers cross-train at MS Dhoni\'s Tagda Raho functional movement facility to build core stability, shoulder mobility, and rotational power using traditional Indian mudgars. Meanwhile, the South United Football Academy provides comprehensive cardiovascular conditioning on full-sized FIFA-grade turf pitches. For families evaluating <strong>Luxury Homes for Sale Bavdhan</strong> or searching for a spacious <strong>3.5 BHK in Bavdhan</strong>, this integrated sports ecosystem represents a transformative environment for the next generation of athletes.</p>
+<h2>Synergy with Dhoni's Tagda Raho & South United Football Academy</h2>
+<p>The swimming academy operates synergistically with the township's other elite training centers. Swimmers cross-train at MS Dhoni's Tagda Raho functional movement facility to build core stability, shoulder mobility, and rotational power using traditional Indian mudgars. Meanwhile, the South United Football Academy provides comprehensive cardiovascular conditioning on full-sized FIFA-grade turf pitches. For families evaluating <strong>Luxury Homes for Sale Bavdhan</strong> or searching for a spacious <strong>3.5 BHK in Bavdhan</strong>, this integrated sports ecosystem represents a transformative environment for the next generation of athletes.</p>
 
 <h2>MahaRERA Registration & Project Security</h2>
 <p>Goel Ganga Legend County is fully approved under MahaRERA registration number <strong>P52100054578</strong>. Every sports academy, open stadium, and residential tower is part of the legally sanctioned township layout, guaranteeing legal certainty and scheduled delivery.</p>`
   },
   'bavdhan-vs-baner-vs-kothrud-real-estate-comparison': {
     title: 'Bavdhan vs. Baner vs. Kothrud: Which West Pune Suburb Offers the Highest ROI & Liveability in 2026?',
+    seoTitle: 'Bavdhan vs Baner vs Kothrud: Best ROI Suburb [2026]',
     description: 'A data-driven comparative analysis of property prices, rental yields, green cover, and infrastructure across Bavdhan, Baner, and Kothrud in West Pune.',
     author: 'Goel Ganga Research Team',
     date: 'June 24, 2026',
@@ -1006,6 +1016,7 @@ The presence of local pharmacies, diagnostic centers, and clinics ensures that d
   },
   'maharera-legal-due-diligence-p52100054578': {
     title: 'MahaRERA Legal Due Diligence: Verification Guide for Goel Ganga Legend County (P52100054578)',
+    seoTitle: 'MahaRERA P52100054578 Verification | Legend County Pune',
     description: 'Complete legal due diligence factsheet for Goel Ganga Legend County Bavdhan. Learn how to verify MahaRERA registration P52100054578, sanctioned plans, title deeds, and escrow compliance.',
     author: 'Legal & Regulatory Compliance Desk',
     date: 'June 29, 2026',
@@ -1013,7 +1024,7 @@ The presence of local pharmacies, diagnostic centers, and clinics ensures that d
     readTime: '8 min read',
     category: 'Legal & Due Diligence',
     image: '/hero-aerial.webp',
-    content: `<p class="lead">Transparency and regulatory compliance are the cornerstones of safe real estate investment. At Goel Ganga Legend County Bavdhan, every tower, common facility, and infrastructure amenity is fully registered and legally documented under Maharashtra Real Estate Regulatory Authority registration number P52100054578. Here is your step-by-step verification guide.</p>
+    content: `<p class="lead">Transparency and regulatory compliance are the cornerstones of safe luxury real estate investment in Pune. At Goel Ganga Legend County Bavdhan, every luxury tower, common facility, and sports infrastructure amenity in this Pune West township is fully registered and legally documented under Maharashtra Real Estate Regulatory Authority registration number P52100054578. Here is your step-by-step verification guide.</p>
 
 <h2>How to Verify MahaRERA Registration P52100054578 Online</h2>
 <p>Homebuyers and legal advisors can verify all project filings directly on the official Maharashtra Government MahaRERA portal by following these steps:</p>
@@ -1062,36 +1073,40 @@ export default function ArticlePage() {
     "@type": "Article",
     "mainEntityOfPage": {
       "@type": "WebPage",
-      "@id": `https://goelgangalegend.com/insights/${slug}`
+      "@id": `https://www.goelgangalegend.com/insights/${slug}`
     },
     "headline": article.title,
+    "description": article.description,
     "image": [
-      "https://goelgangalegend.com" + article.image
+      `https://www.goelgangalegend.com${article.image}`
     ],
     "datePublished": article.publishIsoDate,
     "dateModified": article.publishIsoDate,
     "author": [{
         "@type": "Organization",
         "name": article.author,
-        "url": "https://goelgangalegend.com"
+        "url": "https://www.goelgangalegend.com"
     }],
     "publisher": {
       "@type": "Organization",
       "name": "Goel Ganga Developments",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://goelgangalegend.com/logo.webp"
+        "url": "https://www.goelgangalegend.com/logo.webp"
       }
     }
   };
 
+  const seoTitle = article.seoTitle || (article.title.length > 52 ? article.title : `${article.title} | GGLC`);
+
   return (
     <>
       <SEO 
-        title={`${article.title} | Legend County Insights`}
+        title={seoTitle}
         description={article.description}
         canonical={`/insights/${slug}`}
         image={article.image}
+        type="article"
       />
       <script type="application/ld+json">{JSON.stringify(articleSchema)}</script>
 
@@ -1182,7 +1197,7 @@ export default function ArticlePage() {
               font-size: 2rem;
               margin-top: 3rem;
               margin-bottom: 1.5rem;
-              color: #fff;
+              color: var(--text-white);
             }
             .article-content p {
               margin-bottom: 1.5rem;
@@ -1190,7 +1205,7 @@ export default function ArticlePage() {
             }
             .article-content .lead {
               font-size: 1.25rem;
-              color: #fff;
+              color: var(--text-white);
               font-weight: 500;
               margin-bottom: 2.5rem;
             }

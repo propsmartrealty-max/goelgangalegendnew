@@ -33,7 +33,7 @@ export default function Footer() {
     }
     const el = document.querySelector(href);
     if (el) {
-      const lenis = (window as any).lenis;
+      const lenis = (window as Window & { lenis?: { scrollTo: (el: Element, opts?: { offset?: number }) => void } }).lenis;
       if (lenis) {
         lenis.scrollTo(el, { offset: -80 });
       } else {

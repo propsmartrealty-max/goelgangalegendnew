@@ -26,7 +26,7 @@ export default function Navbar() {
   }, []);
 
   useEffect(() => {
-    const lenis = (window as any).lenis;
+    const lenis = (window as Window & { lenis?: { stop: () => void; start: () => void; scrollTo: (el: Element, opts?: { offset?: number }) => void } }).lenis;
     if (mobileOpen) {
       lenis?.stop();
       document.body.style.overflow = 'hidden';
@@ -48,7 +48,7 @@ export default function Navbar() {
     }
     const el = document.querySelector(href);
     if (el) {
-      const lenis = (window as any).lenis;
+      const lenis = (window as Window & { lenis?: { stop: () => void; start: () => void; scrollTo: (el: Element, opts?: { offset?: number }) => void } }).lenis;
       if (lenis) {
         lenis.scrollTo(el, { offset: -80 });
       } else {
@@ -82,14 +82,14 @@ export default function Navbar() {
             justifyContent: 'space-between',
             padding: scrolled ? '0.6rem 2rem' : '0.85rem 2.25rem',
             background: scrolled
-              ? 'rgba(6, 8, 13, 0.88)'
-              : 'rgba(11, 15, 23, 0.65)',
-            backdropFilter: 'blur(28px)',
-            WebkitBackdropFilter: 'blur(28px)',
+              ? 'rgba(255, 253, 249, 0.95)'
+              : 'rgba(251, 248, 243, 0.88)',
+            backdropFilter: 'blur(24px)',
+            WebkitBackdropFilter: 'blur(24px)',
             borderRadius: 'var(--radius-pill)',
-            border: `1px solid ${scrolled ? 'rgba(245, 158, 11, 0.35)' : 'rgba(255, 255, 255, 0.12)'}`,
+            border: `1px solid ${scrolled ? 'rgba(180, 83, 9, 0.35)' : 'rgba(15, 23, 42, 0.12)'}`,
             transition: 'all 0.4s cubic-bezier(0.16, 1, 0.3, 1)',
-            boxShadow: scrolled ? '0 12px 40px rgba(0, 0, 0, 0.6), 0 0 24px rgba(245, 158, 11, 0.1)' : '0 4px 20px rgba(0, 0, 0, 0.3)',
+            boxShadow: scrolled ? '0 12px 36px rgba(72, 52, 24, 0.14)' : '0 6px 20px rgba(72, 52, 24, 0.08)',
           }}
         >
           {/* Left - Brand (Equalized Flex) */}

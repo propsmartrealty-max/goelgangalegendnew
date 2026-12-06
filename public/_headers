@@ -78,10 +78,20 @@
 /llms.txt
   Cache-Control: public, max-age=86400
   Content-Type: text/plain; charset=utf-8
+  X-Robots-Tag: all
+
+/llms-full.txt
+  Cache-Control: public, max-age=86400
+  Content-Type: text/plain; charset=utf-8
+  X-Robots-Tag: all
 
 /.well-known/security.txt
   Cache-Control: public, max-age=86400
   Content-Type: text/plain; charset=utf-8
+
+/.well-known/ard.json
+  Cache-Control: public, max-age=86400
+  Content-Type: application/json; charset=utf-8
 
 # Offline Service Worker
 /sw.js

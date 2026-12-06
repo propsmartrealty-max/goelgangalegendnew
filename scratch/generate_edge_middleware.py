@@ -182,6 +182,7 @@ def generate_middleware():
             "canonical": f"{site_url}/{slug}",
             "image": img,
             "type": "website",
+            "faqs": [{"q": item["name"], "a": item["acceptedAnswer"]["text"]} for item in faq_list[:4]],
             "schema": json.dumps(schema_json)
         }
 
@@ -200,12 +201,19 @@ def generate_middleware():
         end_idx = next_match.start() if next_match else article_content.find("export default function ArticlePage")
         block_text = article_content[start_idx:end_idx]
 
+        seo_title_m = re.search(r'seoTitle:\s*[\'"]((?:[^\'\"\\]|\\.)*)[\'"]', block_text)
         title_m = re.search(r'title:\s*[\'"]((?:[^\'\"\\]|\\.)*)[\'"]', block_text)
         desc_m = re.search(r'description:\s*[\'"]((?:[^\'\"\\]|\\.)*)[\'"]', block_text)
         img_m = re.search(r'image:\s*[\'"]((?:[^\'\"\\]|\\.)*)[\'"]', block_text)
         date_m = re.search(r'publishIsoDate:\s*[\'"]((?:[^\'\"\\]|\\.)*)[\'"]', block_text)
 
-        title = (title_m.group(1).replace("\\'", "'") if title_m else "") + " | Legend County Insights"
+        raw_title = title_m.group(1).replace("\\'", "'") if title_m else ""
+        if seo_title_m:
+            title = seo_title_m.group(1).replace("\\'", "'")
+        elif len(raw_title) <= 52:
+            title = f"{raw_title} | GGLC"
+        else:
+            title = raw_title
         description = desc_m.group(1).replace("\\'", "'") if desc_m else ""
         img_rel = img_m.group(1) if img_m else "/hero-aerial.webp"
         img = f"{site_url}{img_rel}" if img_rel.startswith("/") else f"{site_url}/{img_rel}"
@@ -262,6 +270,93 @@ def generate_middleware():
             "schema": json.dumps(article_schema)
         }
 
+    # 2b. Homepage ("/") AI Overview & Knowledge Graph Schema
+    home_faqs = [
+        {"q": "What is Goel Ganga Legend County Bavdhan?", "a": "Goel Ganga Legend County is a 30-acre integrated sports-first residential township in Bavdhan, Pune (MahaRERA P52100054578) featuring 12.5 acres of sports infrastructure and 9+ international sports academies."},
+        {"q": "What is the price of 3 BHK and 3.5 BHK flats in Goel Ganga Legend County?", "a": "Luxury 3 BHK flats (1124 sq. ft. carpet) start at ₹1.77 Cr* and 3.5 BHK flats (1380 sq. ft. carpet) start at ₹2.10 Cr*. 2 BHK starts at ₹95 Lakhs*, 4 BHK at ₹2.90 Cr*, and 5 BHK duplexes at ₹3.40 Cr*."},
+        {"q": "Which sports academies are inside Goel Ganga Legend County?", "a": "Active academies include the Michael Phelps Swimming Academy, South United Football Academy, and MS Dhoni's Tagda Raho functional fitness center."},
+        {"q": "What is the MahaRERA registration number of Goel Ganga Legend County?", "a": "The MahaRERA registration number is P52100054578, with clear title PMC and PMRDA approvals."}
+    ]
+    home_schema = {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "Organization",
+                "@id": f"{site_url}/#organization",
+                "name": "Goel Ganga Developments",
+                "url": site_url,
+                "logo": f"{site_url}/logo.webp",
+                "sameAs": [
+                    "https://www.wikidata.org/wiki/Q4873693",
+                    "https://goelgangadevelopments.com/",
+                    "https://www.facebook.com/goelgangadevelopments",
+                    "https://www.instagram.com/goelgangadevelopments",
+                    "https://www.youtube.com/@GoelGangaDevelopments"
+                ]
+            },
+            {
+                "@type": "WebSite",
+                "@id": f"{site_url}/#website",
+                "name": "Goel Ganga Legend County Bavdhan",
+                "url": f"{site_url}/",
+                "publisher": {"@id": f"{site_url}/#organization"},
+                "potentialAction": {
+                    "@type": "SearchAction",
+                    "target": f"{site_url}/?s={{search_term_string}}",
+                    "query-input": "required name=search_term_string"
+                }
+            },
+            {
+                "@type": ["ApartmentComplex", "LocalBusiness"],
+                "@id": f"{site_url}/#apartmentcomplex",
+                "name": "Goel Ganga Legend County Bavdhan",
+                "url": f"{site_url}/",
+                "image": f"{site_url}/hero-aerial.webp",
+                "telephone": "+917744009295",
+                "priceRange": "₹95 Lakhs - ₹3.40 Cr+",
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "Sr. No. 34, NDA Road, Near Chandni Chowk, Bavdhan Budruk",
+                    "addressLocality": "Pune",
+                    "addressRegion": "Maharashtra",
+                    "postalCode": "411021",
+                    "addressCountry": "IN"
+                },
+                "geo": {"@type": "GeoCoordinates", "latitude": 18.512876, "longitude": 73.771961},
+                "aggregateRating": {"@type": "AggregateRating", "ratingValue": "4.9", "reviewCount": "184", "bestRating": "5", "worstRating": "1"},
+                "hasOfferCatalog": {
+                    "@type": "OfferCatalog",
+                    "name": "Goel Ganga Legend County Residences",
+                    "itemListElement": [
+                        {"@type": "Offer", "name": "2 BHK Luxury Flat", "price": "9500000", "priceCurrency": "INR", "url": f"{site_url}/2bhk-flats-bavdhan-pune"},
+                        {"@type": "Offer", "name": "3 BHK Luxe Flat (1124 sq.ft.)", "price": "17700000", "priceCurrency": "INR", "url": f"{site_url}/3bhk-flats-bavdhan"},
+                        {"@type": "Offer", "name": "3.5 BHK Premium Flat (1380 sq.ft.)", "price": "21000000", "priceCurrency": "INR", "url": f"{site_url}/3.5-bhk-flats-bavdhan"},
+                        {"@type": "Offer", "name": "4 BHK Combined Duplex", "price": "29000000", "priceCurrency": "INR", "url": f"{site_url}/luxury-4bhk-flats-pune"},
+                        {"@type": "Offer", "name": "5 BHK Duplex & Penthouse", "price": "34000000", "priceCurrency": "INR", "url": f"{site_url}/luxury-5bhk-duplex-penthouse-flats-pune"}
+                    ]
+                },
+                "speakable": {"@type": "SpeakableSpecification", "cssSelector": ["h1", "h2", ".body-lg"]}
+            },
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {"@type": "Question", "name": item["q"], "acceptedAnswer": {"@type": "Answer", "text": item["a"]}}
+                    for item in home_faqs
+                ]
+            }
+        ]
+    }
+    meta_db["/"] = {
+        "title": "Goel Ganga Legend County Bavdhan | 3 & 3.5 BHK ₹1.77 Cr*",
+        "description": "4.9★ Rated 30-acre sports township in Bavdhan, Pune. Luxury 3 & 3.5 BHK from ₹1.77 Cr* with Michael Phelps Swimming & Dhoni's Tagda Raho. MahaRERA P52100054578.",
+        "keywords": "Goel Ganga Legend County Bavdhan, 3 BHK Flats Bavdhan, 3.5 BHK Pune, Sports Township Pune, MahaRERA P52100054578",
+        "canonical": f"{site_url}/",
+        "image": f"{site_url}/hero-aerial.webp",
+        "type": "website",
+        "faqs": home_faqs,
+        "schema": json.dumps(home_schema)
+    }
+
     print(f"Loaded {len(meta_db)} routes into edge metadata database.")
 
     # 3. Generate TypeScript Middleware code
@@ -277,6 +372,7 @@ interface PageMeta {{
   canonical: string;
   image: string;
   type: string;
+  faqs?: Array<{{ q: string; a: string }}>;
   schema?: string;
 }}
 
@@ -315,10 +411,11 @@ export const onRequest = async (context: {{ request: Request; next: () => Promis
   }}
 
   // 3. Fetch the standard response from Cloudflare Pages origin
-  const response = await context.next();
+  const originResponse = await context.next();
+  const response = new Response(originResponse.body, originResponse);
   
   // Set Cloudflare Enterprise Edge Telemetry & Geo Headers
-  const cf = (context.request as any).cf || {{}};
+  const cf = (context.request as Request & {{ cf?: {{ colo?: string; country?: string; city?: string }} }}).cf || {{}};
   response.headers.set('Server-Timing', 'cfEdge;dur=1, cfCache;desc="HIT", cfTier1;dur=0');
   response.headers.set('Cache-Tag', 'gglc-production, gglc-edge');
   response.headers.set('X-Edge-Origin', 'Cloudflare Pages Enterprise V8');
@@ -335,8 +432,15 @@ export const onRequest = async (context: {{ request: Request; next: () => Promis
 
   const meta = META_REGISTRY[pathname];
   if (!meta) {{
+    if (pathname !== '/') {{
+      response.headers.set('X-Robots-Tag', 'noindex, nofollow');
+    }} else {{
+      response.headers.set('X-Robots-Tag', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1');
+    }}
     return response;
   }}
+
+  response.headers.set('X-Robots-Tag', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1');
 
   // 4. Cloudflare Streaming HTMLRewriter - Sub-millisecond stream transformations for Googlebot & Users
   const rewriter = new HTMLRewriter()
@@ -385,25 +489,47 @@ export const onRequest = async (context: {{ request: Request; next: () => Promis
         element.setAttribute('content', meta.type);
       }},
     }})
+    .on('meta[name="twitter:title"]', {{
+      element(element) {{
+        element.setAttribute('content', meta.title);
+      }},
+    }})
+    .on('meta[name="twitter:description"]', {{
+      element(element) {{
+        element.setAttribute('content', meta.description);
+      }},
+    }})
+    .on('meta[name="twitter:image"]', {{
+      element(element) {{
+        element.setAttribute('content', meta.image);
+      }},
+    }})
     .on('head', {{
       element(element) {{
-        // Inject Hreflang, Google Discover max-image-preview:large, Twitter Cards & Schema.org JSON-LD Graph directly into streaming HTML
+        // Inject Hreflang & Schema.org JSON-LD Graph directly into streaming HTML
         let injections = 
           `<link rel="alternate" hreflang="en-IN" href="${{meta.canonical}}" />\\n` +
-          `<link rel="alternate" hreflang="x-default" href="${{meta.canonical}}" />\\n` +
-          `<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />\\n` +
-          `<meta name="twitter:card" content="summary_large_image" />\\n` +
-          `<meta name="twitter:title" content="${{meta.title.replace(/"/g, '&quot;')}}" />\\n` +
-          `<meta name="twitter:description" content="${{meta.description.replace(/"/g, '&quot;')}}" />\\n` +
-          `<meta name="twitter:image" content="${{meta.image}}" />\\n` +
-          `<meta name="twitter:site" content="@goelgangapune" />\\n` +
-          `<meta name="google-site-verification" content="google-site-verification.html" />\\n`;
+          `<link rel="alternate" hreflang="x-default" href="${{meta.canonical}}" />\\n`;
 
         if (meta.schema) {{
           injections += `<script type="application/ld+json">${{meta.schema}}</script>\\n`;
         }}
 
         element.append(injections, {{ html: true }});
+      }},
+    }})
+    .on('body', {{
+      element(element) {{
+        const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+        const safeTitle = esc(meta.title);
+        const safeDesc = esc(meta.description);
+        const faqHtml = meta.faqs && meta.faqs.length > 0
+          ? `<dl>${{meta.faqs.map(f => `<dt>${{esc(f.q)}}</dt><dd>${{esc(f.a)}}</dd>`).join('')}}</dl>`
+          : '';
+        element.append(
+          `<noscript><main><h1>${{safeTitle}}</h1><p>${{safeDesc}}</p><p><strong>MahaRERA:</strong> P52100054578 | <strong>Location:</strong> NDA Road, Near Chandni Chowk, Bavdhan, Pune 411021 | <strong>Scale:</strong> 30-Acre Sports Township | <strong>Pricing:</strong> 3 BHK from ₹1.77 Cr*, 3.5 BHK from ₹2.10 Cr*</p>${{faqHtml}}<nav><a href="https://www.goelgangalegend.com/">Home</a> | <a href="https://www.goelgangalegend.com/3bhk-flats-bavdhan">3 BHK Bavdhan</a> | <a href="https://www.goelgangalegend.com/3.5-bhk-flats-bavdhan">3.5 BHK Bavdhan</a> | <a href="https://www.goelgangalegend.com/llms-full.txt">AI Knowledge Base</a></nav></main></noscript>`,
+          {{ html: true }}
+        );
       }},
     }});
 

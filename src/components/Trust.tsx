@@ -122,12 +122,12 @@ export default function Trust() {
               100% Government Regulatory Compliance
             </div>
 
-            <h3 style={{ fontSize: 'clamp(1.4rem, 2.5vw, 1.85rem)', fontWeight: 800, color: '#FFFFFF', lineHeight: 1.25, marginBottom: '0.75rem' }}>
+            <h2 style={{ fontSize: 'clamp(1.4rem, 2.5vw, 1.85rem)', fontWeight: 800, color: '#FFFFFF', lineHeight: 1.25, marginBottom: '0.75rem' }}>
               MahaRERA Registration Number: <br />
               <span style={{ color: '#FCD34D', textDecoration: 'underline', textUnderlineOffset: '4px' }}>
                 P52100054578
               </span>
-            </h3>
+            </h2>
 
             <p style={{ fontSize: '0.9rem', color: 'var(--text-white-muted)', lineHeight: 1.6, marginBottom: '1.25rem' }}>
               Goel Ganga Legend County Bavdhan is fully sanctioned by PMC &amp; PMRDA. Clear title, environmental approvals, and Phase delivery milestones are registered and legally safeguarded under Maharashtra Real Estate Regulatory Authority.

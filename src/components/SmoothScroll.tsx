@@ -1,6 +1,10 @@
 import { useEffect } from 'react';
 import Lenis from 'lenis';
 
+interface WindowWithLenis extends Window {
+  lenis?: Lenis;
+}
+
 export default function SmoothScroll({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     const lenis = new Lenis({
@@ -9,7 +13,7 @@ export default function SmoothScroll({ children }: { children: React.ReactNode }
       touchMultiplier: 2,
     });
 
-    (window as any).lenis = lenis;
+    (window as WindowWithLenis).lenis = lenis;
 
     function raf(time: number) {
       lenis.raf(time);
@@ -36,7 +40,7 @@ export default function SmoothScroll({ children }: { children: React.ReactNode }
 
     return () => {
       lenis.destroy();
-      (window as any).lenis = undefined;
+      (window as WindowWithLenis).lenis = undefined;
       document.removeEventListener('click', handleAnchor);
     };
   }, []);

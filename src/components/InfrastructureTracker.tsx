@@ -106,7 +106,7 @@ export default function InfrastructureTracker() {
                       {item.icon}
                     </div>
                   </div>
-                  <h4 style={{ fontSize: '1.2rem', fontWeight: 800, color: 'var(--text-white)', marginBottom: '0.5rem' }}>{item.title}</h4>
+                  <h3 style={{ fontSize: '1.2rem', fontWeight: 800, color: 'var(--text-white)', marginBottom: '0.5rem' }}>{item.title}</h3>
                   <p style={{ fontSize: '0.92rem', color: 'var(--text-white-muted)', lineHeight: 1.6, marginBottom: '1rem' }}>{item.desc}</p>
                   <div>
                     <span style={{

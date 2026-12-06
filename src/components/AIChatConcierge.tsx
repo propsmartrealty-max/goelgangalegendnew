@@ -31,6 +31,8 @@ export default function AIChatConcierge() {
   const [loading, setLoading] = useState(false);
   const messagesEndRef = useRef<HTMLDivElement>(null);
 
+  const msgCounter = useRef(0);
+
   useEffect(() => {
     messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
   }, [messages, loading]);
@@ -39,8 +41,9 @@ export default function AIChatConcierge() {
     const query = userText.trim();
     if (!query || loading) return;
 
+    msgCounter.current += 1;
     const userMsg: Message = {
-      id: Date.now().toString(),
+      id: `user-${msgCounter.current}`,
       sender: 'user',
       text: query,
       time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
@@ -80,8 +83,9 @@ export default function AIChatConcierge() {
         ? data.reply 
         : "Goel Ganga Legend County in Bavdhan offers luxury 3 BHK flats starting at ₹1.77 Cr* with world-class sports academies. Would you like to schedule a site visit or download the brochure?";
 
+      msgCounter.current += 1;
       const aiMsg: Message = {
-        id: (Date.now() + 1).toString(),
+        id: `ai-${msgCounter.current}`,
         sender: 'ai',
         text: replyText,
         time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
@@ -89,8 +93,9 @@ export default function AIChatConcierge() {
 
       setMessages(prev => [...prev, aiMsg]);
     } catch {
+      msgCounter.current += 1;
       const fallbackMsg: Message = {
-        id: (Date.now() + 1).toString(),
+        id: `ai-${msgCounter.current}`,
         sender: 'ai',
         text: "Goel Ganga Legend County Bavdhan features luxury 3 & 3.5 BHK residences near Chandni Chowk (MahaRERA: P52100054578). Connect with our sales desk on WhatsApp or book an exclusive site visit!",
         time: new Date().toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' })
@@ -140,10 +145,10 @@ export default function AIChatConcierge() {
                   <Sparkles className="w-5 h-5" />
                 </div>
                 <div>
-                  <h4 className="text-sm font-bold text-white flex items-center gap-1.5">
+                  <h3 className="text-sm font-bold text-white flex items-center gap-1.5">
                     Legend County AI
                     <span className="text-[10px] bg-emerald-500/20 text-emerald-400 px-1.5 py-0.5 rounded font-mono">Edge GPU</span>
-                  </h4>
+                  </h3>
                   <p className="text-[11px] text-slate-400 flex items-center gap-1">
                     <ShieldCheck className="w-3 h-3 text-amber-400" /> MahaRERA: P52100054578
                   </p>
@@ -226,6 +231,7 @@ export default function AIChatConcierge() {
             >
               <input
                 type="text"
+                aria-label="Ask Legend County AI"
                 value={input}
                 onChange={(e) => setInput(e.target.value)}
                 placeholder="Ask about 3 BHK price, academies, site visit..."
@@ -233,6 +239,7 @@ export default function AIChatConcierge() {
               />
               <button
                 type="submit"
+                aria-label="Send message"
                 disabled={!input.trim() || loading}
                 className="bg-amber-600 hover:bg-amber-500 disabled:opacity-50 text-white p-2 rounded-xl transition"
               >

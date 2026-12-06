@@ -163,7 +163,7 @@ export function injectInternalLinks(htmlText: string, currentSlug: string): stri
         continue;
       }
 
-      const escapedKeyword = keyword.replace(/[-\/\\^$*+?.()|[\]{}]/g, '\\$&');
+      const escapedKeyword = keyword.replace(/[-/\\^$*+?.()|[\]{}]/g, '\\$&');
       // Look for keyword matching whole words
       const regex = new RegExp('\\b(' + escapedKeyword + ')\\b', 'i');
       const match = text.match(regex);

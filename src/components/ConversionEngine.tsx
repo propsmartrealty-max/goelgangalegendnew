@@ -139,7 +139,7 @@ export function ExitIntent() {
               boxShadow: '0 32px 80px rgba(0,0,0,0.3)',
             }}
           >
-            <button onClick={dismiss} style={{
+            <button aria-label="Dismiss notification" onClick={dismiss} style={{
               position: 'absolute', top: 16, right: 16,
               width: 36, height: 36, borderRadius: '50%',
               background: 'rgba(0,0,0,0.05)', color: 'var(--text-dark)',

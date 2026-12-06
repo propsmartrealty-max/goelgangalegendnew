@@ -60,6 +60,7 @@ export default function ROIHub() {
               </div>
               <input 
                 type="range" 
+                aria-label="Property Investment Amount"
                 min="17700000" 
                 max="35000000" 
                 step="500000"
@@ -83,7 +84,7 @@ export default function ROIHub() {
                       padding: '0.75rem',
                       borderRadius: 'var(--radius-md)',
                       background: years === y ? 'var(--accent-gradient-gold)' : 'rgba(255,255,255,0.06)',
-                      color: years === y ? '#0F172A' : 'var(--text-white)',
+                      color: years === y ? '#FEF08A' : 'var(--text-white)',
                       border: years === y ? 'none' : '1px solid rgba(255,255,255,0.1)',
                       fontWeight: 800,
                       fontSize: '0.85rem',

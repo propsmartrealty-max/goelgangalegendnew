@@ -1,6 +1,6 @@
 import { useState, useMemo } from 'react';
 import { motion } from 'framer-motion';
-import { Receipt, FileText, CheckCircle2, ShieldCheck, Download, Sparkles } from 'lucide-react';
+import { Receipt, Download } from 'lucide-react';
 
 export default function OnRoadPriceCalculator() {
   const [unitType, setUnitType] = useState<'3bhk' | '3.5bhk' | '4bhk'>('3bhk');
@@ -66,20 +66,20 @@ export default function OnRoadPriceCalculator() {
           {/* Unit Selector */}
           <div style={{ display: 'flex', gap: '0.75rem', marginBottom: '2.5rem', flexWrap: 'wrap' }}>
             {[
-              { id: '3bhk', label: '3 BHK Grand (₹1.77 Cr*)' },
-              { id: '3.5bhk', label: '3.5 BHK Elite (₹2.10 Cr*)' },
-              { id: '4bhk', label: '4 BHK Sky Duplex (₹2.65 Cr*)' }
+              { id: '3bhk' as const, label: '3 BHK Grand (₹1.77 Cr*)' },
+              { id: '3.5bhk' as const, label: '3.5 BHK Elite (₹2.10 Cr*)' },
+              { id: '4bhk' as const, label: '4 BHK Sky Duplex (₹2.65 Cr*)' }
             ].map((tab) => (
               <button
                 key={tab.id}
-                onClick={() => setUnitType(tab.id as any)}
+                onClick={() => setUnitType(tab.id)}
                 style={{
                   flex: 1,
                   minWidth: '180px',
                   padding: '0.85rem 1rem',
                   borderRadius: 'var(--radius-md)',
-                  background: unitType === tab.id ? 'var(--accent-gradient-gold)' : 'rgba(255,255,255,0.05)',
-                  color: unitType === tab.id ? '#0F172A' : 'var(--text-white)',
+                  background: unitType === tab.id ? 'var(--accent-gradient-gold)' : '#FFFFFF',
+                  color: unitType === tab.id ? '#FEF08A' : '#0F172A',
                   border: unitType === tab.id ? 'none' : '1px solid rgba(255,255,255,0.1)',
                   fontWeight: 800,
                   fontSize: '0.88rem',
@@ -138,8 +138,8 @@ export default function OnRoadPriceCalculator() {
           {/* Grand Total Bar */}
           <div style={{
             padding: '2rem',
-            background: 'linear-gradient(135deg, rgba(245, 158, 11, 0.15) 0%, rgba(15, 23, 42, 0.9) 100%)',
-            border: '1px solid rgba(245, 158, 11, 0.4)',
+            background: 'linear-gradient(135deg, #FFFFFF 0%, #FDF8EE 100%)',
+            border: '1px solid rgba(180, 83, 9, 0.35)',
             borderRadius: 'var(--radius-lg)',
             display: 'flex',
             alignItems: 'center',

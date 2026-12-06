@@ -6,38 +6,44 @@ This report audits the density and distribution of high-intent brand, configurat
 
 | Page Slug | Brand Hits | Bavdhan Hits | Pune Hits | Luxury Hits | Config Hits | RERA Present | Status |
 | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| `3bhk-flats-bavdhan` | 36 | 18 | 13 | 10 | 15 | ✅ | ✅ Compliant |
-| `2bhk-flats-bavdhan-pune` | 28 | 20 | 8 | 12 | 19 | ✅ | ✅ Compliant |
-| `luxury-projects-bavdhan` | 42 | 15 | 13 | 12 | 1 | ✅ | ✅ Compliant |
-| `investment-flats-bavdhan-pune` | 21 | 18 | 15 | 7 | 2 | ✅ | ✅ Compliant |
-| `sports-township-pune` | 28 | 8 | 10 | 4 | 0 | ✅ | ✅ Compliant |
-| `luxury-apartments-chandni-chowk` | 24 | 4 | 8 | 12 | 4 | ✅ | ✅ Compliant |
-| `michael-phelps-swimming-pune` | 24 | 8 | 7 | 6 | 0 | ✅ | ✅ Compliant |
-| `tagda-raho-dhoni-pune` | 29 | 8 | 8 | 4 | 0 | ✅ | ✅ Compliant |
-| `3.5-bhk-flats-bavdhan` | 27 | 15 | 7 | 14 | 15 | ✅ | ✅ Compliant |
-| `schools-hospitals-near-bavdhan` | 24 | 16 | 9 | 5 | 0 | ✅ | ✅ Compliant |
-| `rera-legal-compliance-bavdhan` | 31 | 9 | 7 | 2 | 0 | ✅ | ✅ Compliant |
-| `pune-real-estate-market` | 39 | 14 | 24 | 14 | 2 | ✅ | ✅ Compliant |
-| `west-pune-real-estate-market` | 29 | 14 | 26 | 12 | 3 | ✅ | ✅ Compliant |
-| `luxury-real-estate-baner-pashan-link-road` | 43 | 16 | 3 | 13 | 9 | ✅ | ✅ Compliant |
-| `luxury-flats-kharadi-vs-bavdhan-pune` | 31 | 30 | 6 | 10 | 1 | ✅ | ✅ Compliant |
-| `luxury-homes-koregaon-park-vs-bavdhan` | 37 | 24 | 6 | 13 | 5 | ✅ | ✅ Compliant |
-| `luxury-apartments-baner-vs-bavdhan` | 34 | 23 | 4 | 11 | 3 | ✅ | ✅ Compliant |
-| `luxury-flats-kothrud-vs-bavdhan-pune` | 38 | 17 | 5 | 11 | 8 | ✅ | ✅ Compliant |
-| `luxury-3bhk-flats-pune` | 45 | 17 | 13 | 19 | 14 | ✅ | ✅ Compliant |
-| `best-investment-property-pune` | 26 | 8 | 21 | 7 | 4 | ✅ | ✅ Compliant |
-| `sports-township-pune-stadium-life` | 38 | 12 | 5 | 7 | 7 | ✅ | ✅ Compliant |
-| `luxury-4bhk-flats-pune` | 41 | 12 | 9 | 18 | 10 | ✅ | ✅ Compliant |
-| `bavdhan-real-estate-investment-2026` | 33 | 60 | 27 | 32 | 4 | ✅ | ✅ Compliant |
-| `cost-of-living-bavdhan-pune` | 43 | 56 | 18 | 24 | 17 | ✅ | ✅ Compliant |
-| `bavdhan-vs-hinjewadi-real-estate` | 42 | 35 | 12 | 16 | 2 | ✅ | ✅ Compliant |
-| `roi-sports-townships-pune` | 84 | 36 | 17 | 33 | 3 | ✅ | ✅ Compliant |
-| `baner-pashan-link-road-real-estate-guide` | 24 | 23 | 24 | 42 | 2 | ✅ | ✅ Compliant |
-| `pune-luxury-real-estate-demographics-2026` | 19 | 7 | 26 | 27 | 5 | ✅ | ✅ Compliant |
-| `pune-metro-line-3-bavdhan-connector` | 24 | 23 | 12 | 3 | 2 | ✅ | ✅ Compliant |
-| `post-chandni-chowk-traffic-index-bavdhan` | 24 | 17 | 8 | 9 | 1 | ✅ | ✅ Compliant |
-| `top-international-schools-pune-west-bavdhan` | 24 | 23 | 9 | 9 | 1 | ✅ | ✅ Compliant |
-| `bavdhan-to-hinjewadi-it-park-commute-guide` | 12 | 29 | 8 | 4 | 3 | ✅ | ✅ Compliant |
+| `3bhk-flats-bavdhan` | 30 | 16 | 13 | 9 | 15 | ✅ | ✅ Compliant |
+| `2bhk-flats-bavdhan-pune` | 25 | 19 | 8 | 12 | 19 | ✅ | ✅ Compliant |
+| `luxury-projects-bavdhan` | 34 | 13 | 13 | 13 | 1 | ✅ | ✅ Compliant |
+| `investment-flats-bavdhan-pune` | 18 | 17 | 15 | 7 | 2 | ✅ | ✅ Compliant |
+| `sports-township-pune` | 22 | 6 | 10 | 4 | 0 | ✅ | ✅ Compliant |
+| `luxury-apartments-chandni-chowk` | 21 | 3 | 8 | 12 | 4 | ✅ | ✅ Compliant |
+| `michael-phelps-swimming-pune` | 18 | 5 | 7 | 6 | 0 | ✅ | ✅ Compliant |
+| `tagda-raho-dhoni-pune` | 23 | 6 | 8 | 4 | 0 | ✅ | ✅ Compliant |
+| `3.5-bhk-flats-bavdhan` | 19 | 12 | 7 | 12 | 15 | ✅ | ✅ Compliant |
+| `schools-hospitals-near-bavdhan` | 21 | 15 | 9 | 5 | 0 | ✅ | ✅ Compliant |
+| `rera-legal-compliance-bavdhan` | 25 | 7 | 6 | 2 | 0 | ✅ | ✅ Compliant |
+| `pune-real-estate-market` | 30 | 11 | 24 | 14 | 2 | ✅ | ✅ Compliant |
+| `west-pune-real-estate-market` | 23 | 12 | 26 | 12 | 3 | ✅ | ✅ Compliant |
+| `luxury-real-estate-baner-pashan-link-road` | 35 | 13 | 3 | 13 | 9 | ✅ | ✅ Compliant |
+| `luxury-flats-kharadi-vs-bavdhan-pune` | 25 | 28 | 6 | 10 | 1 | ✅ | ✅ Compliant |
+| `luxury-homes-koregaon-park-vs-bavdhan` | 28 | 21 | 6 | 13 | 5 | ✅ | ✅ Compliant |
+| `luxury-apartments-baner-vs-bavdhan` | 28 | 21 | 4 | 11 | 3 | ✅ | ✅ Compliant |
+| `luxury-flats-kothrud-vs-bavdhan-pune` | 32 | 15 | 5 | 11 | 8 | ✅ | ✅ Compliant |
+| `luxury-3bhk-flats-pune` | 36 | 14 | 13 | 19 | 14 | ✅ | ✅ Compliant |
+| `best-investment-property-pune` | 23 | 7 | 21 | 7 | 4 | ✅ | ✅ Compliant |
+| `sports-township-pune-stadium-life` | 29 | 9 | 5 | 7 | 7 | ✅ | ✅ Compliant |
+| `luxury-4bhk-flats-pune` | 32 | 9 | 9 | 18 | 10 | ✅ | ✅ Compliant |
+| `luxury-5bhk-duplex-penthouse-flats-pune` | 17 | 6 | 6 | 15 | 0 | ✅ | ✅ Compliant |
+| `luxury-residences-pune-west` | 16 | 6 | 8 | 16 | 4 | ✅ | ✅ Compliant |
+| `bavdhan-real-estate-investment-2026` | 30 | 59 | 26 | 32 | 4 | ✅ | ✅ Compliant |
+| `cost-of-living-bavdhan-pune` | 37 | 54 | 17 | 24 | 17 | ✅ | ✅ Compliant |
+| `bavdhan-vs-hinjewadi-real-estate` | 42 | 35 | 12 | 15 | 2 | ✅ | ✅ Compliant |
+| `roi-sports-townships-pune` | 78 | 34 | 16 | 33 | 3 | ✅ | ✅ Compliant |
+| `baner-pashan-link-road-real-estate-guide` | 18 | 21 | 23 | 42 | 2 | ✅ | ✅ Compliant |
+| `pune-luxury-real-estate-demographics-2026` | 13 | 5 | 25 | 27 | 5 | ✅ | ✅ Compliant |
+| `pune-metro-line-3-bavdhan-connector` | 18 | 21 | 11 | 3 | 2 | ✅ | ✅ Compliant |
+| `post-chandni-chowk-traffic-index-bavdhan` | 18 | 15 | 8 | 8 | 1 | ✅ | ✅ Compliant |
+| `top-international-schools-pune-west-bavdhan` | 18 | 20 | 9 | 9 | 1 | ✅ | ✅ Compliant |
+| `bavdhan-to-hinjewadi-it-park-commute-guide` | 12 | 25 | 4 | 3 | 2 | ✅ | ✅ Compliant |
+| `the-7-pillars-of-longevian-architecture-pune` | 5 | 4 | 3 | 4 | 1 | ✅ | ✅ Compliant |
+| `michael-phelps-swimming-academy-pune-bavdhan` | 13 | 6 | 3 | 3 | 1 | ✅ | ✅ Compliant |
+| `bavdhan-vs-baner-vs-kothrud-real-estate-comparison` | 3 | 13 | 6 | 2 | 1 | ✅ | ✅ Compliant |
+| `maharera-legal-due-diligence-p52100054578` | 13 | 5 | 2 | 2 | 2 | ✅ | ✅ Compliant |
 
 ## Audit Summary
 

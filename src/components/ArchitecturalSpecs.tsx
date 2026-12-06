@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Maximize2, Compass, Layers, ShieldCheck, Download, Sparkles } from 'lucide-react';
+import { Maximize2, ShieldCheck, Download } from 'lucide-react';
 
 interface UnitPlan {
   name: string;
@@ -88,19 +88,19 @@ export default function ArchitecturalSpecs() {
         {/* Configuration Tabs */}
         <div style={{ display: 'flex', justifyContent: 'center', gap: '0.75rem', marginBottom: '2.5rem', flexWrap: 'wrap' }}>
           {[
-            { id: '3bhk', label: '3 BHK Grand (1,124 Sq.Ft.)' },
-            { id: '3.5bhk', label: '3.5 BHK Elite + Study (1,380 Sq.Ft.)' },
-            { id: '4bhk', label: '4 BHK Sky Duplex (2,150 Sq.Ft.)' }
+            { id: '3bhk' as const, label: '3 BHK Grand (1,124 Sq.Ft.)' },
+            { id: '3.5bhk' as const, label: '3.5 BHK Elite + Study (1,380 Sq.Ft.)' },
+            { id: '4bhk' as const, label: '4 BHK Sky Duplex (2,150 Sq.Ft.)' }
           ].map((tab) => (
             <button
               key={tab.id}
-              onClick={() => setActiveTab(tab.id as any)}
+              onClick={() => setActiveTab(tab.id)}
               style={{
                 padding: '0.85rem 1.75rem',
                 borderRadius: 'var(--radius-pill)',
-                background: activeTab === tab.id ? 'var(--accent-gradient-gold)' : 'rgba(255,255,255,0.05)',
-                color: activeTab === tab.id ? '#0F172A' : 'var(--text-white)',
-                border: activeTab === tab.id ? 'none' : '1px solid rgba(255,255,255,0.1)',
+                background: activeTab === tab.id ? 'var(--accent-gradient-gold)' : '#FFFFFF',
+                color: activeTab === tab.id ? '#FEF08A' : '#0F172A',
+                border: activeTab === tab.id ? '1px solid #B45309' : '1px solid rgba(15,23,42,0.14)',
                 fontWeight: 800,
                 fontSize: '0.88rem',
                 cursor: 'pointer',

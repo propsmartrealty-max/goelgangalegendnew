@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { FileText, Download, ShieldCheck, Sparkles, FolderDown } from 'lucide-react';
+import { FileText, Download, ShieldCheck, FolderDown } from 'lucide-react';
 
 const documents = [
   {

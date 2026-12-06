@@ -44,17 +44,18 @@ export default function Hero() {
             height: '120%',
             objectFit: 'cover',
             objectPosition: 'center 40%',
-            opacity: 0.45,
+            opacity: 0.38,
+            filter: 'saturate(1.12) contrast(1.04)',
           }}
         />
-        {/* Gradient overlays */}
+        {/* Warm Beige High-Contrast Gradient Overlays */}
         <div style={{
           position: 'absolute', inset: 0,
-          background: 'linear-gradient(to bottom, rgba(7,11,20,0.65) 0%, rgba(7,11,20,0.2) 40%, rgba(7,11,20,0.95) 100%)',
+          background: 'linear-gradient(to bottom, rgba(245,239,230,0.82) 0%, rgba(245,239,230,0.48) 45%, rgba(245,239,230,0.96) 100%)',
         }} />
         <div style={{
           position: 'absolute', inset: 0,
-          background: 'linear-gradient(to right, rgba(7,11,20,0.85) 0%, transparent 60%, rgba(7,11,20,0.65) 100%)',
+          background: 'linear-gradient(to right, rgba(245,239,230,0.92) 0%, rgba(245,239,230,0.55) 55%, rgba(245,239,230,0.35) 100%)',
         }} />
       </motion.div>
 
@@ -206,16 +207,17 @@ export default function Hero() {
               alignItems: 'center',
               gap: '0.75rem',
               marginTop: '1rem',
-              padding: '0.4rem 1rem',
-              background: 'rgba(245, 158, 11, 0.10)',
-              border: '1px solid rgba(245, 158, 11, 0.3)',
-              borderRadius: '8px',
+              padding: '0.5rem 1.15rem',
+              background: '#FFFFFF',
+              border: '1px solid rgba(180, 83, 9, 0.35)',
+              borderRadius: '10px',
+              boxShadow: '0 6px 20px rgba(72, 52, 24, 0.08)',
             }}>
-              <span style={{ color: '#FCD34D', fontSize: '0.85rem', fontWeight: 700 }}>
+              <span style={{ color: '#92400E', fontSize: '0.85rem', fontWeight: 800 }}>
                 3 & 3.5 BHK Luxury Residences
               </span>
-              <span style={{ color: 'rgba(255,255,255,0.4)' }}>•</span>
-              <span style={{ color: '#F8FAFC', fontSize: '0.85rem', fontWeight: 800 }}>
+              <span style={{ color: 'rgba(15,23,42,0.3)' }}>•</span>
+              <span style={{ color: '#0F172A', fontSize: '0.85rem', fontWeight: 800 }}>
                 Starting ₹1.77 Cr*
               </span>
             </div>
@@ -225,28 +227,35 @@ export default function Hero() {
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.9 }}
+            transition={{ duration: 0.7, delay: 0.5 }}
             style={{ display: 'flex', gap: '1.25rem', flexWrap: 'wrap' }}
           >
-            <button 
+            <motion.button 
+              whileHover={{ scale: 1.04, y: -2 }}
+              whileTap={{ scale: 0.97 }}
               onClick={() => window.dispatchEvent(new CustomEvent('openEnquiryModal'))}
               className="btn-primary"
               style={{ border: 'none', cursor: 'pointer' }}
             >
               Book VIP Site Visit
-            </button>
-            <a href="#floor-plans" className="btn-outline">
+            </motion.button>
+            <motion.a
+              whileHover={{ scale: 1.04, y: -2 }}
+              whileTap={{ scale: 0.97 }}
+              href="#floor-plans"
+              className="btn-outline"
+            >
               Explore Floor Plans
-            </a>
+            </motion.a>
           </motion.div>
         </div>
       </motion.div>
 
       {/* Floating Stats Bar */}
       <motion.div
-        initial={{ opacity: 0, y: 60 }}
+        initial={{ opacity: 0, y: 40 }}
         animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 1, delay: 1.2 }}
+        transition={{ duration: 0.8, delay: 0.65, ease: [0.16, 1, 0.3, 1] }}
         style={{
           position: 'absolute',
           bottom: '2.5rem',
@@ -266,8 +275,10 @@ export default function Hero() {
           }}
         >
           {stats.map((stat, i) => (
-            <div
+            <motion.div
               key={i}
+              whileHover={{ y: -3, backgroundColor: 'rgba(255, 255, 255, 0.08)' }}
+              transition={{ duration: 0.25 }}
               style={{
                 flex: 1,
                 padding: '1.25rem 1.5rem',
@@ -279,18 +290,23 @@ export default function Hero() {
                 gap: '0.25rem',
               }}
             >
-              <div style={{
-                color: 'var(--accent-gold)',
-                marginBottom: '0.25rem',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                width: 36, height: 36,
-                borderRadius: '50%',
-                background: 'rgba(245, 158, 11, 0.12)',
-              }}>
+              <motion.div
+                animate={{ y: [0, -3, 0] }}
+                transition={{ duration: 3 + i * 0.5, repeat: Infinity, ease: 'easeInOut' }}
+                style={{
+                  color: 'var(--accent-gold)',
+                  marginBottom: '0.25rem',
+                  display: 'flex',
+                  alignItems: 'center',
+                  justifyContent: 'center',
+                  width: 38, height: 38,
+                  borderRadius: '50%',
+                  background: 'rgba(251, 191, 36, 0.18)',
+                  boxShadow: '0 0 18px rgba(251, 191, 36, 0.25)',
+                }}
+              >
                 {stat.icon}
-              </div>
+              </motion.div>
               <div style={{
                 fontSize: '1.65rem',
                 fontWeight: 800,
@@ -299,20 +315,20 @@ export default function Hero() {
                 lineHeight: 1.1,
               }}>
                 {stat.value}
-                <span style={{ fontSize: '0.7em', fontWeight: 600, opacity: 0.5, marginLeft: '0.2em' }}>
+                <span style={{ fontSize: '0.7em', fontWeight: 700, color: 'var(--accent-gold-light)', marginLeft: '0.2em' }}>
                   {stat.unit}
                 </span>
               </div>
               <div style={{
-                fontSize: '0.6rem',
-                fontWeight: 600,
+                fontSize: '0.68rem',
+                fontWeight: 700,
                 letterSpacing: '0.1em',
                 textTransform: 'uppercase',
-                opacity: 0.4,
+                color: 'var(--text-white-muted)',
               }}>
                 {stat.label}
               </div>
-            </div>
+            </motion.div>
           ))}
         </div>
       </motion.div>

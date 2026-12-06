@@ -106,6 +106,7 @@ export default function EnquiryModal() {
                     <input
                       required
                       type="text"
+                      aria-label="Full Name"
                       placeholder="John Doe"
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
@@ -119,6 +120,7 @@ export default function EnquiryModal() {
                       <input
                         required
                         type="tel"
+                        aria-label="Phone Number"
                         placeholder="+91 00000 00000"
                         value={formData.phone}
                         onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
@@ -128,6 +130,7 @@ export default function EnquiryModal() {
                     <div>
                       <label style={{ display: 'block', fontSize: '0.75rem', fontWeight: 800, textTransform: 'uppercase', marginBottom: '0.5rem', letterSpacing: '0.05em' }}>Interest</label>
                       <select
+                        aria-label="Interest"
                         value={formData.interest}
                         onChange={(e) => setFormData({ ...formData, interest: e.target.value })}
                         style={{ width: '100%', padding: '0.85rem 1rem', borderRadius: 'var(--radius-md)', border: '1px solid rgba(0,0,0,0.1)', background: '#f8f8f8', fontSize: '1rem' }}

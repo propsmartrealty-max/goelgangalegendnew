@@ -171,11 +171,11 @@ export default function Contact() {
                   </div>
 
                   {/* Honeypot — hidden anti-spam */}
-                  <input type="text" name="website" value={honeypot} onChange={(e) => setHoneypot(e.target.value)} style={{ display: 'none' }} tabIndex={-1} autoComplete="off" />
+                  <input type="text" name="website" aria-label="Website" aria-hidden="true" value={honeypot} onChange={(e) => setHoneypot(e.target.value)} style={{ display: 'none' }} tabIndex={-1} autoComplete="off" />
 
                   <div style={{ position: 'relative' }}>
                     <User size={16} style={iconStyle} />
-                    <input type="text" placeholder="Full Name *" required value={formData.name} onChange={(e) => setFormData({...formData, name: e.target.value})} style={inputStyle}
+                    <input type="text" aria-label="Full Name" placeholder="Full Name *" required value={formData.name} onChange={(e) => setFormData({...formData, name: e.target.value})} style={inputStyle}
                       onFocus={(e) => e.currentTarget.style.borderColor = 'var(--accent)'}
                       onBlur={(e) => e.currentTarget.style.borderColor = 'rgba(0,0,0,0.08)'}
                     />
@@ -183,7 +183,7 @@ export default function Contact() {
 
                   <div style={{ position: 'relative' }}>
                     <Phone size={16} style={iconStyle} />
-                    <input type="tel" placeholder="Phone Number *" required value={formData.phone} onChange={(e) => setFormData({...formData, phone: e.target.value})} style={inputStyle}
+                    <input type="tel" aria-label="Phone Number" placeholder="Phone Number *" required value={formData.phone} onChange={(e) => setFormData({...formData, phone: e.target.value})} style={inputStyle}
                       onFocus={(e) => e.currentTarget.style.borderColor = 'var(--accent)'}
                       onBlur={(e) => e.currentTarget.style.borderColor = 'rgba(0,0,0,0.08)'}
                     />
@@ -191,7 +191,7 @@ export default function Contact() {
 
                   <div style={{ position: 'relative' }}>
                     <Mail size={16} style={iconStyle} />
-                    <input type="email" placeholder="Email Address" value={formData.email} onChange={(e) => setFormData({...formData, email: e.target.value})} style={inputStyle}
+                    <input type="email" aria-label="Email Address" placeholder="Email Address" value={formData.email} onChange={(e) => setFormData({...formData, email: e.target.value})} style={inputStyle}
                       onFocus={(e) => e.currentTarget.style.borderColor = 'var(--accent)'}
                       onBlur={(e) => e.currentTarget.style.borderColor = 'rgba(0,0,0,0.08)'}
                     />
@@ -199,7 +199,7 @@ export default function Contact() {
 
                   <div style={{ position: 'relative' }}>
                     <Home size={16} style={iconStyle} />
-                    <select value={formData.config} onChange={(e) => setFormData({...formData, config: e.target.value})} style={{ ...inputStyle, appearance: 'none', cursor: 'pointer' }}>
+                    <select aria-label="Preferred Configuration" value={formData.config} onChange={(e) => setFormData({...formData, config: e.target.value})} style={{ ...inputStyle, appearance: 'none', cursor: 'pointer' }}>
                       <option value="3 BHK">3 BHK — from ₹1.77 Cr*</option>
                       <option value="3.5 BHK">3.5 BHK — from ₹2.10 Cr*</option>
                     </select>
@@ -207,7 +207,7 @@ export default function Contact() {
 
                   <div style={{ position: 'relative' }}>
                     <MessageSquare size={16} style={{ ...iconStyle, top: '1.5rem', transform: 'none' }} />
-                    <textarea placeholder="Message (optional)" rows={3} value={formData.message} onChange={(e) => setFormData({...formData, message: e.target.value})}
+                    <textarea aria-label="Message" placeholder="Message (optional)" rows={3} value={formData.message} onChange={(e) => setFormData({...formData, message: e.target.value})}
                       style={{ ...inputStyle, resize: 'vertical', minHeight: 80 }}
                       onFocus={(e) => e.currentTarget.style.borderColor = 'var(--accent)'}
                       onBlur={(e) => e.currentTarget.style.borderColor = 'rgba(0,0,0,0.08)'}
