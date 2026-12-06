@@ -80,7 +80,7 @@ export default function Navbar() {
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'space-between',
-            padding: scrolled ? '0.5rem 1.5rem' : '0.65rem 1.75rem',
+            padding: scrolled ? '0.45rem 1.5rem' : '0.55rem 1.75rem',
             background: scrolled
               ? 'rgba(255, 253, 249, 0.95)'
               : 'rgba(251, 248, 243, 0.88)',
@@ -103,17 +103,17 @@ export default function Navbar() {
               }}
             >
               <div style={{
-                padding: '6px 14px',
+                padding: '6px 16px',
                 background: '#ffffff',
                 borderRadius: 'var(--radius-md)',
-                border: '1px solid rgba(180, 83, 9, 0.2)',
+                border: '1px solid rgba(180, 83, 9, 0.22)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
                 boxShadow: '0 4px 14px rgba(72, 52, 24, 0.1)',
                 transition: 'all 0.3s ease',
               }}>
-                <BrandLogo style={{ height: scrolled ? '44px' : '50px', width: 'auto', display: 'block', transition: 'height 0.3s ease' }} />
+                <BrandLogo style={{ height: scrolled ? '54px' : '62px', width: 'auto', display: 'block', transition: 'height 0.3s ease' }} />
               </div>
             </a>
           </div>
