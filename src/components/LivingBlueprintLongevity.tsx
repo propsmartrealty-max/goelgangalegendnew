@@ -124,7 +124,7 @@ export default function LivingBlueprintLongevity() {
   const [activeTab, setActiveTab] = useState<'outdoor' | 'indoor'>('outdoor');
 
   return (
-    <section id="longevity-district" className="section-dark" style={{ padding: 'var(--section-pad) 0', background: '#06080D', position: 'relative', overflow: 'hidden' }}>
+    <section id="longevity-district" className="section-dark" style={{ padding: 'var(--section-pad) 0', background: 'var(--bg-elevated)', position: 'relative', overflow: 'hidden' }}>
       {/* Background Ambience */}
       <div style={{ position: 'absolute', top: '10%', right: '-15%', width: '600px', height: '600px', background: 'radial-gradient(circle, rgba(16, 185, 129, 0.08) 0%, transparent 70%)', filter: 'blur(80px)', pointerEvents: 'none' }} />
       <div style={{ position: 'absolute', bottom: '15%', left: '-15%', width: '600px', height: '600px', background: 'radial-gradient(circle, rgba(245, 158, 11, 0.08) 0%, transparent 70%)', filter: 'blur(80px)', pointerEvents: 'none' }} />

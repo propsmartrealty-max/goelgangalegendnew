@@ -52,7 +52,7 @@
   --border-crystal: linear-gradient(135deg, rgba(255, 255, 255, 0.85) 0%, rgba(180, 83, 9, 0.28) 50%, rgba(15, 23, 42, 0.08) 100%);
 
   /* Spacing */
-  --section-pad: clamp(4.5rem, 9vw, 8.5rem);
+  --section-pad: clamp(3.75rem, 7vw, 6.25rem);
   --container-max: 1280px;
   --container-wide: 1440px;
 

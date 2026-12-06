@@ -24,7 +24,7 @@ const reviews = [
 
 export default function Testimonials() {
   return (
-    <section id="testimonials" className="section-light" style={{ padding: '8rem 0', background: 'var(--bg-cream-deep)' }}>
+    <section id="testimonials" className="section-light" style={{ padding: 'var(--section-pad) 0', background: 'var(--bg-cream-deep)' }}>
       <div className="container">
         <div style={{ textAlign: 'center', marginBottom: '5rem' }}>
           <span className="label" style={{ color: 'var(--accent-dark)' }}>Voices of the County</span>

@@ -41,7 +41,7 @@ const clusters = [
 
 export default function ProjectMonograph() {
   return (
-    <section className="section-dark" style={{ padding: '8rem 0', borderTop: '1px solid var(--border-light)' }}>
+    <section className="section-dark" style={{ padding: 'var(--section-pad) 0', borderTop: '1px solid var(--border-light)' }}>
       <div className="container">
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))', gap: '5rem' }}>
           

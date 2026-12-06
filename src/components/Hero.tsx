@@ -18,10 +18,11 @@ export default function Hero() {
       id="hero"
       style={{
         position: 'relative',
-        height: '100vh',
-        minHeight: '700px',
+        minHeight: '100vh',
         display: 'flex',
         alignItems: 'center',
+        paddingTop: 'clamp(7.5rem, 12vh, 9.5rem)',
+        paddingBottom: 'clamp(11rem, 20vh, 14rem)',
         overflow: 'hidden',
         background: 'var(--bg-primary)',
       }}

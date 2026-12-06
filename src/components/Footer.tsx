@@ -53,16 +53,16 @@ export default function Footer() {
           <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', marginBottom: '1.25rem' }}>
               <div style={{
-                height: 40,
-                padding: '4px 12px',
+                padding: '8px 16px',
                 background: '#fff',
                 borderRadius: 'var(--radius-md)',
+                border: '1px solid rgba(180, 83, 9, 0.2)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
-                boxShadow: '0 4px 12px rgba(0,0,0,0.1)',
+                boxShadow: '0 6px 18px rgba(72, 52, 24, 0.1)',
               }}>
-                <BrandLogo style={{ height: '42px', width: 'auto' }} />
+                <BrandLogo style={{ height: '54px', width: 'auto', display: 'block' }} />
               </div>
             </div>
             <p style={{ fontSize: '0.88rem', lineHeight: 1.7, color: 'var(--text-white-muted)', maxWidth: 280 }}>

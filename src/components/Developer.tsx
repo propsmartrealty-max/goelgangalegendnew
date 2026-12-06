@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 
 export default function Developer() {
   return (
-    <section id="developer" className="section-light" style={{ padding: '8rem 0', background: 'var(--bg-cream-deep)' }}>
+    <section id="developer" className="section-light" style={{ padding: 'var(--section-pad) 0', background: 'var(--bg-cream-deep)' }}>
       <div className="container">
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))', gap: '4rem', alignItems: 'center' }}>
           

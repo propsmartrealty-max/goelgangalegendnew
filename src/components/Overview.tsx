@@ -10,7 +10,7 @@ const stats = [
 
 export default function Overview() {
   return (
-    <section id="overview" className="section-light" style={{ padding: '8rem 0' }}>
+    <section id="overview" className="section-light" style={{ padding: 'var(--section-pad) 0' }}>
       <div className="container">
         <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 300px), 1fr))', gap: '5rem', alignItems: 'center' }}>
           

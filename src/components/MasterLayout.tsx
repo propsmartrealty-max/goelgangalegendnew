@@ -12,7 +12,7 @@ const legendItems = [
 
 export default function MasterLayout() {
   return (
-    <section id="master-layout" className="section-dark" style={{ padding: '8rem 0', position: 'relative', overflow: 'hidden' }}>
+    <section id="master-layout" className="section-dark" style={{ padding: 'var(--section-pad) 0', position: 'relative', overflow: 'hidden' }}>
       <div className="orb orb-gold" style={{ width: 600, height: 600, top: '10%', right: '-10%', position: 'absolute', opacity: 0.15 }} />
       
       <div className="container">

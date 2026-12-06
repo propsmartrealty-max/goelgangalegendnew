@@ -79,7 +79,7 @@ const blogs = [
 
 export default function BlogSection() {
   return (
-    <section id="blog" className="section-light" style={{ padding: '8rem 0', background: 'var(--bg-cream-deep)' }}>
+    <section id="blog" className="section-light" style={{ padding: 'var(--section-pad) 0', background: 'var(--bg-cream-deep)' }}>
       <div className="container">
         <div style={{ textAlign: 'center', marginBottom: '5rem' }}>
           <span className="label" style={{ color: 'var(--accent-dark)' }}>Project Insights</span>
@@ -155,7 +155,7 @@ export default function BlogSection() {
           ))}
         </div>
 
-        <div style={{ marginTop: '5rem', padding: '4rem', background: 'var(--bg-primary)', borderRadius: 'var(--radius-xl)', position: 'relative', overflow: 'hidden' }}>
+        <div style={{ marginTop: '4rem', padding: 'clamp(1.75rem, 5vw, 3.5rem)', background: 'var(--bg-primary)', border: '1px solid var(--border-accent)', borderRadius: 'var(--radius-xl)', position: 'relative', overflow: 'hidden' }}>
           <div className="orb orb-gold" style={{ width: 400, height: 400, top: '-20%', right: '-10%', position: 'absolute', opacity: 0.1 }} />
           <div style={{ position: 'relative', zIndex: 1, maxWidth: '800px' }}>
             <h3 className="heading-md" style={{ color: '#fff', marginBottom: '1.5rem' }}>Goel Ganga Legend County: <span style={{ color: 'var(--accent)' }}>The Definitive Buyer Intent Guide</span></h3>
