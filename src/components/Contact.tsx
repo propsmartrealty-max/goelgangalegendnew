@@ -52,26 +52,7 @@ export default function Contact() {
     window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${waMsg}`, '_blank');
 
     // ─── Layer 3: Email Mirror (mailto fallback) ───
-    const mailSubject = encodeURIComponent(`LEGEND COUNTY: New Enquiry from ${formData.name}`);
-    const mailBody = encodeURIComponent(
-      `NEW LEAD CAPTURED\n` +
-      `-----------------\n` +
-      `Project: Goel Ganga Legend County\n` +
-      `Name: ${formData.name}\n` +
-      `Phone: ${formData.phone}\n` +
-      `Email: ${formData.email}\n` +
-      `Configuration: ${formData.config}\n` +
-      `Message: ${formData.message}\n` +
-      `-----------------\n` +
-      `Captured via: Contact Form\n` +
-      `Sent to: propsmartrealty@gmail.com`
-    );
-    const mailLink = document.createElement('a');
-    mailLink.href = `mailto:propsmartrealty@gmail.com?subject=${mailSubject}&body=${mailBody}`;
-    mailLink.style.display = 'none';
-    document.body.appendChild(mailLink);
-    // Don't auto-click mailto to avoid popup blockers — vault + whatsapp are primary
-
+    // Lead dispatch is handled via /api/lead, webhook, and WhatsApp above
     setSubmitted(true);
     setFormData({ name: '', phone: '', email: '', config: '3 BHK', message: '' });
     setTimeout(() => setSubmitted(false), 5000);

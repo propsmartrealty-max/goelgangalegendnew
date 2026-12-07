@@ -254,13 +254,11 @@ export function TimedCTA() {
 
 // ─── Sovereign Dispatch: Multi-channel lead mirroring ───
 const WEBHOOK_URL = 'https://script.google.com/macros/s/AKfycbyeBBq1zKvx5Cmu3wpgdzuhSw0z465b3iQyH_mPeTJKNAlFBAlm41DBNPkZYBLXimv2/exec';
-const EMAIL_MIRROR = 'propsmartrealty@gmail.com'; 
 
 async function dispatchLead(data: Record<string, unknown>) {
   const hardenedData = {
     project: 'Goel Ganga Legend County',
-    domain: 'goelgangalegend.com',
-    destination: EMAIL_MIRROR,
+    domain: 'www.goelgangalegend.com',
     ...data,
     captured_at: new Date().toLocaleString('en-IN', { timeZone: 'Asia/Kolkata' }),
     user_agent: navigator.userAgent,

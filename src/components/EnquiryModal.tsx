@@ -28,26 +28,7 @@ export default function EnquiryModal() {
     vaultSave(leadData);
     dispatchLead(leadData);
 
-    // Email Mirror Fallback
-    const mailSubject = encodeURIComponent(`LEGEND COUNTY: Modal Enquiry from ${formData.name}`);
-    const mailBody = encodeURIComponent(
-      `NEW MODAL LEAD\n` +
-      `-----------------\n` +
-      `Project: Goel Ganga Legend County\n` +
-      `Name: ${formData.name}\n` +
-      `Phone: ${formData.phone}\n` +
-      `Email: ${formData.email}\n` +
-      `Interest: ${formData.interest}\n` +
-      `-----------------\n` +
-      `Captured via: Enquiry Modal\n` +
-      `Sent to: propsmartrealty@gmail.com`
-    );
-    const mailLink = document.createElement('a');
-    mailLink.href = `mailto:propsmartrealty@gmail.com?subject=${mailSubject}&body=${mailBody}`;
-    mailLink.style.display = 'none';
-    document.body.appendChild(mailLink);
-    // Silent trigger for redundancy (Browser may block popup but vault/dispatch are primary)
-    
+    // Lead dispatch is handled via /api/lead and webhook via dispatchLead
     setIsSubmitted(true);
     setTimeout(() => {
       setIsOpen(false);
