@@ -56,6 +56,9 @@ def generate_middleware():
                 "@type": "ApartmentComplex",
                 "name": "Goel Ganga Legend County Bavdhan",
                 "alternateName": [
+                    "Goel Ganga Legend Bavdhan",
+                    "Ganga Legend Bavdhan",
+                    "Goel Ganga Legends Bavdhan",
                     "Goel Ganga Legends County",
                     "Ganga Legend County Bavdhan",
                     "Ganga Legends Bavdhan",
@@ -310,6 +313,13 @@ def generate_middleware():
                 "@type": ["ApartmentComplex", "LocalBusiness"],
                 "@id": f"{site_url}/#apartmentcomplex",
                 "name": "Goel Ganga Legend County Bavdhan",
+                "alternateName": [
+                    "Goel Ganga Legend Bavdhan",
+                    "Ganga Legend Bavdhan",
+                    "Goel Ganga Legends Bavdhan",
+                    "Goel Ganga Legends County",
+                    "Ganga Legends Bavdhan"
+                ],
                 "url": f"{site_url}/",
                 "image": f"{site_url}/hero-aerial.webp",
                 "telephone": "+917744009295",
@@ -387,9 +397,18 @@ export const onRequest = async (context: {{ request: Request; next: () => Promis
     return new Response('Bad Request', {{ status: 400 }});
   }}
 
-  // 1. Edge Canonical Redirect: non-www apex to www.goelgangalegend.com (301 Permanent)
-  if (url.hostname === 'goelgangalegend.com') {{
-    return Response.redirect(`https://www.goelgangalegend.com${{url.pathname}}${{url.search}}`, 301);
+  // 1. Single-hop Edge Canonical Redirect:
+  //    - non-www apex (goelgangalegend.com) -> https://www.goelgangalegend.com
+  //    - http://www.goelgangalegend.com -> https://www.goelgangalegend.com
+  //    - /index.html -> / and trailing slashes (/slug/) -> /slug
+  const normalizedPath = url.pathname === '/index.html'
+    ? '/'
+    : (url.pathname.length > 1 ? url.pathname.replace(/\\/+$/, '') : '/');
+  if (
+    url.hostname === 'goelgangalegend.com' ||
+    (url.hostname === 'www.goelgangalegend.com' && (url.protocol === 'http:' || url.pathname !== normalizedPath))
+  ) {{
+    return Response.redirect(`https://www.goelgangalegend.com${{normalizedPath}}${{url.search}}`, 301);
   }}
 
   // 2. Pass through static assets, images, and API functions with zero overhead
@@ -430,9 +449,10 @@ export const onRequest = async (context: {{ request: Request; next: () => Promis
     return response;
   }}
 
+  const isPreviewHost = url.hostname.endsWith('.pages.dev');
   const meta = META_REGISTRY[pathname];
   if (!meta) {{
-    if (pathname !== '/') {{
+    if (pathname !== '/' || isPreviewHost) {{
       response.headers.set('X-Robots-Tag', 'noindex, nofollow');
     }} else {{
       response.headers.set('X-Robots-Tag', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1');
@@ -440,7 +460,10 @@ export const onRequest = async (context: {{ request: Request; next: () => Promis
     return response;
   }}
 
-  response.headers.set('X-Robots-Tag', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1');
+  response.headers.set(
+    'X-Robots-Tag',
+    isPreviewHost ? 'noindex, nofollow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
+  );
 
   // 4. Cloudflare Streaming HTMLRewriter - Sub-millisecond stream transformations for Googlebot & Users
   const rewriter = new HTMLRewriter()

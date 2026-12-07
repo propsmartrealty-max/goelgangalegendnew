@@ -1,6 +1,8 @@
 const keywordLinks: Record<string, string> = {
   // Brand & Master
   "goel ganga legend county bavdhan": "",
+  "goel ganga legend bavdhan": "",
+  "ganga legend bavdhan": "",
   "goel ganga legend county": "",
   "ganga legend county": "",
 
