@@ -83,7 +83,7 @@ export default function ProjectCinema() {
                 title="Goel Ganga Legend County Official Cinema Preview"
                 loading="lazy"
                 width={1280}
-                height={720}
+                height={551}
                 style={{
                   width: '100%',
                   height: '100%',

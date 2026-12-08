@@ -37,9 +37,9 @@ export default function Hero() {
           alt="Goel Ganga Legend County Grand Entrance — Luxury Sports Township in Bavdhan Pune"
           fetchPriority="high"
           loading="eager"
-          width={1024}
-          height={1024}
-          decoding="sync"
+          width={1600}
+          height={900}
+          decoding="async"
           style={{
             width: '100%',
             height: '120%',
@@ -74,10 +74,7 @@ export default function Hero() {
       >
         <div style={{ position: 'relative', zIndex: 10, maxWidth: 840 }}>
           {/* Prominent Trust, MahaRERA & Google 5-Star Rating Badges */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.2 }}
+          <div
             style={{ display: 'flex', gap: '0.85rem', flexWrap: 'wrap', alignItems: 'center', marginBottom: '1.5rem' }}
           >
             <span className="badge-titanium">
@@ -85,7 +82,6 @@ export default function Hero() {
                 width: 7, height: 7, borderRadius: '50%',
                 background: '#10B981',
                 boxShadow: '0 0 10px #10B981',
-                animation: 'pulse-glow 2s infinite',
               }} />
               30-Acre Sports Township • Bavdhan
             </span>
@@ -117,7 +113,6 @@ export default function Hero() {
                 width: 6, height: 6, borderRadius: '50%',
                 background: '#34D399',
                 boxShadow: '0 0 8px #34D399',
-                animation: 'pulse-glow 2s infinite',
               }} />
             </a>
 
@@ -146,17 +141,14 @@ export default function Hero() {
               <span style={{ fontSize: '0.78rem', fontWeight: 800, color: '#FCD34D' }}>
                 4.9★
               </span>
-              <span style={{ fontSize: '0.72rem', color: 'var(--text-white-muted)', fontWeight: 600 }}>
+              <span style={{ fontSize: '0.72rem', color: '#E2E8F0', fontWeight: 600 }}>
                 (184 Reviews)
               </span>
             </a>
-          </motion.div>
+          </div>
 
           {/* Heading */}
-          <motion.h1
-            initial={{ opacity: 0, y: 40 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1, delay: 0.4, ease: [0.16, 1, 0.3, 1] }}
+          <h1
             className="heading-display heading-xl"
             style={{ marginBottom: '1.5rem', color: 'var(--text-white)', lineHeight: 0.95 }}
           >
@@ -182,13 +174,10 @@ export default function Hero() {
             }}>
               - Premium 2, 3 & 3.5 BHK Flats & Apartments for Sale in Bavdhan Pune Sports Township near Chandni Chowk
             </span>
-          </motion.h1>
+          </h1>
 
           {/* Subtitle with Price Callout */}
-          <motion.div
-            initial={{ opacity: 0, y: 30 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.8, delay: 0.7 }}
+          <div
             style={{ marginBottom: '2.5rem' }}
           >
             <p
@@ -222,13 +211,10 @@ export default function Hero() {
                 Starting ₹1.77 Cr*
               </span>
             </div>
-          </motion.div>
+          </div>
 
           {/* CTAs */}
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.7, delay: 0.5 }}
+          <div
             style={{ display: 'flex', gap: '1.25rem', flexWrap: 'wrap' }}
           >
             <motion.button 
@@ -248,15 +234,12 @@ export default function Hero() {
             >
               Explore Floor Plans
             </motion.a>
-          </motion.div>
+          </div>
         </div>
       </motion.div>
 
       {/* Floating Stats Bar */}
-      <motion.div
-        initial={{ opacity: 0, y: 40 }}
-        animate={{ opacity: 1, y: 0 }}
-        transition={{ duration: 0.8, delay: 0.65, ease: [0.16, 1, 0.3, 1] }}
+      <div
         style={{
           position: 'absolute',
           bottom: '2.5rem',
@@ -332,7 +315,7 @@ export default function Hero() {
             </motion.div>
           ))}
         </div>
-      </motion.div>
+      </div>
 
       {/* Scroll Indicator */}
       <motion.div

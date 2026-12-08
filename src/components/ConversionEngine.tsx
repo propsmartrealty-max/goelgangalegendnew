@@ -220,23 +220,24 @@ export function TimedCTA() {
             background: 'rgba(9,9,11,0.92)', backdropFilter: 'blur(16px)',
             border: '1px solid var(--border-accent)',
             maxWidth: 300, boxShadow: '0 16px 48px rgba(0,0,0,0.3)',
+            color: '#FFFFFF',
           }}
         >
-          <button onClick={() => setShow(false)} style={{
+          <button aria-label="Close availability notice" onClick={() => setShow(false)} style={{
             position: 'absolute', top: 8, right: 8,
             width: 28, height: 28, borderRadius: '50%',
-            background: 'rgba(255,255,255,0.05)', color: 'var(--text-white-muted)',
+            background: 'rgba(255,255,255,0.1)', color: '#E2E8F0',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             fontSize: '0.7rem',
           }}><X size={14} /></button>
 
-          <div style={{ fontSize: '0.6rem', fontWeight: 700, letterSpacing: '0.15em', textTransform: 'uppercase', color: 'var(--accent)', marginBottom: '0.5rem' }}>
+          <div style={{ fontSize: '0.6rem', fontWeight: 700, letterSpacing: '0.15em', textTransform: 'uppercase', color: '#FCD34D', marginBottom: '0.5rem' }}>
             Limited Availability
           </div>
-          <div style={{ fontSize: '1rem', fontWeight: 700, marginBottom: '0.4rem', lineHeight: 1.3 }}>
+          <div style={{ fontSize: '1rem', fontWeight: 700, marginBottom: '0.4rem', lineHeight: 1.3, color: '#FFFFFF' }}>
             Stadium Life Phase — Selling Fast
           </div>
-          <div style={{ fontSize: '0.82rem', color: 'var(--text-white-muted)', marginBottom: '1rem', lineHeight: 1.5 }}>
+          <div style={{ fontSize: '0.82rem', color: '#CBD5E1', marginBottom: '1rem', lineHeight: 1.5 }}>
             Only select units remaining. Book your site visit today.
           </div>
           <button 

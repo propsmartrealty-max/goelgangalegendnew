@@ -129,7 +129,7 @@ export default function Trust() {
               </span>
             </h2>
 
-            <p style={{ fontSize: '0.9rem', color: 'var(--text-white-muted)', lineHeight: 1.6, marginBottom: '1.25rem' }}>
+            <p style={{ fontSize: '0.9rem', color: '#CBD5E1', lineHeight: 1.6, marginBottom: '1.25rem' }}>
               Goel Ganga Legend County Bavdhan is fully sanctioned by PMC &amp; PMRDA. Clear title, environmental approvals, and Phase delivery milestones are registered and legally safeguarded under Maharashtra Real Estate Regulatory Authority.
             </p>
 
@@ -179,14 +179,16 @@ export default function Trust() {
               Official MahaRERA QR Code
             </div>
 
-            <div style={{ width: 140, height: 140, margin: '0 auto', overflow: 'hidden', borderRadius: '12px', background: '#F8FAFC', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+            <div style={{ width: 140, margin: '0 auto', overflow: 'hidden', borderRadius: '12px', background: '#F8FAFC', display: 'flex', alignItems: 'center', justifyContent: 'center', padding: '0.5rem' }}>
               <img
                 src="/rera-qr-official.jpg"
                 alt="Official MahaRERA QR Code for Goel Ganga Legend County Bavdhan - P52100054578"
                 title="Scan with Mobile Camera to verify on Government MahaRERA Portal"
-                width={140}
-                height={140}
-                style={{ width: '100%', height: '100%', objectFit: 'contain' }}
+                width={600}
+                height={170}
+                loading="lazy"
+                decoding="async"
+                style={{ width: '100%', height: 'auto', objectFit: 'contain' }}
               />
             </div>
 

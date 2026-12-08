@@ -92,7 +92,7 @@ export default function Gallery() {
               display: 'flex', alignItems: 'center', justifyContent: 'center',
             }}
           >
-            <button onClick={(e) => { e.stopPropagation(); setLightbox(null); }}
+            <button aria-label="Close gallery lightbox" onClick={(e) => { e.stopPropagation(); setLightbox(null); }}
               style={{
                 position: 'absolute', top: 20, right: 20, zIndex: 10,
                 width: 44, height: 44, borderRadius: '50%',
@@ -100,7 +100,7 @@ export default function Gallery() {
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
               }}><X size={20} /></button>
 
-            <button onClick={(e) => { e.stopPropagation(); prev(); }}
+            <button aria-label="Previous image" onClick={(e) => { e.stopPropagation(); prev(); }}
               style={{
                 position: 'absolute', left: 20, top: '50%', transform: 'translateY(-50%)',
                 width: 48, height: 48, borderRadius: '50%', zIndex: 10,
@@ -108,7 +108,7 @@ export default function Gallery() {
                 display: 'flex', alignItems: 'center', justifyContent: 'center',
               }}><ChevronLeft size={24} /></button>
 
-            <button onClick={(e) => { e.stopPropagation(); next(); }}
+            <button aria-label="Next image" onClick={(e) => { e.stopPropagation(); next(); }}
               style={{
                 position: 'absolute', right: 20, top: '50%', transform: 'translateY(-50%)',
                 width: 48, height: 48, borderRadius: '50%', zIndex: 10,

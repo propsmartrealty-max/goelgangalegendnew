@@ -167,7 +167,7 @@ export default function Footer() {
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: '1.5rem', marginBottom: '3rem' }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: '1.25rem', flexWrap: 'wrap' }}>
             <div style={{ background: '#fff', padding: '6px', borderRadius: '10px', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 4px 12px rgba(0,0,0,0.3)' }}>
-              <img src="/rera-qr-official.jpg" alt="MahaRERA QR Code P52100054578" width={56} height={56} style={{ width: 56, height: 56, objectFit: 'contain' }} />
+              <img src="/rera-qr-official.jpg" alt="MahaRERA QR Code P52100054578" width={600} height={170} loading="lazy" decoding="async" style={{ width: 112, height: 'auto', objectFit: 'contain' }} />
             </div>
             <div style={{ fontSize: '0.8rem', color: 'var(--text-white-subtle)', lineHeight: 1.6 }}>
               <div>© {new Date().getFullYear()} Goel Ganga Developments. All rights reserved.</div>

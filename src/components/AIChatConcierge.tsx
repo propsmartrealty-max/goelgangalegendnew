@@ -156,6 +156,7 @@ export default function AIChatConcierge() {
               </div>
               <button
                 onClick={() => setIsOpen(false)}
+                aria-label="Close AI Concierge"
                 className="text-slate-400 hover:text-white p-1 rounded-lg hover:bg-slate-800 transition"
               >
                 <X className="w-5 h-5" />

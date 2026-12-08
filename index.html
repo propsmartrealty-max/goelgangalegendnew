@@ -8,7 +8,6 @@
     <link rel="shortcut icon" href="/favicon.ico" />
     <link rel="apple-touch-icon" href="/favicon.png" />
     <link rel="manifest" href="/manifest.json" />
-    <link rel="ard" href="/.well-known/ard.json" />
     <link rel="llms-txt" href="https://www.goelgangalegend.com/llms.txt" />
     <link rel="alternate" type="text/markdown" title="AI Knowledge Base" href="https://www.goelgangalegend.com/llms-full.txt" />
     <link rel="preload" href="/hero-aerial.webp" as="image" fetchpriority="high" />
@@ -59,15 +58,6 @@
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
       gtag('config', 'G-N57D2C1L9B');
-    </script>
-    <script>
-      if ('serviceWorker' in navigator) {
-        window.addEventListener('load', () => {
-          navigator.serviceWorker.register('/sw.js')
-            .then((reg) => console.log('Service Worker registered successfully:', reg.scope))
-            .catch((err) => console.error('Service Worker registration failed:', err));
-        });
-      }
     </script>
   </body>
 </html>

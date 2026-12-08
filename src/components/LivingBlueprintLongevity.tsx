@@ -248,12 +248,17 @@ export default function LivingBlueprintLongevity() {
                   <img
                     src={pillar.image}
                     alt={pillar.title}
+                    width={416}
+                    height={320}
+                    loading="lazy"
+                    decoding="async"
                     style={{ width: '100%', height: '100%', objectFit: 'cover' }}
                   />
                   <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(6,8,13,0.9) 0%, transparent 60%)' }} />
                   
                   <button
                     onClick={() => setSelectedVideo(pillar.videoUrl)}
+                    aria-label={`Play ${pillar.title} video`}
                     style={{
                       position: 'absolute',
                       top: '50%',
@@ -304,20 +309,20 @@ export default function LivingBlueprintLongevity() {
               <span style={{ fontSize: '0.75rem', fontWeight: 800, textTransform: 'uppercase', letterSpacing: '0.12em', color: '#F59E0B' }}>
                 Intentional Indulgence
               </span>
-              <h3 style={{ fontSize: '1.75rem', fontWeight: 800, color: '#FFFFFF', marginTop: '0.3rem' }}>
+              <h3 style={{ fontSize: '1.75rem', fontWeight: 800, color: 'var(--text-dark)', marginTop: '0.3rem' }}>
                 For Longevians, Leisure Is By Design.
               </h3>
             </div>
 
-            <div style={{ display: 'flex', gap: '0.5rem', background: 'rgba(255,255,255,0.05)', padding: '0.35rem', borderRadius: '9999px' }}>
+            <div style={{ display: 'flex', gap: '0.5rem', background: 'rgba(15,23,42,0.06)', padding: '0.35rem', borderRadius: '9999px' }}>
               <button
                 onClick={() => setActiveTab('outdoor')}
                 style={{
                   padding: '0.6rem 1.4rem',
                   borderRadius: '9999px',
                   border: 'none',
-                  background: activeTab === 'outdoor' ? '#34D399' : 'transparent',
-                  color: activeTab === 'outdoor' ? '#06080D' : '#FFFFFF',
+                  background: activeTab === 'outdoor' ? '#047857' : 'transparent',
+                  color: activeTab === 'outdoor' ? '#FFFFFF' : 'var(--text-dark)',
                   fontWeight: 800,
                   fontSize: '0.82rem',
                   cursor: 'pointer',
@@ -332,8 +337,8 @@ export default function LivingBlueprintLongevity() {
                   padding: '0.6rem 1.4rem',
                   borderRadius: '9999px',
                   border: 'none',
-                  background: activeTab === 'indoor' ? '#34D399' : 'transparent',
-                  color: activeTab === 'indoor' ? '#06080D' : '#FFFFFF',
+                  background: activeTab === 'indoor' ? '#047857' : 'transparent',
+                  color: activeTab === 'indoor' ? '#FFFFFF' : 'var(--text-dark)',
                   fontWeight: 800,
                   fontSize: '0.82rem',
                   cursor: 'pointer',
@@ -349,7 +354,7 @@ export default function LivingBlueprintLongevity() {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 240px), 1fr))', gap: '1rem', marginBottom: '2rem' }}>
             {(activeTab === 'outdoor' ? outdoorGallery : indoorGallery).map((g, i) => (
               <div key={i} style={{ borderRadius: '16px', overflow: 'hidden', height: '180px', position: 'relative' }}>
-                <img src={g.img} alt={g.title} style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
+                <img src={g.img} alt={g.title} width={800} height={500} loading="lazy" decoding="async" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
                 <div style={{ position: 'absolute', inset: 0, background: 'linear-gradient(to top, rgba(0,0,0,0.85) 0%, transparent 60%)' }} />
                 <span style={{ position: 'absolute', bottom: '12px', left: '12px', right: '12px', fontSize: '0.8rem', fontWeight: 700, color: '#FFFFFF' }}>
                   {g.title}

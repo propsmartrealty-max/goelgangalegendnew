@@ -6,9 +6,12 @@ export default function BrandLogo({ className = "", style = {} }: { className?: 
       viewBox="0 0 460 112" 
       fill="none" 
       xmlns="http://www.w3.org/2000/svg"
+      role="img"
+      aria-label="Goel Ganga Legend County"
       className={className}
       style={style}
     >
+      <title>Goel Ganga Legend County</title>
       {/* The "G" Icon */}
       <defs>
         <linearGradient id="g-grad" x1="0%" y1="0%" x2="100%" y2="100%">

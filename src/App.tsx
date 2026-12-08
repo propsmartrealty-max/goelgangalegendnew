@@ -1,4 +1,4 @@
-import { useEffect, lazy, Suspense } from 'react';
+import { useEffect, useRef, useState, lazy, Suspense, type ReactNode } from 'react';
 import { BrowserRouter as Router, Routes, Route, useLocation } from 'react-router-dom';
 import { HelmetProvider } from 'react-helmet-async';
 import SmoothScroll from './components/SmoothScroll';
@@ -102,6 +102,75 @@ const homepageFAQs = [
   }
 ];
 
+function DeferredSection({
+  id,
+  minHeight = 400,
+  children,
+}: {
+  id?: string;
+  minHeight?: number;
+  children: ReactNode;
+}) {
+  const [visible, setVisible] = useState(() => {
+    if (typeof window === 'undefined' || typeof IntersectionObserver === 'undefined') return true;
+    return Boolean(id && window.location.hash === `#${id}`);
+  });
+  const ref = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (visible) return;
+    const el = ref.current;
+    if (!el) return;
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          setVisible(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: '500px 0px' }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [id, visible]);
+
+  if (visible) {
+    return <Suspense fallback={<div style={{ minHeight }} />}>{children}</Suspense>;
+  }
+
+  return <div ref={ref} id={id} style={{ minHeight }} aria-hidden="true" />;
+}
+
+function DeferredConversionLayer() {
+  const [ready, setReady] = useState(false);
+
+  useEffect(() => {
+    const win = window as Window & {
+      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
+      cancelIdleCallback?: (id: number) => void;
+    };
+    if (win.requestIdleCallback) {
+      const id = win.requestIdleCallback(() => setReady(true), { timeout: 2500 });
+      return () => win.cancelIdleCallback?.(id);
+    }
+    const timer = setTimeout(() => setReady(true), 2000);
+    return () => clearTimeout(timer);
+  }, []);
+
+  if (!ready) return null;
+
+  return (
+    <Suspense fallback={null}>
+      <StickyCTA />
+      <EnquiryModal />
+      <SocialProofToast />
+      <ExitIntent />
+      <TimedCTA />
+      <AIChatConcierge />
+    </Suspense>
+  );
+}
+
 const Home = () => (
   <>
     <SEO 
@@ -113,33 +182,31 @@ const Home = () => (
     />
     <Hero />
     <Trust />
-    <Suspense fallback={null}>
-      <Overview />
-      <About />
-      <Amenities />
-      <LivingBlueprintLongevity />
-      <SportsAcademies />
-      <Gallery />
-      <ProjectCinema />
-      <MasterLayout />
-      <FloorPlans />
-      <ArchitecturalSpecs />
-      <Specifications />
-      <ComparisonMatrix />
-      <ROIHub />
-      <EMICalculator />
-      <OnRoadPriceCalculator />
-      <Location />
-      <InfrastructureTracker />
-      <ConstructionTracker />
-      <Testimonials />
-      <SiteVisitBooking />
-      <ProjectMonograph />
-      <DownloadCenter />
-      <BlogSection />
-      <Developer />
-      <Contact />
-    </Suspense>
+    <DeferredSection id="overview" minHeight={480}><Overview /></DeferredSection>
+    <DeferredSection id="about" minHeight={480}><About /></DeferredSection>
+    <DeferredSection id="amenities" minHeight={600}><Amenities /></DeferredSection>
+    <DeferredSection id="longevity-district" minHeight={600}><LivingBlueprintLongevity /></DeferredSection>
+    <DeferredSection id="sports-academies" minHeight={520}><SportsAcademies /></DeferredSection>
+    <DeferredSection id="gallery" minHeight={520}><Gallery /></DeferredSection>
+    <DeferredSection id="cinema" minHeight={480}><ProjectCinema /></DeferredSection>
+    <DeferredSection id="master-layout" minHeight={520}><MasterLayout /></DeferredSection>
+    <DeferredSection id="floor-plans" minHeight={600}><FloorPlans /></DeferredSection>
+    <DeferredSection id="architectural-specs" minHeight={520}><ArchitecturalSpecs /></DeferredSection>
+    <DeferredSection id="specifications" minHeight={480}><Specifications /></DeferredSection>
+    <DeferredSection id="comparison" minHeight={480}><ComparisonMatrix /></DeferredSection>
+    <DeferredSection id="roi-hub" minHeight={480}><ROIHub /></DeferredSection>
+    <DeferredSection id="emi-calculator" minHeight={480}><EMICalculator /></DeferredSection>
+    <DeferredSection id="on-road-price" minHeight={480}><OnRoadPriceCalculator /></DeferredSection>
+    <DeferredSection id="location" minHeight={560}><Location /></DeferredSection>
+    <DeferredSection id="infrastructure" minHeight={480}><InfrastructureTracker /></DeferredSection>
+    <DeferredSection id="construction" minHeight={480}><ConstructionTracker /></DeferredSection>
+    <DeferredSection id="testimonials" minHeight={480}><Testimonials /></DeferredSection>
+    <DeferredSection id="site-visit" minHeight={520}><SiteVisitBooking /></DeferredSection>
+    <DeferredSection id="monograph" minHeight={480}><ProjectMonograph /></DeferredSection>
+    <DeferredSection id="downloads" minHeight={420}><DownloadCenter /></DeferredSection>
+    <DeferredSection id="insights" minHeight={480}><BlogSection /></DeferredSection>
+    <DeferredSection id="developer" minHeight={480}><Developer /></DeferredSection>
+    <DeferredSection id="contact" minHeight={520}><Contact /></DeferredSection>
   </>
 );
 
@@ -163,17 +230,10 @@ function App() {
                 </Routes>
               </Suspense>
             </main>
-            <Suspense fallback={null}>
+            <DeferredSection minHeight={360}>
               <Footer />
-
-              {/* Conversion Layer */}
-              <StickyCTA />
-              <EnquiryModal />
-              <SocialProofToast />
-              <ExitIntent />
-              <TimedCTA />
-              <AIChatConcierge />
-            </Suspense>
+            </DeferredSection>
+            <DeferredConversionLayer />
           </SmoothScroll>
         </Router>
       </HelmetProvider>

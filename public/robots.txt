@@ -36,13 +36,11 @@ User-agent: Google-Extended
 Allow: /
 Allow: /llms.txt
 Allow: /llms-full.txt
-Allow: /.well-known/ard.json
 
 User-agent: OAI-SearchBot
 Allow: /
 Allow: /llms.txt
 Allow: /llms-full.txt
-Allow: /.well-known/ard.json
 
 User-agent: ChatGPT-User
 Allow: /

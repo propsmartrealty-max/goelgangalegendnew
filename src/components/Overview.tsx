@@ -53,11 +53,11 @@ export default function Overview() {
               src="/hero-aerial.webp" 
               alt="Goel Ganga Legend County Aerial View - Premium 30-Acre Sports Township in Bavdhan Pune" 
               title="Goel Ganga Legend County Aerial View"
-              width={1024}
-              height={1024}
+              width={1600}
+              height={900}
               loading="lazy"
               decoding="async"
-              style={{ width: '100%', borderRadius: 'var(--radius-xl)', boxShadow: 'var(--shadow-xl)' }}
+              style={{ width: '100%', height: 'auto', borderRadius: 'var(--radius-xl)', boxShadow: 'var(--shadow-xl)' }}
             />
             <div style={{
               position: 'absolute',

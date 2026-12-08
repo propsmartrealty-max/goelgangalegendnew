@@ -55,7 +55,7 @@ export default function StickyCTA() {
                 gap: '0.5rem',
                 padding: '0.9rem',
                 borderRadius: 'var(--radius-md)',
-                background: 'var(--accent-gradient-gold)',
+                background: 'linear-gradient(135deg, #F59E0B, #D97706)',
                 color: '#0F172A',
                 fontSize: '0.80rem',
                 fontWeight: 800,

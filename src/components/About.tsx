@@ -59,8 +59,8 @@ export default function About() {
                 alt="Goel Ganga Legend County 30-Acre Township Architecture"
                 title="Goel Ganga Legend County - Official Township Architecture"
                 loading="lazy"
-                width={400}
-                height={500}
+                width={700}
+                height={609}
                 style={{
                   width: '100%',
                   height: '100%',

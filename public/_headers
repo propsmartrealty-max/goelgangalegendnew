@@ -15,7 +15,7 @@
   Server-Timing: cfEdge;dur=1, cfCache;desc="HIT", cfTier1;dur=0
   Cache-Tag: gglc-production, gglc-edge
   Vary: Accept-Encoding, Sec-Fetch-Dest, Accept
-  Link: <https://fonts.googleapis.com>; rel="preconnect", <https://fonts.gstatic.com>; rel="preconnect"; crossorigin, </hero-aerial.webp>; rel="preload"; as="image"; type="image/webp"
+  Link: </hero-aerial.webp>; rel="preload"; as="image"; type="image/webp"
 
 # Immutable Caching for Bundled Static Assets (Vite hash-named files)
 /assets/*
@@ -88,10 +88,6 @@
 /.well-known/security.txt
   Cache-Control: public, max-age=86400
   Content-Type: text/plain; charset=utf-8
-
-/.well-known/ard.json
-  Cache-Control: public, max-age=86400
-  Content-Type: application/json; charset=utf-8
 
 # Offline Service Worker
 /sw.js
