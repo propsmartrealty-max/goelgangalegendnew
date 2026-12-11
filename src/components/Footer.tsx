@@ -111,6 +111,9 @@ export default function Footer() {
             <ul style={{ listStyle: 'none', padding: 0 }}>
               <li style={{ marginBottom: '0.75rem' }}><Link to="/goel-ganga-legend-bavdhan" className="footer-link" style={{ fontSize: '0.88rem', color: 'var(--text-white-muted)' }}>Goel Ganga Legend Bavdhan</Link></li>
               <li style={{ marginBottom: '0.75rem' }}><Link to="/goel-ganga-legend-price-list" className="footer-link" style={{ fontSize: '0.88rem', color: 'var(--text-white-muted)' }}>2026 Price List &amp; Cost Sheet</Link></li>
+              <li style={{ marginBottom: '0.75rem' }}><Link to="/goel-ganga-legend-county-floor-plans" className="footer-link" style={{ fontSize: '0.88rem', color: 'var(--text-white-muted)' }}>Floor Plans (2–5 BHK)</Link></li>
+              <li style={{ marginBottom: '0.75rem' }}><Link to="/goel-ganga-legend-county-amenities" className="footer-link" style={{ fontSize: '0.88rem', color: 'var(--text-white-muted)' }}>Township Amenities</Link></li>
+              <li style={{ marginBottom: '0.75rem' }}><Link to="/goel-ganga-legend-county-location-connectivity" className="footer-link" style={{ fontSize: '0.88rem', color: 'var(--text-white-muted)' }}>Location &amp; Connectivity</Link></li>
               <li style={{ marginBottom: '0.75rem' }}><Link to="/goel-ganga-legend-reviews-possession" className="footer-link" style={{ fontSize: '0.88rem', color: 'var(--text-white-muted)' }}>Reviews &amp; Possession</Link></li>
               <li style={{ marginBottom: '0.75rem' }}><Link to="/sports-township-pune" className="footer-link" style={{ fontSize: '0.88rem', color: 'var(--text-white-muted)' }}>Sports Township</Link></li>
               <li style={{ marginBottom: '0.75rem' }}><Link to="/sports-township-pune-stadium-life" className="footer-link" style={{ fontSize: '0.88rem', color: 'var(--text-white-muted)' }}>Sports Stadium Life</Link></li>

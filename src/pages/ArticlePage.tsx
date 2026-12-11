@@ -1052,6 +1052,65 @@ The presence of local pharmacies, diagnostic centers, and clinics ensures that d
 
 <h2>Bank Approvals & Home Loan Clearances</h2>
 <p>Due to the flawless legal track record of Goel Ganga Developments and full RERA compliance, Goel Ganga Legend County enjoys pre-approved home loan clearances from all premier financial institutions, including State Bank of India (SBI), HDFC Bank, ICICI Bank, Axis Bank, and Bank of Baroda. Buyers benefit from fast-track processing and competitive interest rates.</p>`
+  },
+  'goel-ganga-legend-county-bavdhan-complete-guide-2026': {
+    title: 'Goel Ganga Legend County, Bavdhan: Complete 2026 Homebuyer & Investor Guide',
+    seoTitle: 'Goel Ganga Legend County Bavdhan Guide [2026]',
+    description: 'Everything you need to know about Goel Ganga Legend County, Bavdhan Pune in 2026: 2–5 BHK pricing from ₹95L* to ₹3.40 Cr*, 12.5-acre sports academies, Mivan quality & MahaRERA P52100054578.',
+    author: 'Goel Ganga Research Team',
+    date: 'December 11, 2026',
+    publishIsoDate: '2026-12-11T09:00:00+05:30',
+    readTime: '9 min read',
+    category: 'Buyer Guide',
+    image: '/hero-aerial.webp',
+    content: `<p class="lead">If you are evaluating luxury residential townships in Pune West, <strong>Goel Ganga Legend County, Bavdhan</strong> stands out as the region's only 30-acre sports-first sanctuary combining 12.5 acres of international sports academies with Mivan-engineered residences registered under MahaRERA <strong>P52100054578</strong>.</p>
+<h2>1. Project Scale, Location &amp; Developer Pedigree</h2>
+<p>Developed by Goel Ganga Developments (40+ years, 40,000+ homes delivered), Goel Ganga Legend County sits at NDA Road, Bavdhan Budruk, just 3 minutes from Chandni Chowk. Bordered by protected NDA forest hills, the location balances clean air with a 15-minute commute to Hinjewadi IT Park and 5-minute access to Kothrud.</p>
+<h2>2. 2026 Configurations &amp; Pricing Snapshot</h2>
+<ul>
+  <li><strong>2 BHK Smart Luxury:</strong> Starting ₹95 Lakhs* — ideal for young tech professionals and high-yield rental investors.</li>
+  <li><strong>3 BHK Luxe (1,124 Sq.Ft. Carpet):</strong> Starting ₹1.77 Cr* — Vastu-compliant layouts with wide hill and stadium-facing decks.</li>
+  <li><strong>3.5 BHK Premium (1,380 Sq.Ft. Carpet):</strong> Starting ₹2.10 Cr* — includes a private work-from-home lounge or study.</li>
+  <li><strong>4 &amp; 5 BHK Combined Duplexes:</strong> Starting ₹2.90 Cr* to ₹3.40 Cr* — bespoke panoramic sky residences.</li>
+</ul>
+<h2>3. Why Sports &amp; Longevity Infrastructure Drive Superior ROI</h2>
+<p>With the operational Michael Phelps Swimming Academy, South United Football Academy, MS Dhoni's Tagda Raho center, and the 7-Pillar Living Blueprint™ (PM2.5 filtration, copper water pathways, circadian lighting), Goel Ganga Legend County commands 15–20% stronger capital appreciation and ~4.2% rental yields compared to standalone Pune buildings.</p>`
+  },
+  'goel-ganga-legend-county-nri-investment-guide': {
+    title: 'Goel Ganga Legend County, Bavdhan for NRIs: Rental Yield, FEMA & Tax Guide [2026]',
+    seoTitle: 'Goel Ganga Legend County Bavdhan NRI Guide [2026]',
+    description: 'Complete NRI investment guide for Goel Ganga Legend County, Bavdhan Pune. Learn about 4.2% rental yields, NRE/NRO repatriation, DTAA tax benefits, and MahaRERA P52100054578.',
+    author: 'Goel Ganga NRI Advisory Desk',
+    date: 'December 11, 2026',
+    publishIsoDate: '2026-12-11T09:30:00+05:30',
+    readTime: '7 min read',
+    category: 'NRI Advisory',
+    image: '/interior-luxury.webp',
+    content: `<p class="lead">Non-Resident Indians (NRIs) from the US, UK, UAE, and Singapore increasingly favor <strong>Goel Ganga Legend County, Bavdhan</strong> in Pune for its institutional developer track record, managed 30-acre sports estate, and strong corporate tenant demand from Hinjewadi and Baner.</p>
+<h2>FEMA Compliance, NRE/NRO Accounts &amp; Repatriation</h2>
+<p>Under RBI and FEMA guidelines, NRIs and OCIs can seamlessly purchase luxury 2, 3, and 3.5 BHK residential flats in Pune using NRE, NRO, or FCNR accounts. Rental income and sale proceeds (up to two residential properties) are repatriable subject to standard CA Form 15CA/15CB certification.</p>
+<h2>DTAA Tax Benefits &amp; Pre-Approved NRI Home Loans</h2>
+<p>NRI buyers benefit from Double Taxation Avoidance Agreements (DTAA) and home loan sanctions from SBI, HDFC, ICICI, and Axis Bank. Every unit is backed by clear freehold title and MahaRERA registration <strong>P52100054578</strong>, allowing remote digital verification from anywhere in the world.</p>`
+  },
+  'goel-ganga-legend-county-sample-flat-site-visit-checklist': {
+    title: 'Goel Ganga Legend County, Bavdhan Site Visit & Sample Flat Inspection Checklist',
+    seoTitle: 'Goel Ganga Legend County Site Visit Checklist [2026]',
+    description: 'Planning a visit to Goel Ganga Legend County, Bavdhan Pune? Use this 10-point luxury sample flat, Mivan quality, DGU acoustic glass, and MahaRERA P52100054578 inspection checklist.',
+    author: 'Goel Ganga Architecture Desk',
+    date: 'December 11, 2026',
+    publishIsoDate: '2026-12-11T10:00:00+05:30',
+    readTime: '6 min read',
+    category: 'Architecture & Quality',
+    image: '/gallery-clubhouse.webp',
+    content: `<p class="lead">Before finalizing a luxury home in Pune West, a physical walkthrough of the show apartment and sports arena at <strong>Goel Ganga Legend County, Bavdhan</strong> lets you verify construction craftsmanship firsthand. Here is what to inspect during your VIP site visit.</p>
+<h2>5 Key Elements to Inspect at the Show Apartment</h2>
+<ol>
+  <li><strong>Mivan Wall Alignment &amp; Ceiling Finish:</strong> Check the smooth monolithic concrete joints and corner plumb lines.</li>
+  <li><strong>Acoustic DGU Windows:</strong> Close the double-glazed windows to experience sound attenuation below 35 dB.</li>
+  <li><strong>Usable Carpet &amp; Balcony Depth:</strong> Measure the 1,124 sq. ft. (3 BHK) or 1,380 sq. ft. (3.5 BHK) living-dining span and double-aspect decks.</li>
+  <li><strong>Sports Arena &amp; Academy Proximity:</strong> Walk the 12.5-acre sports zone featuring the Olympic swimming pool and FIFA-grade football turf.</li>
+  <li><strong>MahaRERA P52100054578 Dossier:</strong> Review the sanctioned PMC/PMRDA master layout and construction-linked payment schedule at the sales lounge.</li>
+</ol>`
   }
 };
 

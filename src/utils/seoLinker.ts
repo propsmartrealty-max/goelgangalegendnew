@@ -1,5 +1,9 @@
 const keywordLinks: Record<string, string> = {
   // Brand & Master
+  "goel ganga legend county bavdhan floor plans": "goel-ganga-legend-county-floor-plans",
+  "goel ganga legend county floor plan": "goel-ganga-legend-county-floor-plans",
+  "goel ganga legend county amenities": "goel-ganga-legend-county-amenities",
+  "goel ganga legend county location": "goel-ganga-legend-county-location-connectivity",
   "goel ganga legend county bavdhan": "goel-ganga-legend-bavdhan",
   "goel ganga legend bavdhan price": "goel-ganga-legend-price-list",
   "goel ganga legend reviews": "goel-ganga-legend-reviews-possession",

@@ -30,7 +30,10 @@ VALID_SILOS = {
     'luxury-residences-pune-west',
     'goel-ganga-legend-bavdhan',
     'goel-ganga-legend-price-list',
-    'goel-ganga-legend-reviews-possession'
+    'goel-ganga-legend-reviews-possession',
+    'goel-ganga-legend-county-floor-plans',
+    'goel-ganga-legend-county-amenities',
+    'goel-ganga-legend-county-location-connectivity'
 }
 
 VALID_INSIGHTS = {
@@ -47,7 +50,10 @@ VALID_INSIGHTS = {
     'the-7-pillars-of-longevian-architecture-pune',
     'michael-phelps-swimming-academy-pune-bavdhan',
     'bavdhan-vs-baner-vs-kothrud-real-estate-comparison',
-    'maharera-legal-due-diligence-p52100054578'
+    'maharera-legal-due-diligence-p52100054578',
+    'goel-ganga-legend-county-bavdhan-complete-guide-2026',
+    'goel-ganga-legend-county-nri-investment-guide',
+    'goel-ganga-legend-county-sample-flat-site-visit-checklist'
 }
 
 VALID_HASHES = {'#about', '#amenities', '#floor-plans', '#location', '#contact'}

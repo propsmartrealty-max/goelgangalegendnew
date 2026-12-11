@@ -765,4 +765,75 @@ export const siloData: Record<string, SiloData> = {
       { question: "How do I book a physical site inspection?", answer: "Schedule a VIP site visit on our website to tour the sample flat, sports arena, and active construction site with a senior relationship manager." }
     ]
   },
+  'goel-ganga-legend-county-floor-plans': {
+    slug: 'goel-ganga-legend-county-floor-plans',
+    title: 'Goel Ganga Legend County Floor Plans [2026] | 2–5 BHK',
+    heading: 'Goel Ganga Legend County, Bavdhan — Official Floor Plans',
+    subheading: 'Vastu-Compliant 2, 3, 3.5, 4 & 5 BHK RERA Carpet Layouts with Zero Wasted Space',
+    description: 'Download 2026 floor plans for Goel Ganga Legend County, Bavdhan Pune. Compare 2 BHK, 3 BHK (1124 sq.ft.), 3.5 BHK (1380 sq.ft.) & 4 BHK duplex layouts. MahaRERA P52100054578.',
+    keywords: 'Goel Ganga Legend County floor plan, Goel Ganga Legend County Bavdhan floor plans, 3 BHK floor plan Bavdhan, 3.5 BHK layout Bavdhan Pune, MahaRERA P52100054578',
+    content: [
+      '<h2>Architectural Floor Plan Philosophy at Goel Ganga Legend County, Bavdhan</h2><p>Every residence at <strong>Goel Ganga Legend County, Bavdhan</strong> in Pune is engineered using Mivan Aluminum Formwork to maximize usable RERA carpet efficiency, cross-ventilation, and natural daylight. Double-aspect balconies frame uninterrupted views of the 12.5-acre sports stadium and protected NDA hills.</p>',
+      '<table><thead><tr><th>Configuration</th><th>RERA Carpet Area</th><th>Balcony &amp; Utility</th><th>Starting Price</th></tr></thead><tbody><tr><td>2 BHK Smart Luxury</td><td>~780 Sq.Ft.</td><td>Sunlit sit-out deck</td><td>₹95 Lakhs*</td></tr><tr><td>3 BHK Luxe</td><td>1,124 Sq.Ft.</td><td>2 wide-span decks</td><td>₹1.77 Cr*</td></tr><tr><td>3.5 BHK Premium</td><td>1,380 Sq.Ft.</td><td>Private study + 2 decks</td><td>₹2.10 Cr*</td></tr><tr><td>4 BHK Combined Duplex</td><td>2,150+ Sq.Ft.</td><td>Panoramic corner terrace</td><td>₹2.90 Cr*</td></tr><tr><td>5 BHK Sky Penthouse</td><td>2,650+ Sq.Ft.</td><td>Double-height living deck</td><td>₹3.40 Cr*</td></tr></tbody></table>',
+      '<h2>Vastu Compliance, DGU Glazing &amp; Longevity Detailing</h2><p>All 2, 3, 3.5, and 4 BHK luxury floor plans in Bavdhan, Pune adhere to strict Vastu zoning with north-east or east-facing entry options, separate dry utility balconies, 800×800 vitrified flooring, and 35 dB acoustic DGU windows. Kitchens feature modular-ready layouts with parallel granite counters and provision for piped gas.</p>',
+      '<h2>Sample Flat Inspection &amp; Master Layout</h2><p>Prospective homebuyers can walk through the ready show apartment at Goel Ganga Legend County, Bavdhan to experience exact room proportions, ceiling heights, and balcony sightlines under MahaRERA registration <strong>P52100054578</strong>.</p>'
+    ],
+    faq: [
+      { question: "What is the carpet area of the 3 BHK floor plan at Goel Ganga Legend County, Bavdhan?", answer: "The 3 BHK Luxe residence offers 1,124 sq. ft. of net usable RERA carpet area with wide double-aspect balconies." },
+      { question: "What is the carpet area of the 3.5 BHK layout?", answer: "The 3.5 BHK Premium layout spans 1,380 sq. ft. RERA carpet area and includes a dedicated home office/study room." },
+      { question: "Are Goel Ganga Legend County floor plans Vastu compliant?", answer: "Yes, all apartment layouts are designed following Vastu principles with optimal sunlight and cross-ventilation." },
+      { question: "Can two apartments be combined for a 4 BHK or 5 BHK layout?", answer: "Yes, select wings allow bespoke combined 4 BHK and 5 BHK luxury duplex configurations approved under MahaRERA P52100054578." },
+      { question: "Do the floor plans include dedicated utility balconies?", answer: "Yes, every 3 BHK and 3.5 BHK unit includes a separate dry utility balcony adjacent to the kitchen." },
+      { question: "What construction technology is used in the towers?", answer: "All towers use precision Mivan Aluminum Formwork for monolithic strength and clean interior wall lines." },
+      { question: "Are 3D walkthroughs and PDF brochures available?", answer: "Yes, you can download the official floor plan PDF dossier directly from the Download Center on our website." },
+      { question: "Can I inspect a ready sample flat before booking?", answer: "Yes, show apartments are open daily at NDA Road, Bavdhan, Pune." }
+    ]
+  },
+  'goel-ganga-legend-county-amenities': {
+    slug: 'goel-ganga-legend-county-amenities',
+    title: 'Goel Ganga Legend County Amenities | 12.5-Acre Sports',
+    heading: 'Goel Ganga Legend County, Bavdhan — Amenities & Sports Arena',
+    subheading: '12.5 Acres of International Sports Academies + 7-Pillar Longevity District',
+    description: 'Explore 50+ luxury amenities at Goel Ganga Legend County, Bavdhan Pune: Michael Phelps Swimming Academy, Dhoni\'s Tagda Raho, South United Football & Longevity Clubhouse. MahaRERA P52100054578.',
+    keywords: 'Goel Ganga Legend County amenities, Goel Ganga Legend County Bavdhan sports, Michael Phelps Swimming Pune, Tagda Raho Bavdhan, luxury clubhouse Bavdhan Pune, MahaRERA P52100054578',
+    content: [
+      '<h2>50+ World-Class Amenities in a 30-Acre Pune West Sanctuary</h2><p><strong>Goel Ganga Legend County, Bavdhan</strong> redefines luxury living in Pune by allocating 12.5 acres out of its 30-acre master plan solely to professional sports, wellness, and landscaped open greens. Residents enjoy an active stadium-first lifestyle inside a secure gated township.</p>',
+      '<table><thead><tr><th>Amenity Zone</th><th>Flagship Facilities</th><th>Resident Advantage</th></tr></thead><tbody><tr><td>Aquatic Center</td><td>Michael Phelps Swimming Academy (Olympic-grade pool)</td><td>Certified international coaching &amp; temperature-controlled water</td></tr><tr><td>Field Sports</td><td>South United Football Academy (FIFA-standard turf), Cricket Nets</td><td>Youth development leagues &amp; floodlit evening matches</td></tr><tr><td>Strength &amp; Conditioning</td><td>MS Dhoni\'s Tagda Raho Functional Fitness Center</td><td>Traditional mudgar &amp; modern athletic conditioning</td></tr><tr><td>Longevity Clubhouse</td><td>Cryogenic cold plunge, infrared sauna, Wim Hof breathwork</td><td>7-Pillar Living Blueprint™ bio-wellness recovery</td></tr><tr><td>Community &amp; Family</td><td>Multi-level clubhouse, indoor badminton, tennis, senior pavilion</td><td>3-tier security &amp; vehicle-free podium zones</td></tr></tbody></table>',
+      '<h2>The Living Blueprint™: Environmental Health Engineering</h2><p>Beyond physical sports, Goel Ganga Legend County, Bavdhan integrates active PM2.5 indoor air filtration, food-grade SS 304 water tanks with copper bio-pathways, circadian lighting, zero-VOC wall coatings, and acoustic damping below 35 dB.</p>',
+      '<h2>Subsidized Resident Coaching &amp; RERA Guarantee</h2><p>Every sports academy, clubhouse, and green park is part of the sanctioned master layout registered under MahaRERA <strong>P52100054578</strong>, ensuring guaranteed delivery and priority resident enrollment across Pune West.</p>'
+    ],
+    faq: [
+      { question: "How large is the sports zone at Goel Ganga Legend County, Bavdhan?", answer: "12.5 acres out of the 30-acre township are dedicated exclusively to sports infrastructure and open arenas." },
+      { question: "Which celebrity sports academies are inside the township?", answer: "Active academies include the Michael Phelps Swimming Academy, South United Football Academy, and MS Dhoni's Tagda Raho center." },
+      { question: "Do residents get discounts at the sports academies?", answer: "Yes, residents receive priority admission slots and subsidized coaching membership rates." },
+      { question: "What wellness amenities are included in The Living Blueprint™?", answer: "Amenities include cryogenic cold plunge ice baths, infrared saunas, herbal steam rooms, breathwork chambers, and PM2.5 air filtration." },
+      { question: "Are there dedicated amenities for senior citizens and toddlers?", answer: "Yes, the master plan includes senior citizen reflexology parks, shaded pavilions, and safe vehicle-free children's play zones." },
+      { question: "Is the clubhouse operational for residents?", answer: "Yes, the multi-level clubhouse and core sports facilities are integrated into the active township ecosystem." },
+      { question: "Are all amenities approved under MahaRERA?", answer: "Yes, all sports and clubhouse amenities are sanctioned under MahaRERA registration P52100054578." },
+      { question: "Is there 24/7 security across the amenity zones?", answer: "Yes, the 30-acre gated community features 3-tier CCTV surveillance, access-controlled lobbies, and 24/7 security patrols." }
+    ]
+  },
+  'goel-ganga-legend-county-location-connectivity': {
+    slug: 'goel-ganga-legend-county-location-connectivity',
+    title: 'Goel Ganga Legend County Location & Connectivity [2026]',
+    heading: 'Goel Ganga Legend County, Bavdhan — Location & Connectivity',
+    subheading: 'Sr. No. 34, NDA Road, Near Chandni Chowk · 15 Mins to Hinjewadi IT Park',
+    description: 'Exact address, Google Maps connectivity & commute times for Goel Ganga Legend County, Bavdhan Pune. 3 mins to Chandni Chowk, 5 mins to Kothrud, 15 mins to Hinjewadi. MahaRERA P52100054578.',
+    keywords: 'Goel Ganga Legend County location, Goel Ganga Legend County Bavdhan address, NDA Road Bavdhan flats, Chandni Chowk Pune connectivity, Bavdhan to Hinjewadi distance, MahaRERA P52100054578',
+    content: [
+      '<h2>Prime Address in West Pune: NDA Road, Bavdhan Budruk</h2><p><strong>Goel Ganga Legend County, Bavdhan</strong> sits at Sr. No. 34, NDA Road, Bavdhan Budruk, Pune 411021—bordered by the lush, protected National Defence Academy (NDA) forest hills on one side and the upgraded Chandni Chowk interchange on the other. This rare combination delivers clean mountain air alongside instant highway access across Pune.</p>',
+      '<table><thead><tr><th>Destination / Hub</th><th>Drive Time</th><th>Corridor Advantage</th></tr></thead><tbody><tr><td>Chandni Chowk Multi-Level Flyover</td><td>3 Mins</td><td>Signal-free access to NH-48 Mumbai-Bangalore Highway</td></tr><tr><td>Kothrud &amp; Paud Road</td><td>5 Mins</td><td>Direct link to established West Pune retail &amp; metro</td></tr><tr><td>Ryan International &amp; Mitcon School</td><td>5–8 Mins</td><td>Zero-stress daily school commute for families</td></tr><tr><td>Chellaram &amp; Sahyadri Hospital</td><td>6–10 Mins</td><td>Multi-specialty emergency &amp; cardiac healthcare</td></tr><tr><td>Baner &amp; Balewadi High Street</td><td>12 Mins</td><td>Fine dining, IT campuses &amp; commercial hubs</td></tr><tr><td>Hinjewadi IT Park (Phase 1)</td><td>15–20 Mins</td><td>Fast bypass commute for tech executives</td></tr></tbody></table>',
+      '<h2>Future-Ready Infrastructure Catalysts: Metro &amp; Ring Road</h2><p>With the Chandni Chowk flyover bottleneck permanently resolved, upcoming Pune Metro Line 3 connectivity and the PMRDA Ring Road corridor are driving rapid luxury real estate appreciation in Bavdhan, Pune. Surrounded by non-developable defense land, Goel Ganga Legend County enjoys permanent scenic hill views and scarcity-driven value growth under MahaRERA <strong>P52100054578</strong>.</p>'
+    ],
+    faq: [
+      { question: "What is the exact address of Goel Ganga Legend County, Bavdhan?", answer: "The project is located at Sr. No. 34, NDA Road, Near Chandni Chowk, Bavdhan Budruk, Pune, Maharashtra 411021." },
+      { question: "How far is Chandni Chowk from Goel Ganga Legend County?", answer: "The upgraded Chandni Chowk flyover interchange is just 3 minutes away." },
+      { question: "What is the commute time to Hinjewadi IT Park?", answer: "Hinjewadi IT Park Phase 1 is approximately 15–20 minutes away via the Mumbai-Bangalore Highway bypass." },
+      { question: "Which top schools are near Goel Ganga Legend County, Bavdhan?", answer: "Ryan International School (5 mins), Sri Chaitanya Techno School (8 mins), Sanskriti School (10 mins), and MIT World Peace University (12 mins) are nearby." },
+      { question: "Which hospitals are close to the township?", answer: "Chellaram Hospital (6 mins), Sahyadri Hospital Kothrud (10 mins), and Jupiter Hospital Baner (15 mins) provide immediate medical care." },
+      { question: "How close is Kothrud and Baner?", answer: "Kothrud is 5 minutes away and Baner / Balewadi High Street is 12 minutes away." },
+      { question: "Are the NDA hill views permanently protected?", answer: "Yes, the township borders protected National Defence Academy (NDA) reserved forest land, ensuring permanent green views and clean air." },
+      { question: "Can I book a complimentary cab for a site visit?", answer: "Yes, you can schedule a complimentary chauffeur-driven pickup from anywhere in Pune via our Site Visit Booking desk." }
+    ]
+  },
 };

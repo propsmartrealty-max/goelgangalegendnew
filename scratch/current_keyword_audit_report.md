@@ -33,6 +33,9 @@ This report audits the density and distribution of high-intent brand, configurat
 | `goel-ganga-legend-bavdhan` | 42 | 18 | 2 | 4 | 8 | ✅ | ✅ Compliant |
 | `goel-ganga-legend-price-list` | 24 | 12 | 2 | 1 | 13 | ✅ | ✅ Compliant |
 | `goel-ganga-legend-reviews-possession` | 21 | 11 | 3 | 2 | 1 | ✅ | ✅ Compliant |
+| `goel-ganga-legend-county-floor-plans` | 21 | 7 | 4 | 5 | 17 | ✅ | ✅ Compliant |
+| `goel-ganga-legend-county-amenities` | 15 | 4 | 4 | 2 | 0 | ✅ | ✅ Compliant |
+| `goel-ganga-legend-county-location-connectivity` | 21 | 8 | 9 | 1 | 0 | ✅ | ✅ Compliant |
 | `bavdhan-real-estate-investment-2026` | 30 | 59 | 26 | 32 | 4 | ✅ | ✅ Compliant |
 | `cost-of-living-bavdhan-pune` | 37 | 54 | 17 | 24 | 17 | ✅ | ✅ Compliant |
 | `bavdhan-vs-hinjewadi-real-estate` | 42 | 35 | 12 | 15 | 2 | ✅ | ✅ Compliant |
@@ -47,6 +50,9 @@ This report audits the density and distribution of high-intent brand, configurat
 | `michael-phelps-swimming-academy-pune-bavdhan` | 13 | 6 | 3 | 3 | 1 | ✅ | ✅ Compliant |
 | `bavdhan-vs-baner-vs-kothrud-real-estate-comparison` | 3 | 13 | 6 | 2 | 1 | ✅ | ✅ Compliant |
 | `maharera-legal-due-diligence-p52100054578` | 13 | 5 | 2 | 2 | 2 | ✅ | ✅ Compliant |
+| `goel-ganga-legend-county-bavdhan-complete-guide-2026` | 16 | 4 | 3 | 3 | 3 | ✅ | ✅ Compliant |
+| `goel-ganga-legend-county-nri-investment-guide` | 9 | 3 | 3 | 1 | 1 | ✅ | ✅ Compliant |
+| `goel-ganga-legend-county-sample-flat-site-visit-checklist` | 9 | 3 | 2 | 2 | 2 | ✅ | ✅ Compliant |
 
 ## Audit Summary
 
