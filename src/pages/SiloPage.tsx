@@ -135,13 +135,21 @@ export default function SiloPage() {
               }}
             >
               {data.content.map((p, i) => (
-                <p 
+                <div 
                   key={i} 
-                  className="body-md" 
-                  style={{ color: 'var(--text-dark-muted)', fontSize: '1.1rem', lineHeight: 1.8 }}
+                  className="body-md silo-block" 
+                  style={{ color: 'var(--text-dark-muted)', fontSize: '1.08rem', lineHeight: 1.8 }}
                   dangerouslySetInnerHTML={{ __html: injectInternalLinks(p, data.slug) }}
                 />
               ))}
+              <style>{`
+                .silo-block h2 { font-family: var(--font-serif); font-size: 1.65rem; color: var(--text-dark); margin: 1.25rem 0 0.75rem; line-height: 1.25; }
+                .silo-block h3 { font-size: 1.2rem; font-weight: 800; color: var(--text-dark); margin: 1rem 0 0.5rem; }
+                .silo-block ul { padding-left: 1.25rem; display: grid; gap: 0.5rem; margin: 0.5rem 0; }
+                .silo-block table { width: 100%; border-collapse: collapse; margin: 1rem 0; background: #FFFFFF; border-radius: 12px; overflow: hidden; border: 1px solid rgba(180, 83, 9, 0.2); }
+                .silo-block th { background: #0F172A; color: #FEF08A; text-align: left; padding: 0.85rem 1rem; font-size: 0.85rem; text-transform: uppercase; letter-spacing: 0.06em; }
+                .silo-block td { padding: 0.85rem 1rem; border-top: 1px solid rgba(15, 23, 42, 0.08); font-size: 0.95rem; color: var(--text-dark); }
+              `}</style>
               <div style={{ marginTop: '2rem', display: 'grid', gap: '1rem' }}>
                 <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', fontWeight: 700, color: 'var(--text-dark)' }}>
                   <CheckCircle2 size={20} style={{ color: 'var(--accent)' }} />

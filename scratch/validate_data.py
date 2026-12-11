@@ -27,7 +27,10 @@ VALID_SILOS = {
     'sports-township-pune-stadium-life',
     'luxury-4bhk-flats-pune',
     'luxury-5bhk-duplex-penthouse-flats-pune',
-    'luxury-residences-pune-west'
+    'luxury-residences-pune-west',
+    'goel-ganga-legend-bavdhan',
+    'goel-ganga-legend-price-list',
+    'goel-ganga-legend-reviews-possession'
 }
 
 VALID_INSIGHTS = {
@@ -113,15 +116,15 @@ def validate_silo_data():
         # Parse the block between this key and next key (or end of object)
         start_idx = match.start()
         # Find next block or end
-        next_match = re.search(r'\n\s*(\w+):\s*\{\s*slug:', content[start_idx+1:])
+        next_match = re.search(r'\n\s*[\'"]?([a-zA-Z0-9\.\-_]+)[\'"]?:\s*\{\s*slug:', content[start_idx+1:])
         block_end = len(content) if not next_match else start_idx + 1 + next_match.start()
         block_text = content[start_idx:block_end]
         
         # Check content paragraph strings
         paragraphs = re.findall(r'content:\s*\[([\s\S]*?)\],', block_text)
         for block_p in paragraphs:
-            # Match strings inside quotes
-            p_strings = re.findall(r'\'([^\']+)\'', block_p)
+            # Match strings inside single quotes (respecting escaped \')
+            p_strings = re.findall(r'\'((?:[^\'\\]|\\.)*)\'', block_p)
             for i, p_str in enumerate(p_strings):
                 p_errors = check_html_tags(p_str, f"Silo {slug} -> Content Para {i+1}")
                 errors.extend(p_errors)

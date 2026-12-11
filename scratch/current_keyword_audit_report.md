@@ -30,6 +30,9 @@ This report audits the density and distribution of high-intent brand, configurat
 | `luxury-4bhk-flats-pune` | 32 | 9 | 9 | 18 | 10 | ✅ | ✅ Compliant |
 | `luxury-5bhk-duplex-penthouse-flats-pune` | 17 | 6 | 6 | 15 | 0 | ✅ | ✅ Compliant |
 | `luxury-residences-pune-west` | 16 | 6 | 8 | 16 | 4 | ✅ | ✅ Compliant |
+| `goel-ganga-legend-bavdhan` | 42 | 18 | 2 | 4 | 8 | ✅ | ✅ Compliant |
+| `goel-ganga-legend-price-list` | 24 | 12 | 2 | 1 | 13 | ✅ | ✅ Compliant |
+| `goel-ganga-legend-reviews-possession` | 21 | 11 | 3 | 2 | 1 | ✅ | ✅ Compliant |
 | `bavdhan-real-estate-investment-2026` | 30 | 59 | 26 | 32 | 4 | ✅ | ✅ Compliant |
 | `cost-of-living-bavdhan-pune` | 37 | 54 | 17 | 24 | 17 | ✅ | ✅ Compliant |
 | `bavdhan-vs-hinjewadi-real-estate` | 42 | 35 | 12 | 15 | 2 | ✅ | ✅ Compliant |

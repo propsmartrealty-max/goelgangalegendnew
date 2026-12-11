@@ -690,4 +690,79 @@ export const siloData: Record<string, SiloData> = {
       { question: "Which banks have pre-approved the project for home loans?", answer: "Home loans are pre-approved by major nationalized and private banks including SBI, HDFC, ICICI, and Axis Bank." }
     ]
   },
+  'goel-ganga-legend-bavdhan': {
+    slug: 'goel-ganga-legend-bavdhan',
+    title: 'Goel Ganga Legend Bavdhan | Official Price, Plans & RERA',
+    heading: 'Goel Ganga Legend Bavdhan — Official Township Dossier',
+    subheading: 'West Pune\'s Flagship 30-Acre Sports-First Sanctuary near Chandni Chowk',
+    description: 'Official 2026 dossier for Goel Ganga Legend Bavdhan (Goel Ganga Legend County). Explore 2, 3, 3.5 & 4 BHK floor plans, ₹1.77 Cr* pricing, 9+ sports academies & MahaRERA P52100054578.',
+    keywords: 'Goel Ganga Legend Bavdhan, Ganga Legend Bavdhan, Goel Ganga Legend County Bavdhan, Goel Ganga Legends Bavdhan, Goel Ganga Bavdhan, Goel Ganga Legend price, Goel Ganga Legend floor plan, MahaRERA P52100054578, गोएल गंगा लीजेंड बावधन',
+    content: [
+      '<h2>Overview of Goel Ganga Legend Bavdhan</h2><p><strong>Goel Ganga Legend Bavdhan</strong> (officially registered as Goel Ganga Legend County under MahaRERA <strong>P52100054578</strong>) is West Pune\'s landmark 30-acre integrated sports township located along NDA Road near Chandni Chowk. Engineered by Goel Ganga Developments—bringing a 40-year legacy and over 40,000 delivered homes—the estate dedicates 12.5 acres exclusively to professional sports infrastructure and protected green open spaces.</p>',
+      '<h2>2026 Configuration &amp; Specification Matrix</h2><table><thead><tr><th>Configuration</th><th>Usable Carpet Area</th><th>Starting Price</th><th>Key Highlights</th></tr></thead><tbody><tr><td>2 BHK Smart</td><td>~780 Sq.Ft.</td><td>₹95 Lakhs*</td><td>High rental yield near Hinjewadi IT Park</td></tr><tr><td>3 BHK Luxe</td><td>1,124 Sq.Ft.</td><td>₹1.77 Cr*</td><td>Double-aspect NDA hill &amp; stadium views</td></tr><tr><td>3.5 BHK Premium</td><td>1,380 Sq.Ft.</td><td>₹2.10 Cr*</td><td>Dedicated home office / study lounge</td></tr><tr><td>4 BHK Sky Duplex</td><td>2,150+ Sq.Ft.</td><td>₹2.90 Cr*</td><td>Combined panoramic luxury layout</td></tr></tbody></table>',
+      '<h2>International Sports Academies Inside the Township</h2><p>Unlike conventional residential complexes in Bavdhan that offer a single small clubhouse, Goel Ganga Legend Bavdhan integrates 9+ coached international sports academies directly inside the gated perimeter. Active facilities include the <strong>Michael Phelps Swimming Academy</strong> with temperature-regulated Olympic lanes, the <strong>South United Football Academy</strong> on FIFA-standard turf, and <strong>MS Dhoni\'s Tagda Raho</strong> functional strength center. Resident families receive priority enrollment and subsidized coaching privileges.</p>',
+      '<h2>The Living Blueprint™: 7 Pillars of Longevity Architecture</h2><p>Every tower at Goel Ganga Legend Bavdhan incorporates India\'s first Longevity District engineering: continuous PM2.5 indoor air filtration keeping particulates below 10 µg/m³, food-grade SS 304 water storage with copper delivery pathways, circadian biological lighting, zero-VOC breathable wall finishes, 35 dB acoustic DGU glazing, biophilic vertical gardens, and copper bio-earthing grids.</p>',
+      '<h2>Strategic Connectivity &amp; Social Infrastructure</h2><p>Positioned 3 minutes from the upgraded Chandni Chowk multi-level flyover on NH-48, Goel Ganga Legend Bavdhan delivers seamless commutes: 5 minutes to Kothrud, 12 minutes to Baner &amp; Balewadi High Street, and 15–20 minutes to Hinjewadi IT Park Phase 1. Premier schools including Ryan International School (5 mins), Sri Chaitanya (8 mins), and MIT World Peace University (12 mins), along with Chellaram Hospital (6 mins) and Sahyadri Hospital (10 mins), surround the township.</p>',
+      '<h2>Legal Transparency &amp; Bank Approvals</h2><p>Every phase of Goel Ganga Legend Bavdhan carries 100% clear freehold title, PMC and PMRDA sanctioned layouts, municipal water supply, and MahaRERA registration <strong>P52100054578</strong>. Home loans are pre-approved by SBI, HDFC Bank, ICICI Bank, Axis Bank, and Bank of Baroda for rapid sanctioning.</p>'
+    ],
+    faq: [
+      { question: "What is the official name and MahaRERA number of Goel Ganga Legend Bavdhan?", answer: "The project is officially registered as Goel Ganga Legend County under MahaRERA number P52100054578." },
+      { question: "What is the starting price at Goel Ganga Legend Bavdhan?", answer: "Luxury 2 BHK homes start at ₹95 Lakhs*, 3 BHK Luxe residences start at ₹1.77 Cr*, and 3.5 BHK Premium residences start at ₹2.10 Cr*." },
+      { question: "Where exactly is Goel Ganga Legend Bavdhan located?", answer: "It is located at Sr. No. 34, NDA Road, Bavdhan Budruk, Pune 411021—just 3 minutes from Chandni Chowk." },
+      { question: "Which sports academies operate inside Goel Ganga Legend Bavdhan?", answer: "The township hosts the Michael Phelps Swimming Academy, South United Football Academy, MS Dhoni's Tagda Raho center, plus tennis, cricket, and badminton courts." },
+      { question: "What construction technology is used at Goel Ganga Legend Bavdhan?", answer: "The towers are constructed using precision Mivan Aluminum Formwork technology for superior earthquake resistance and smooth finishes." },
+      { question: "How far is Hinjewadi IT Park from Goel Ganga Legend Bavdhan?", answer: "Hinjewadi IT Park Phase 1 is approximately 15–20 minutes away via the Mumbai-Bangalore Highway bypass." },
+      { question: "Does Goel Ganga Legend Bavdhan have PMC municipal water?", answer: "Yes, the township benefits from PMC municipal water supply alongside rainwater harvesting and a dedicated sewage treatment plant." },
+      { question: "Can I visit a ready sample flat at Goel Ganga Legend Bavdhan?", answer: "Yes, show apartments are open daily from 9:00 AM to 8:00 PM with complimentary chauffeur pickup on request." }
+    ]
+  },
+  'goel-ganga-legend-price-list': {
+    slug: 'goel-ganga-legend-price-list',
+    title: 'Goel Ganga Legend Bavdhan Price List [2026] | 2–5 BHK',
+    heading: 'Goel Ganga Legend Bavdhan — 2026 Price List & Payment Plan',
+    subheading: 'Transparent All-Inclusive Cost Sheet, Carpet Areas & Bank Loan Breakdown',
+    description: 'Check the updated 2026 Goel Ganga Legend Bavdhan price list. 2 BHK from ₹95L*, 3 BHK (1124 sq.ft.) from ₹1.77 Cr*, 3.5 BHK from ₹2.10 Cr*, 4 & 5 BHK duplexes. MahaRERA P52100054578.',
+    keywords: 'Goel Ganga Legend Bavdhan price, Goel Ganga Legend price list, Ganga Legend County price, 3 BHK price in Bavdhan, 3.5 BHK price Bavdhan, Goel Ganga Legend cost sheet, MahaRERA P52100054578',
+    content: [
+      '<h2>Updated 2026 Price Sheet — Goel Ganga Legend Bavdhan</h2><p>Homebuyers evaluating <strong>Goel Ganga Legend Bavdhan</strong> receive complete RERA-carpet transparency with zero hidden loading charges. Every price tier below includes access to the 12.5-acre sports arena, multi-level clubhouse, and Longevity District infrastructure under MahaRERA <strong>P52100054578</strong>.</p>',
+      '<table><thead><tr><th>Unit Type</th><th>RERA Carpet Area</th><th>Base Agreement Value</th><th>Estimated Stamp Duty (7%) &amp; Reg.</th></tr></thead><tbody><tr><td>2 BHK Contemporary</td><td>~780 Sq.Ft.</td><td>₹95 Lakhs* Onwards</td><td>~₹6.95 Lakhs</td></tr><tr><td>3 BHK Luxe</td><td>1,124 Sq.Ft.</td><td>₹1.77 Cr* Onwards</td><td>~₹12.69 Lakhs</td></tr><tr><td>3.5 BHK + Study</td><td>1,380 Sq.Ft.</td><td>₹2.10 Cr* Onwards</td><td>~₹15.00 Lakhs</td></tr><tr><td>4 BHK Combined Duplex</td><td>2,150+ Sq.Ft.</td><td>₹2.90 Cr* Onwards</td><td>~₹20.60 Lakhs</td></tr><tr><td>5 BHK Penthouse</td><td>2,650+ Sq.Ft.</td><td>₹3.40 Cr* Onwards</td><td>~₹24.10 Lakhs</td></tr></tbody></table>',
+      '<h2>Flexible Construction-Linked Payment Plans &amp; Subvention</h2><p>To maximize buyer liquidity, Goel Ganga Legend Bavdhan offers milestone-based construction-linked payment schedules aligned with MahaRERA escrow guidelines. Eligible salaried and NRI buyers can also lock in preferential home loan interest rates starting from ~8.35% p.a. through pre-approved desks at SBI, HDFC, ICICI, and Axis Bank.</p>',
+      '<h2>Why Goel Ganga Legend Bavdhan Commands Strong Resale Value</h2><p>In West Pune, standalone apartments without sports or green infrastructure depreciate faster in competitive rental markets. By contrast, residences inside Goel Ganga Legend Bavdhan achieve <strong>15–20% higher capital appreciation</strong> and ~4.2% gross rental yields because corporate families and expats actively pay a premium for gated sports academies and clean NDA hill air.</p>',
+      '<h2>Zero-Brokerage Direct Developer Desk</h2><p>Booking directly through the official Goel Ganga Legend Bavdhan sales desk ensures priority floor-rise selection (NDA hill-facing or stadium-facing units), spot-booking benefits, and zero brokerage fees. Download the itemized cost sheet or request a personalized EMI &amp; on-road price calculation today.</p>'
+    ],
+    faq: [
+      { question: "What is the 3 BHK price in Goel Ganga Legend Bavdhan?", answer: "3 BHK Luxe residences (1,124 sq. ft. usable carpet area) start at ₹1.77 Cr* onwards, depending on floor rise and view orientation." },
+      { question: "What is the price of a 3.5 BHK in Goel Ganga Legend Bavdhan?", answer: "Spacious 3.5 BHK residences (1,380 sq. ft. carpet with a dedicated home office/study) start at ₹2.10 Cr* onwards." },
+      { question: "Are 2 BHK flats available in Goel Ganga Legend Bavdhan?", answer: "Yes, select 2 BHK configurations start at ₹95 Lakhs* onwards." },
+      { question: "What is the stamp duty and GST on Goel Ganga Legend Bavdhan?", answer: "Maharashtra stamp duty is 7% in Pune (6% for women buyers), registration is capped at ₹30,000, and GST is 5% on under-construction residential units." },
+      { question: "Is there any brokerage fee for booking online?", answer: "No, enquiries and site visits booked through the official portal carry zero brokerage." },
+      { question: "Which banks offer pre-approved home loans?", answer: "SBI, HDFC Bank, ICICI Bank, Axis Bank, and Bank of Baroda have pre-approved the project under MahaRERA P52100054578." },
+      { question: "Can I get a customized payment plan?", answer: "Yes, construction-linked and tailored payment milestones are available upon consultation at the sales lounge." },
+      { question: "Do prices include sports academy access?", answer: "Yes, residents receive priority admission and subsidized resident membership rates across the township's sports academies." }
+    ]
+  },
+  'goel-ganga-legend-reviews-possession': {
+    slug: 'goel-ganga-legend-reviews-possession',
+    title: 'Goel Ganga Legend Bavdhan Reviews & Possession [2026]',
+    heading: 'Goel Ganga Legend Bavdhan — Reviews, Construction & Possession',
+    subheading: '4.9★ Rated by 184+ Families · Verified Mivan Quality & MahaRERA Milestones',
+    description: 'Read verified Goel Ganga Legend Bavdhan reviews (4.9★/5), Mivan construction progress, phase-wise possession dates, and an objective pros & cons analysis. MahaRERA P52100054578.',
+    keywords: 'Goel Ganga Legend Bavdhan reviews, Ganga Legend County reviews, Goel Ganga Legend possession date, Goel Ganga Legend construction status, MahaRERA P52100054578',
+    content: [
+      '<h2>Verified Homebuyer Reviews — 4.9★ Rating (184+ Reviews)</h2><p>Homeowners and investors in Pune consistently rate <strong>Goel Ganga Legend Bavdhan</strong> 4.9 out of 5 across Google and Pune West community forums. Key highlights praised by resident families include the operational 12.5-acre sports ecosystem, serene NDA hill views, and rapid 3-minute access to the Chandni Chowk interchange.</p>',
+      '<h2>Objective Pros &amp; Considerations for 2026 Buyers</h2><table><thead><tr><th>Key Strength</th><th>Verified Advantage</th></tr></thead><tbody><tr><td>Sports Infrastructure</td><td>Operational Michael Phelps Swimming, South United Football &amp; Dhoni\'s Tagda Raho inside the gate</td></tr><tr><td>Mivan Construction</td><td>Monolithic earthquake-resistant RCC formwork with zero dampness and superior acoustic insulation</td></tr><tr><td>Legal &amp; RERA Track Record</td><td>MahaRERA P52100054578, PMC/PMRDA sanctions, and 70% escrow compliance</td></tr><tr><td>Micro-Market Appreciation</td><td>Protected NDA green belt restricts oversupply in Bavdhan, supporting steady price growth</td></tr></tbody></table>',
+      '<h2>Phase-Wise Construction Status &amp; Possession Timeline</h2><p>Construction across Goel Ganga Legend Bavdhan progresses rapidly using automated Mivan shuttering cycles, delivering faster floor-to-floor completion than conventional brick-and-mortar builds. Early-phase residential towers and core sports facilities are active, while newer luxury 3 &amp; 3.5 BHK towers follow strict MahaRERA quarterly progress milestones. Ready sample apartments are available for physical inspection of ceiling heights, DGU windows, and bathroom fittings.</p>',
+      '<h2>Developer Legacy: Goel Ganga Developments</h2><p>With over 40 years in Pune real estate and 40,000+ delivered homes, Goel Ganga Developments provides institutional reliability that mitigates execution risk. Buyers can independently verify every quarterly progress report (QPR) and commencement certificate directly on the official MahaRERA portal using registration number <strong>P52100054578</strong>.</p>'
+    ],
+    faq: [
+      { question: "What is the Google rating of Goel Ganga Legend Bavdhan?", answer: "Goel Ganga Legend Bavdhan holds a 4.9★ rating across 184+ verified homeowner and visitor reviews." },
+      { question: "What is the possession status of Goel Ganga Legend Bavdhan?", answer: "Early phases and core sports infrastructure are active, while new luxury towers are progressing on schedule under MahaRERA P52100054578." },
+      { question: "Are the sports academies actually operational or only on paper?", answer: "The 12.5-acre sports zone featuring Michael Phelps Swimming Academy, South United Football Academy, and Tagda Raho is actively integrated into the township." },
+      { question: "How is the construction quality at Goel Ganga Legend Bavdhan?", answer: "Towers are built with Mivan Aluminum Formwork for monolithic structural strength, smooth wall alignment, and superior leak resistance." },
+      { question: "Are there any water or traffic issues in Bavdhan?", answer: "Legend County has PMC municipal water connections, and the completed Chandni Chowk flyover has dramatically eased highway traffic bottlenecks." },
+      { question: "How can I verify construction progress legally?", answer: "Search registration number P52100054578 on maharera.maharashtra.gov.in to view live Quarterly Progress Reports (QPR) and architect certificates." },
+      { question: "Is Goel Ganga Legend Bavdhan good for families with children?", answer: "Yes, with 9+ on-site sports academies and Ryan International School just 5 minutes away, it is purpose-built for active families." },
+      { question: "How do I book a physical site inspection?", answer: "Schedule a VIP site visit on our website to tour the sample flat, sports arena, and active construction site with a senior relationship manager." }
+    ]
+  },
 };

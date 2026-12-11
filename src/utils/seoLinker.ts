@@ -1,10 +1,12 @@
 const keywordLinks: Record<string, string> = {
   // Brand & Master
-  "goel ganga legend county bavdhan": "",
-  "goel ganga legend bavdhan": "",
-  "ganga legend bavdhan": "",
-  "goel ganga legend county": "",
-  "ganga legend county": "",
+  "goel ganga legend county bavdhan": "goel-ganga-legend-bavdhan",
+  "goel ganga legend bavdhan price": "goel-ganga-legend-price-list",
+  "goel ganga legend reviews": "goel-ganga-legend-reviews-possession",
+  "goel ganga legend bavdhan": "goel-ganga-legend-bavdhan",
+  "ganga legend bavdhan": "goel-ganga-legend-bavdhan",
+  "goel ganga legend county": "goel-ganga-legend-bavdhan",
+  "ganga legend county": "goel-ganga-legend-bavdhan",
 
   // Configuration Silos
   "goel ganga legend county bavdhan 3bhk": "3bhk-flats-bavdhan",
