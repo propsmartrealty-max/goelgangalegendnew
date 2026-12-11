@@ -109,6 +109,9 @@ export default function Footer() {
           <div>
             <h4 style={{ fontSize: '0.7rem', fontWeight: 700, letterSpacing: '0.15em', textTransform: 'uppercase', color: 'var(--accent)', marginBottom: '1.25rem' }}>Experience & Legal</h4>
             <ul style={{ listStyle: 'none', padding: 0 }}>
+              <li style={{ marginBottom: '0.75rem' }}><Link to="/goel-ganga-legend-bavdhan" className="footer-link" style={{ fontSize: '0.88rem', color: 'var(--text-white-muted)' }}>Goel Ganga Legend Bavdhan</Link></li>
+              <li style={{ marginBottom: '0.75rem' }}><Link to="/goel-ganga-legend-price-list" className="footer-link" style={{ fontSize: '0.88rem', color: 'var(--text-white-muted)' }}>2026 Price List &amp; Cost Sheet</Link></li>
+              <li style={{ marginBottom: '0.75rem' }}><Link to="/goel-ganga-legend-reviews-possession" className="footer-link" style={{ fontSize: '0.88rem', color: 'var(--text-white-muted)' }}>Reviews &amp; Possession</Link></li>
               <li style={{ marginBottom: '0.75rem' }}><Link to="/sports-township-pune" className="footer-link" style={{ fontSize: '0.88rem', color: 'var(--text-white-muted)' }}>Sports Township</Link></li>
               <li style={{ marginBottom: '0.75rem' }}><Link to="/sports-township-pune-stadium-life" className="footer-link" style={{ fontSize: '0.88rem', color: 'var(--text-white-muted)' }}>Sports Stadium Life</Link></li>
               <li style={{ marginBottom: '0.75rem' }}><Link to="/michael-phelps-swimming-pune" className="footer-link" style={{ fontSize: '0.88rem', color: 'var(--text-white-muted)' }}>Phelps Swimming</Link></li>
