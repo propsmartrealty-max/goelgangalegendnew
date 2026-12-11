@@ -39,6 +39,14 @@ export default function SiloPage() {
 
   if (!data) return <Navigate to="/" replace />;
 
+  const siloImage = data.slug.includes('3bhk')
+    ? '/floorplan-3bhk.webp'
+    : data.slug.includes('3.5')
+      ? '/floorplan-3.5bhk.webp'
+      : data.slug.includes('sports') || data.slug.includes('swimming') || data.slug.includes('dhoni')
+        ? '/gallery-football.webp'
+        : '/hero-aerial.webp';
+
   return (
     <div style={{ paddingTop: '100px' }}>
       <SEO 
@@ -46,6 +54,7 @@ export default function SiloPage() {
         description={data.description}
         keywords={data.keywords}
         canonical={`/${data.slug}`}
+        image={siloImage}
         faq={data.faq}
       />
 

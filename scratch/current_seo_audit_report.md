@@ -58,7 +58,7 @@ This report lists the status of content depth, metadata optimization, RERA compl
 | `insights/the-7-pillars-of-longevian-architecture-pune` | 97 | 199 | 724 | 0 | ✅ Verified | ❌ |
 | `insights/michael-phelps-swimming-academy-pune-bavdhan` | 95 | 181 | 378 | 0 | ✅ Verified | ❌ |
 | `insights/bavdhan-vs-baner-vs-kothrud-real-estate-comparison` | 99 | 150 | 526 | 0 | ✅ Verified | ❌ |
-| `insights/maharera-legal-due-diligence-p52100054578` | 92 | 186 | 406 | 1 | ✅ Verified | ❌ |
+| `insights/maharera-legal-due-diligence-p52100054578` | 92 | 186 | 416 | 1 | ✅ Verified | ❌ |
 
 
 ## Detailed Compliance Analysis

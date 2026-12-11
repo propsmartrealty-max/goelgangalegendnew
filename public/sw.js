@@ -1,7 +1,7 @@
 // Goel Ganga Legend County — Digital Fortress Edge Service Worker
 // Implements Stale-While-Revalidate caching, Background Sync & Offline Fortress Resiliency
 
-const CACHE_NAME = 'gglc-fortress-v3';
+const CACHE_NAME = 'gglc-fortress-v4';
 const ASSETS_TO_PRECACHE = [
   '/',
   '/favicon.svg',
@@ -20,12 +20,12 @@ const OFFLINE_FALLBACK_HTML = `
   <title>Goel Ganga Legend County — Offline Resilient Portal</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <style>
-    body { background: #06080D; color: #F8FAFC; font-family: system-ui, sans-serif; display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; padding: 20px; text-align: center; }
-    .card { background: rgba(255,255,255,0.04); border: 1px solid rgba(245,158,11,0.3); border-radius: 20px; padding: 40px 24px; max-width: 480px; backdrop-filter: blur(20px); }
-    h1 { color: #FCD34D; font-size: 22px; margin-bottom: 10px; font-weight: 800; }
-    p { color: #94A3B8; font-size: 14px; line-height: 1.6; margin-bottom: 24px; }
-    .btn { display: inline-block; background: linear-gradient(135deg, #F59E0B, #B45309); color: #0F172A; font-weight: 800; padding: 12px 24px; border-radius: 9999px; text-decoration: none; font-size: 13px; margin: 6px; }
-    .badge { display: inline-block; background: rgba(245,158,11,0.15); color: #F59E0B; font-size: 11px; font-weight: 800; padding: 4px 12px; border-radius: 9999px; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 16px; }
+    body { background: #F5EFE6; color: #0F172A; font-family: system-ui, sans-serif; display: flex; align-items: center; justify-content: center; min-height: 100vh; margin: 0; padding: 20px; text-align: center; }
+    .card { background: #FFFFFF; border: 1px solid rgba(180,83,9,0.3); border-radius: 20px; padding: 40px 24px; max-width: 480px; box-shadow: 0 20px 50px rgba(72,52,24,0.12); }
+    h1 { color: #0F172A; font-size: 22px; margin-bottom: 10px; font-weight: 800; }
+    p { color: #334155; font-size: 14px; line-height: 1.6; margin-bottom: 24px; }
+    .btn { display: inline-block; background: #0F172A; color: #FEF08A; font-weight: 800; padding: 12px 24px; border-radius: 9999px; text-decoration: none; font-size: 13px; margin: 6px; }
+    .badge { display: inline-block; background: rgba(180,83,9,0.12); color: #92400E; font-size: 11px; font-weight: 800; padding: 4px 12px; border-radius: 9999px; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 16px; }
   </style>
 </head>
 <body>
@@ -64,8 +64,8 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
 
-  // Do not intercept API requests or non-GET methods
-  if (event.request.method !== 'GET' || url.pathname.startsWith('/api/')) {
+  // Do not intercept cross-origin requests, API requests, or non-GET methods
+  if (url.origin !== self.location.origin || event.request.method !== 'GET' || url.pathname.startsWith('/api/')) {
     return;
   }
 
@@ -106,7 +106,7 @@ self.addEventListener('fetch', (event) => {
             });
           }
           return networkResponse;
-        }).catch(() => cachedResponse);
+        }).catch(() => cachedResponse || new Response('', { status: 504, statusText: 'Gateway Timeout' }));
 
         return cachedResponse || fetchPromise;
       })
