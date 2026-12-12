@@ -80,10 +80,11 @@ export default function Navbar() {
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'space-between',
+            gap: 'clamp(0.75rem, 2vw, 1.5rem)',
             padding: scrolled ? '0.45rem 1.5rem' : '0.55rem 1.75rem',
             background: scrolled
               ? 'rgba(255, 253, 249, 0.95)'
-              : 'rgba(251, 248, 243, 0.88)',
+              : 'rgba(251, 248, 243, 0.92)',
             backdropFilter: 'blur(24px)',
             WebkitBackdropFilter: 'blur(24px)',
             borderRadius: 'var(--radius-pill)',
@@ -92,8 +93,8 @@ export default function Navbar() {
             boxShadow: scrolled ? '0 12px 36px rgba(72, 52, 24, 0.14)' : '0 6px 20px rgba(72, 52, 24, 0.08)',
           }}
         >
-          {/* Left - Brand (Equalized Flex) */}
-          <div style={{ flex: 1, display: 'flex', justifyContent: 'flex-start', alignItems: 'center' }}>
+          {/* Left - Brand */}
+          <div style={{ flexShrink: 0, display: 'flex', justifyContent: 'flex-start', alignItems: 'center' }}>
             <a
               href="#"
               aria-label="Goel Ganga Legend County — Home"
@@ -103,36 +104,24 @@ export default function Navbar() {
                 alignItems: 'center',
               }}
             >
-              <div style={{
-                padding: '6px 16px',
-                background: '#ffffff',
-                borderRadius: 'var(--radius-md)',
-                border: '1px solid rgba(180, 83, 9, 0.22)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                boxShadow: '0 4px 14px rgba(72, 52, 24, 0.1)',
-                transition: 'all 0.3s ease',
-              }}>
-                <BrandLogo style={{ height: scrolled ? '54px' : '62px', width: 'auto', display: 'block', transition: 'height 0.3s ease' }} />
-              </div>
+              <BrandLogo style={{ height: scrolled ? '44px' : '50px', width: 'auto', display: 'block', transition: 'height 0.3s ease' }} />
             </a>
           </div>
 
           {/* Middle - Links (Visual Center) */}
-          <div className="hide-mobile" style={{ display: 'flex', alignItems: 'center', gap: '1.75rem' }}>
+          <div className="hide-mobile" style={{ display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 'clamp(0.85rem, 1.4vw, 1.5rem)', minWidth: 0 }}>
             {navLinks.map((link) => (
               <a
                 key={link.label}
                 href={link.href}
                 onClick={(e) => { e.preventDefault(); handleClick(link.href); }}
                 style={{
-                  fontSize: '0.75rem',
+                  fontSize: '0.73rem',
                   fontWeight: 700,
                   fontFamily: '"Outfit", sans-serif',
                   opacity: 0.85,
                   transition: 'all 0.3s',
-                  letterSpacing: '0.12em',
+                  letterSpacing: '0.1em',
                   textTransform: 'uppercase',
                   whiteSpace: 'nowrap',
                   color: 'var(--text-white)',
@@ -151,12 +140,12 @@ export default function Navbar() {
             ))}
           </div>
 
-          {/* Right - Action (Equalized Flex) */}
-          <div style={{ flex: 1, display: 'flex', justifyContent: 'flex-end', alignItems: 'center', gap: '1rem' }}>
+          {/* Right - Action */}
+          <div style={{ flexShrink: 0, display: 'flex', justifyContent: 'flex-end', alignItems: 'center', gap: '0.75rem' }}>
             <button 
               onClick={() => window.dispatchEvent(new CustomEvent('openEnquiryModal'))}
               className="btn-primary hide-mobile" 
-              style={{ padding: '0.65rem 1.75rem', fontSize: '0.70rem', letterSpacing: '0.12em', border: 'none', cursor: 'pointer' }}
+              style={{ padding: '0.65rem 1.4rem', fontSize: '0.70rem', letterSpacing: '0.1em', border: 'none', cursor: 'pointer', whiteSpace: 'nowrap' }}
             >
               BOOK VISIT
             </button>

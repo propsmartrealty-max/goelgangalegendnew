@@ -52,18 +52,7 @@ export default function Footer() {
           {/* Brand */}
           <div>
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.65rem', marginBottom: '1.25rem' }}>
-              <div style={{
-                padding: '10px 18px',
-                background: '#fff',
-                borderRadius: 'var(--radius-md)',
-                border: '1px solid rgba(180, 83, 9, 0.22)',
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'center',
-                boxShadow: '0 6px 18px rgba(72, 52, 24, 0.1)',
-              }}>
-                <BrandLogo style={{ height: '68px', width: 'auto', display: 'block' }} />
-              </div>
+              <BrandLogo style={{ height: '58px', width: 'auto', display: 'block' }} />
             </div>
             <p style={{ fontSize: '0.88rem', lineHeight: 1.7, color: 'var(--text-white-muted)', maxWidth: 280 }}>
               Pune's premier 30-acre sports-first township. Luxury 3 & 3.5 BHK residences in Bavdhan.
