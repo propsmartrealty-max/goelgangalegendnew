@@ -468,6 +468,22 @@ input, textarea, select {
   animation: float 5s ease-in-out infinite;
 }
 
+.footer-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  padding: 4px 0;
+  transition: color 0.2s ease;
+}
+
+.footer-link:hover {
+  color: var(--accent) !important;
+}
+
+.btn-primary, .btn-outline {
+  min-height: 44px;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
     animation-duration: 0.01ms !important;

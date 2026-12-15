@@ -152,7 +152,7 @@ export default function Navbar() {
             <button
               className="hide-desktop"
               onClick={() => setMobileOpen(!mobileOpen)}
-              style={{ color: 'var(--text-white)', padding: '0.5rem', background: 'none', border: 'none', cursor: 'pointer' }}
+              style={{ color: 'var(--text-white)', padding: '0.75rem', minWidth: 44, minHeight: 44, display: 'inline-flex', alignItems: 'center', justifyContent: 'center', background: 'none', border: 'none', cursor: 'pointer' }}
               aria-label="Toggle menu"
             >
               {mobileOpen ? <X size={24} /> : <Menu size={24} />}

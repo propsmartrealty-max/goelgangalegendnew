@@ -34,6 +34,8 @@ export default function Hero() {
       >
         <img
           src="/hero-aerial.webp"
+          srcSet="/hero-aerial-mobile.webp 800w, /hero-aerial.webp 1600w"
+          sizes="100vw"
           alt="Goel Ganga Legend County Grand Entrance — Luxury Sports Township in Bavdhan Pune"
           fetchPriority="high"
           loading="eager"

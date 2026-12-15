@@ -1,45 +1,45 @@
 {
-  "schema_version": "1.0",
-  "name": "Goel Ganga Legend County Bavdhan",
-  "description": "30-acre sports-first luxury residential township in Bavdhan, Pune (MahaRERA P52100054578). Offering 2, 3, 3.5, 4 & 5 BHK residences with 9+ international sports academies.",
-  "url": "https://www.goelgangalegend.com",
-  "llms_txt": "https://www.goelgangalegend.com/llms.txt",
-  "llms_full_txt": "https://www.goelgangalegend.com/llms-full.txt",
-  "sitemap": "https://www.goelgangalegend.com/sitemap.xml",
-  "feeds": [
+  "specVersion": "0.91",
+  "host": "www.goelgangalegend.com",
+  "entries": [
     {
-      "type": "rss",
-      "url": "https://www.goelgangalegend.com/feed.xml"
+      "identifier": "urn:air:www.goelgangalegend.com:docs:llms-txt",
+      "displayName": "Goel Ganga Legend County, Bavdhan — AI Knowledge Base",
+      "type": "text/markdown",
+      "url": "https://www.goelgangalegend.com/llms.txt",
+      "representativeQueries": [
+        "What is Goel Ganga Legend County Bavdhan price?",
+        "What is the MahaRERA number of Goel Ganga Legend County?",
+        "Which sports academies are in Goel Ganga Legend County?"
+      ]
     },
     {
-      "type": "json-feed",
-      "url": "https://www.goelgangalegend.com/feed.json"
+      "identifier": "urn:air:www.goelgangalegend.com:docs:llms-full-txt",
+      "displayName": "Goel Ganga Legend County, Bavdhan — Full Silo & Insights Dossier",
+      "type": "text/markdown",
+      "url": "https://www.goelgangalegend.com/llms-full.txt",
+      "representativeQueries": [
+        "Compare 3 BHK and 3.5 BHK floor plans at Goel Ganga Legend County Bavdhan",
+        "Goel Ganga Legend County Bavdhan reviews and possession status"
+      ]
     },
     {
-      "type": "property-feed",
-      "url": "https://www.goelgangalegend.com/google-property-feed.xml"
+      "identifier": "urn:air:www.goelgangalegend.com:feed:json",
+      "displayName": "Goel Ganga Legend County, Bavdhan — JSON Feed 1.1",
+      "type": "application/feed+json",
+      "url": "https://www.goelgangalegend.com/feed.json",
+      "representativeQueries": [
+        "List all pages and articles for Goel Ganga Legend County Bavdhan"
+      ]
     },
     {
-      "type": "video-sitemap",
-      "url": "https://www.goelgangalegend.com/video-sitemap.xml"
-    }
-  ],
-  "endpoints": [
-    {
-      "name": "property_feed",
-      "method": "GET",
+      "identifier": "urn:air:www.goelgangalegend.com:feed:property-xml",
+      "displayName": "Goel Ganga Legend County, Bavdhan — Property Inventory Feed",
+      "type": "application/xml",
       "url": "https://www.goelgangalegend.com/api/google-property-feed",
-      "description": "Structured XML feed of residential configurations, pricing, and MahaRERA details."
-    },
-    {
-      "name": "lead_enquiry",
-      "method": "POST",
-      "url": "https://www.goelgangalegend.com/api/lead",
-      "description": "Submit buyer enquiry or schedule a site visit."
+      "representativeQueries": [
+        "Get available 2, 3, 3.5, 4 & 5 BHK configurations and prices in Bavdhan"
+      ]
     }
-  ],
-  "contact": {
-    "email": "sales@goelgangalegend.com",
-    "telephone": "+917744009295"
-  }
+  ]
 }

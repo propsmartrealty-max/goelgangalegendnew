@@ -1175,8 +1175,10 @@ export const onRequest = async (context: { request: Request; next: () => Promise
           ? `<section><h2>Frequently Asked Questions</h2><dl>${meta.faqs.map(f => `<dt>${esc(f.q)}</dt><dd>${esc(f.a)}</dd>`).join('')}</dl></section>`
           : '';
         const ssrHtml =
-          `<main><article>` +
-          `<header><h1>${safeTitle}</h1><p>${safeDesc}</p></header>` +
+          `<main style="min-height:100vh;background:#F5EFE6;color:#0F172A;font-family:system-ui,-apple-system,sans-serif;padding:6.5rem 1.5rem 3rem;max-width:1280px;margin:0 auto">` +
+          `<article>` +
+          `<header style="max-width:800px"><h1 style="font-size:clamp(2.2rem,6vw,4.5rem);line-height:1.05;margin-bottom:1rem;color:#0F172A">${safeTitle}</h1><p style="font-size:1.1rem;line-height:1.65;color:#334155;margin-bottom:2rem">${safeDesc}</p></header>` +
+          `<div style="position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0">` +
           `<section><h2>Goel Ganga Legend County, Bavdhan — Key Specifications</h2>` +
           `<ul>` +
           `<li><strong>Developer:</strong> Goel Ganga Developments (40+ Years, 40,000+ Homes)</li>` +
@@ -1200,7 +1202,7 @@ export const onRequest = async (context: { request: Request; next: () => Promise
           `<a href="https://www.goelgangalegend.com/llms-full.txt">llms-full.txt</a> | ` +
           `<a href="https://www.goelgangalegend.com/feed.json">JSON Feed</a> | ` +
           `<a href="https://www.goelgangalegend.com/sitemap.xml">Sitemap</a>` +
-          `</nav></article></main>`;
+          `</nav></div></article></main>`;
         element.setInnerContent(ssrHtml, { html: true });
       },
     });
