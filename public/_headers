@@ -15,7 +15,7 @@
   Server-Timing: cfEdge;dur=1, cfCache;desc="HIT", cfTier1;dur=0
   Cache-Tag: gglc-production, gglc-edge
   Vary: Accept-Encoding, Sec-Fetch-Dest, Accept
-  Link: </hero-aerial.webp>; rel="preload"; as="image"; type="image/webp"
+  Link: </hero-aerial.webp>; rel="preload"; as="image"; type="image/webp", <https://www.goelgangalegend.com/sitemap.xml>; rel="sitemap"; type="application/xml", <https://www.goelgangalegend.com/feed.xml>; rel="alternate"; type="application/rss+xml", <https://www.goelgangalegend.com/feed.json>; rel="alternate"; type="application/feed+json", <https://www.goelgangalegend.com/llms.txt>; rel="llms-txt"
 
 # Immutable Caching for Bundled Static Assets (Vite hash-named files)
 /assets/*
@@ -50,18 +50,24 @@
   Cache-Control: public, max-age=86400, stale-while-revalidate=604800
   Content-Type: image/x-icon
 
-# SEO Feeds and Machine-Readable XML Documents
+# SEO Feeds and Machine-Readable XML / JSON Documents
 /sitemap.xml
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
   Content-Type: application/xml; charset=utf-8
+  X-Robots-Tag: all
+  Access-Control-Allow-Origin: *
 
 /video-sitemap.xml
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
   Content-Type: application/xml; charset=utf-8
+  X-Robots-Tag: all
+  Access-Control-Allow-Origin: *
 
 /google-property-feed.xml
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
   Content-Type: application/xml; charset=utf-8
+  X-Robots-Tag: all
+  Access-Control-Allow-Origin: *
 
 /robots.txt
   Cache-Control: public, max-age=3600
@@ -70,6 +76,14 @@
 /feed.xml
   Cache-Control: public, max-age=3600, stale-while-revalidate=86400
   Content-Type: application/rss+xml; charset=utf-8
+  X-Robots-Tag: all
+  Access-Control-Allow-Origin: *
+
+/feed.json
+  Cache-Control: public, max-age=3600, stale-while-revalidate=86400
+  Content-Type: application/feed+json; charset=utf-8
+  X-Robots-Tag: all
+  Access-Control-Allow-Origin: *
 
 /manifest.json
   Cache-Control: public, max-age=86400
@@ -79,11 +93,13 @@
   Cache-Control: public, max-age=86400
   Content-Type: text/plain; charset=utf-8
   X-Robots-Tag: all
+  Access-Control-Allow-Origin: *
 
 /llms-full.txt
   Cache-Control: public, max-age=86400
   Content-Type: text/plain; charset=utf-8
   X-Robots-Tag: all
+  Access-Control-Allow-Origin: *
 
 /.well-known/security.txt
   Cache-Control: public, max-age=86400

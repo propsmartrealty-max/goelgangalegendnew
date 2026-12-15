@@ -464,6 +464,14 @@ export const onRequest = async (context: {{ request: Request; next: () => Promis
     'X-Robots-Tag',
     isPreviewHost ? 'noindex, nofollow' : 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
   );
+  response.headers.set('X-SSR-Engine', 'Cloudflare-Edge-HTMLRewriter');
+  response.headers.set(
+    'Link',
+    '<https://www.goelgangalegend.com/sitemap.xml>; rel="sitemap"; type="application/xml", ' +
+    '<https://www.goelgangalegend.com/feed.xml>; rel="alternate"; type="application/rss+xml", ' +
+    '<https://www.goelgangalegend.com/feed.json>; rel="alternate"; type="application/feed+json", ' +
+    '<https://www.goelgangalegend.com/llms.txt>; rel="llms-txt"'
+  );
 
   // 4. Cloudflare Streaming HTMLRewriter - Sub-millisecond stream transformations for Googlebot & Users
   const rewriter = new HTMLRewriter()
@@ -541,18 +549,42 @@ export const onRequest = async (context: {{ request: Request; next: () => Promis
         element.append(injections, {{ html: true }});
       }},
     }})
-    .on('body', {{
+    .on('#root', {{
       element(element) {{
         const esc = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
         const safeTitle = esc(meta.title);
         const safeDesc = esc(meta.description);
         const faqHtml = meta.faqs && meta.faqs.length > 0
-          ? `<dl>${{meta.faqs.map(f => `<dt>${{esc(f.q)}}</dt><dd>${{esc(f.a)}}</dd>`).join('')}}</dl>`
+          ? `<section><h2>Frequently Asked Questions</h2><dl>${{meta.faqs.map(f => `<dt>${{esc(f.q)}}</dt><dd>${{esc(f.a)}}</dd>`).join('')}}</dl></section>`
           : '';
-        element.append(
-          `<noscript><main><h1>${{safeTitle}}</h1><p>${{safeDesc}}</p><p><strong>MahaRERA:</strong> P52100054578 | <strong>Location:</strong> NDA Road, Near Chandni Chowk, Bavdhan, Pune 411021 | <strong>Scale:</strong> 30-Acre Sports Township | <strong>Pricing:</strong> 3 BHK from ₹1.77 Cr*, 3.5 BHK from ₹2.10 Cr*</p>${{faqHtml}}<nav><a href="https://www.goelgangalegend.com/">Home</a> | <a href="https://www.goelgangalegend.com/3bhk-flats-bavdhan">3 BHK Bavdhan</a> | <a href="https://www.goelgangalegend.com/3.5-bhk-flats-bavdhan">3.5 BHK Bavdhan</a> | <a href="https://www.goelgangalegend.com/llms-full.txt">AI Knowledge Base</a></nav></main></noscript>`,
-          {{ html: true }}
-        );
+        const ssrHtml =
+          `<main><article>` +
+          `<header><h1>${{safeTitle}}</h1><p>${{safeDesc}}</p></header>` +
+          `<section><h2>Goel Ganga Legend County, Bavdhan — Key Specifications</h2>` +
+          `<ul>` +
+          `<li><strong>Developer:</strong> Goel Ganga Developments (40+ Years, 40,000+ Homes)</li>` +
+          `<li><strong>MahaRERA Registration:</strong> P52100054578</li>` +
+          `<li><strong>Address:</strong> Sr. No. 34, NDA Road, Near Chandni Chowk, Bavdhan Budruk, Pune 411021</li>` +
+          `<li><strong>Township Scale:</strong> 30-Acre Integrated Sports Township (12.5-Acre Sports Arena)</li>` +
+          `<li><strong>Configurations &amp; Pricing:</strong> 2 BHK from ₹95 Lakhs* | 3 BHK (1,124 Sq.Ft.) from ₹1.77 Cr* | 3.5 BHK (1,380 Sq.Ft.) from ₹2.10 Cr* | 4 BHK Duplex from ₹2.90 Cr* | 5 BHK Penthouse from ₹3.40 Cr*</li>` +
+          `<li><strong>Sports Academies:</strong> Michael Phelps Swimming Academy, South United Football Academy, MS Dhoni's Tagda Raho</li>` +
+          `</ul></section>` +
+          `${{faqHtml}}` +
+          `<nav aria-label="Primary Township Navigation">` +
+          `<a href="https://www.goelgangalegend.com/">Home</a> | ` +
+          `<a href="https://www.goelgangalegend.com/goel-ganga-legend-bavdhan">Goel Ganga Legend Bavdhan</a> | ` +
+          `<a href="https://www.goelgangalegend.com/goel-ganga-legend-price-list">2026 Price List</a> | ` +
+          `<a href="https://www.goelgangalegend.com/goel-ganga-legend-county-floor-plans">Floor Plans</a> | ` +
+          `<a href="https://www.goelgangalegend.com/goel-ganga-legend-county-amenities">Amenities</a> | ` +
+          `<a href="https://www.goelgangalegend.com/goel-ganga-legend-county-location-connectivity">Location</a> | ` +
+          `<a href="https://www.goelgangalegend.com/3bhk-flats-bavdhan">3 BHK Bavdhan</a> | ` +
+          `<a href="https://www.goelgangalegend.com/3.5-bhk-flats-bavdhan">3.5 BHK Bavdhan</a> | ` +
+          `<a href="https://www.goelgangalegend.com/llms.txt">llms.txt</a> | ` +
+          `<a href="https://www.goelgangalegend.com/llms-full.txt">llms-full.txt</a> | ` +
+          `<a href="https://www.goelgangalegend.com/feed.json">JSON Feed</a> | ` +
+          `<a href="https://www.goelgangalegend.com/sitemap.xml">Sitemap</a>` +
+          `</nav></article></main>`;
+        element.setInnerContent(ssrHtml, {{ html: true }});
       }},
     }});
 

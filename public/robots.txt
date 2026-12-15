@@ -14,6 +14,20 @@ Disallow: /google-credentials.json
 User-agent: Googlebot
 Allow: /
 Allow: /api/google-property-feed
+Allow: /feed.json
+Allow: /feed.xml
+Allow: /llms.txt
+Allow: /llms-full.txt
+
+User-agent: Bingbot
+Allow: /
+Allow: /feed.json
+Allow: /feed.xml
+Allow: /llms.txt
+
+User-agent: DuckDuckBot
+Allow: /
+Allow: /feed.json
 Allow: /llms.txt
 
 User-agent: Googlebot-Image
