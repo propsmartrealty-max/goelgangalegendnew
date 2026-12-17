@@ -1162,6 +1162,7 @@ export const onRequest = async (context: { request: Request; next: () => Promise
   response.headers.set('X-SSR-Engine', 'Cloudflare-Edge-HTMLRewriter');
   response.headers.set(
     'Link',
+    '<https://www.goelgangalegend.com/.well-known/api-catalog>; rel="api-catalog"; type="application/linkset+json", ' +
     '<https://www.goelgangalegend.com/sitemap.xml>; rel="sitemap"; type="application/xml", ' +
     '<https://www.goelgangalegend.com/feed.xml>; rel="alternate"; type="application/rss+xml", ' +
     '<https://www.goelgangalegend.com/feed.json>; rel="alternate"; type="application/feed+json", ' +

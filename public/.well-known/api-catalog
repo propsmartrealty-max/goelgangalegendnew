@@ -1,0 +1,25 @@
+{
+  "linkset": [
+    {
+      "anchor": "https://www.goelgangalegend.com/api",
+      "service-desc": [
+        {
+          "href": "https://www.goelgangalegend.com/api/openapi.json",
+          "type": "application/openapi+json"
+        }
+      ],
+      "service-doc": [
+        {
+          "href": "https://www.goelgangalegend.com/llms.txt",
+          "type": "text/markdown"
+        }
+      ],
+      "status": [
+        {
+          "href": "https://www.goelgangalegend.com/api/health",
+          "type": "application/json"
+        }
+      ]
+    }
+  ]
+}
