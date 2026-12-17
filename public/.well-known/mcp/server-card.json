@@ -1,0 +1,66 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/server-card/1.0.json",
+  "serverInfo": {
+    "name": "goel-ganga-legend-county-mcp",
+    "title": "Goel Ganga Legend County, Bavdhan — Official MCP Server",
+    "version": "1.0.0",
+    "description": "Official Model Context Protocol server for Goel Ganga Legend County, Bavdhan, Pune (MahaRERA P52100054578). Query 2, 3, 3.5, 4 & 5 BHK configurations, 2026 pricing, 12.5-acre sports academies, and submit buyer enquiries."
+  },
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://www.goelgangalegend.com/mcp"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    },
+    "prompts": {
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "get_project_overview",
+      "description": "Get official 2026 configurations, RERA carpet areas, pricing, sports academies, and MahaRERA P52100054578 details for Goel Ganga Legend County, Bavdhan, Pune.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "configuration": {
+            "type": "string",
+            "description": "Optional filter: 2 BHK, 3 BHK, 3.5 BHK, 4 BHK, or 5 BHK"
+          }
+        }
+      }
+    },
+    {
+      "name": "check_maharera_compliance",
+      "description": "Verify MahaRERA registration P52100054578, PMC/PMRDA sanctions, and pre-approved bank home loan list.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {}
+      }
+    }
+  ],
+  "resources": [
+    {
+      "uri": "https://www.goelgangalegend.com/llms.txt",
+      "name": "Project AI Knowledge Base",
+      "mimeType": "text/markdown"
+    },
+    {
+      "uri": "https://www.goelgangalegend.com/llms-full.txt",
+      "name": "Complete 30-Silo & 17-Article Dossier",
+      "mimeType": "text/markdown"
+    }
+  ],
+  "prompts": [
+    {
+      "name": "compare_configurations",
+      "description": "Compare 2, 3, 3.5, 4 & 5 BHK residences at Goel Ganga Legend County, Bavdhan."
+    }
+  ]
+}
