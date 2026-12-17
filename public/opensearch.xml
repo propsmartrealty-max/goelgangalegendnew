@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<OpenSearchDescription xmlns="http://a9.com/-/spec/opensearch/1.1/">
+  <ShortName>Goel Ganga Legend County</ShortName>
+  <Description>Search Goel Ganga Legend County, Bavdhan, Pune — 2, 3, 3.5, 4 &amp; 5 BHK residences, pricing, floor plans, sports academies &amp; MahaRERA P52100054578.</Description>
+  <Url type="application/json" template="https://www.goelgangalegend.com/api/search?q={searchTerms}" />
+  <Url type="text/html" template="https://www.goelgangalegend.com/?s={searchTerms}" />
+  <InputEncoding>UTF-8</InputEncoding>
+  <OutputEncoding>UTF-8</OutputEncoding>
+</OpenSearchDescription>
