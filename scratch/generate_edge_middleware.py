@@ -511,6 +511,7 @@ export const onRequest = async (context: {{ request: Request; next: () => Promis
     pathname.endsWith('.xml') ||
     pathname.endsWith('.json') ||
     pathname.endsWith('.txt') ||
+    pathname.endsWith('.md') ||
     pathname.endsWith('.js') ||
     pathname.endsWith('.css')
   ) {{

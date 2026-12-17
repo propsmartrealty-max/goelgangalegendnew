@@ -1,4 +1,4 @@
-// Cloudflare Pages Function: /api/search
+// Cloudflare Pages Function: /api/search & /.well-known/search
 // Structured JSON & Markdown search endpoint for AI agents and OpenSearch clients
 
 const SEARCH_INDEX = [
@@ -17,28 +17,56 @@ const SEARCH_INDEX = [
 export const onRequestGet = async (context: { request: Request }) => {
   const url = new URL(context.request.url);
   const q = (url.searchParams.get('q') || url.searchParams.get('query') || '').trim().toLowerCase();
+  const tokens = q.split(/\s+/).filter(Boolean);
 
-  const matches = q
-    ? SEARCH_INDEX.filter(
-        (item) =>
-          item.title.toLowerCase().includes(q) ||
-          item.summary.toLowerCase().includes(q) ||
-          item.url.toLowerCase().includes(q)
-      )
+  const scored = tokens.length
+    ? SEARCH_INDEX.map((item) => {
+        const hay = `${item.title} ${item.summary} ${item.url}`.toLowerCase();
+        const score = tokens.reduce((acc, tok) => acc + (hay.includes(tok) ? 1 : 0), 0);
+        return { item, score };
+      })
+        .filter((entry) => entry.score > 0)
+        .sort((a, b) => b.score - a.score)
+        .map((entry) => entry.item)
     : SEARCH_INDEX;
+
+  const results = scored.length > 0 ? scored : SEARCH_INDEX.slice(0, 5);
+  const accept = (context.request.headers.get('accept') || '').toLowerCase();
+
+  if (accept.includes('text/markdown')) {
+    const mdLines = [
+      `# Search Results: ${q || 'Goel Ganga Legend County, Bavdhan'}`,
+      '',
+      `> **Project**: Goel Ganga Legend County, Bavdhan, Pune | **MahaRERA**: P52100054578`,
+      `> **Matches**: ${results.length}`,
+      '',
+      ...results.map((r, i) => `${i + 1}. **[${r.title}](${r.url})**\n   ${r.summary}`),
+      '',
+    ];
+    return new Response(mdLines.join('\n'), {
+      status: 200,
+      headers: {
+        'Content-Type': 'text/markdown; charset=utf-8',
+        'Vary': 'Accept',
+        'Access-Control-Allow-Origin': '*',
+        'Cache-Control': 'public, max-age=3600',
+      },
+    });
+  }
 
   return new Response(
     JSON.stringify({
       query: q,
-      total: matches.length,
+      total: results.length,
       project: 'Goel Ganga Legend County, Bavdhan, Pune',
       maharera: 'P52100054578',
-      results: matches.length > 0 ? matches : SEARCH_INDEX.slice(0, 5),
+      results,
     }),
     {
       status: 200,
       headers: {
         'Content-Type': 'application/json; charset=utf-8',
+        'Vary': 'Accept',
         'Access-Control-Allow-Origin': '*',
         'Cache-Control': 'public, max-age=3600',
       },
