@@ -1,0 +1,45 @@
+{
+  "name": "Goel Ganga Legend County, Bavdhan Agent",
+  "version": "1.0.0",
+  "description": "Official A2A concierge agent for Goel Ganga Legend County, Bavdhan, Pune (MahaRERA P52100054578). Provides 2-5 BHK pricing, floor plans, sports academy details, and buyer enquiry support.",
+  "url": "https://www.goelgangalegend.com/a2a",
+  "provider": {
+    "organization": "Goel Ganga Developments",
+    "url": "https://www.goelgangalegend.com/"
+  },
+  "documentationUrl": "https://www.goelgangalegend.com/llms.txt",
+  "supportedInterfaces": [
+    {
+      "url": "https://www.goelgangalegend.com/a2a",
+      "protocolBinding": "JSONRPC",
+      "protocolVersion": "0.3"
+    }
+  ],
+  "capabilities": {
+    "streaming": false,
+    "pushNotifications": false,
+    "stateTransitionHistory": false
+  },
+  "defaultInputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "defaultOutputModes": [
+    "text/plain",
+    "application/json"
+  ],
+  "skills": [
+    {
+      "id": "property-info",
+      "name": "Property Configurations & 2026 Pricing",
+      "description": "Retrieve 2, 3, 3.5, 4 & 5 BHK RERA carpet areas, starting prices, and 12.5-acre sports academy details for Goel Ganga Legend County, Bavdhan.",
+      "tags": ["real-estate", "bavdhan", "pune", "pricing", "floor-plans"]
+    },
+    {
+      "id": "maharera-verification",
+      "name": "MahaRERA P52100054578 Verification",
+      "description": "Verify MahaRERA registration P52100054578, PMC/PMRDA sanctions, and pre-approved home loan banks.",
+      "tags": ["maharera", "legal", "compliance"]
+    }
+  ]
+}
