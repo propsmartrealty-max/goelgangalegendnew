@@ -1,0 +1,12 @@
+{
+  "$schema": "https://schemas.agentskills.io/discovery/0.2.0/schema.json",
+  "skills": [
+    {
+      "name": "property-enquiry",
+      "type": "skill-md",
+      "description": "Query 2-5 BHK configurations, 2026 pricing, MahaRERA P52100054578 compliance, and submit buyer enquiries for Goel Ganga Legend County, Bavdhan, Pune.",
+      "url": "https://www.goelgangalegend.com/.well-known/agent-skills/property-enquiry/SKILL.md",
+      "digest": "sha256:35ae3549929b29b899ac0dbc2b256ec5baeb302b8795e3c86e1bc8a4071334b2"
+    }
+  ]
+}
