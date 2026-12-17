@@ -1,6 +1,26 @@
 import os
 import re
 import json
+import html as html_lib
+
+
+def html_to_markdown(raw_html: str) -> str:
+    text = raw_html
+    text = re.sub(r'<h2[^>]*>(.*?)</h2>', r'\n## \1\n', text, flags=re.DOTALL)
+    text = re.sub(r'<h3[^>]*>(.*?)</h3>', r'\n### \1\n', text, flags=re.DOTALL)
+    text = re.sub(r'<strong[^>]*>(.*?)</strong>', r'**\1**', text, flags=re.DOTALL)
+    text = re.sub(r'<em[^>]*>(.*?)</em>', r'*\1*', text, flags=re.DOTALL)
+    text = re.sub(r'<a[^>]*href=["\']([^"\']+)["\'][^>]*>(.*?)</a>', r'[\2](\1)', text, flags=re.DOTALL)
+    text = re.sub(r'<li[^>]*>(.*?)</li>', r'- \1\n', text, flags=re.DOTALL)
+    text = re.sub(r'<tr[^>]*>(.*?)</tr>', r'| \1 |\n', text, flags=re.DOTALL)
+    text = re.sub(r'<t[hd][^>]*>(.*?)</t[hd]>', r'\1 | ', text, flags=re.DOTALL)
+    text = re.sub(r'<br\s*/?>', '\n', text)
+    text = re.sub(r'</(p|div|blockquote|table|thead|tbody|ul|ol)>', '\n\n', text)
+    text = re.sub(r'<[^>]+>', '', text)
+    text = html_lib.unescape(text)
+    text = re.sub(r'\|[ \t]+\|', '|', text)
+    text = re.sub(r'\n{3,}', '\n\n', text)
+    return text.strip()
 
 def generate_middleware():
     base_dir = "/Users/vikasyewle/goelgangalegendcounty"
@@ -178,6 +198,31 @@ def generate_middleware():
             "@graph": graph_nodes
         }
 
+        # Extract content paragraphs for Markdown negotiation
+        content_m = re.search(r'content:\s*\[([\s\S]*?)\],\s*faq:', block_text)
+        md_sections = []
+        if content_m:
+            for p_m in re.finditer(r'\'((?:[^\'\\]|\\.)*)\'', content_m.group(1)):
+                p_clean = p_m.group(1).replace("\\'", "'")
+                md_sections.append(html_to_markdown(p_clean))
+
+        md_lines = [
+            f"# {title}",
+            "",
+            f"> **Canonical URL**: {site_url}/{slug}",
+            "> **Project**: Goel Ganga Legend County, Bavdhan, Pune | **MahaRERA**: P52100054578",
+            "",
+            description,
+            "",
+            *md_sections,
+        ]
+        if faq_list:
+            md_lines.extend(["", "## Frequently Asked Questions", ""])
+            for item in faq_list:
+                md_lines.append(f"### {item['name']}")
+                md_lines.append(item["acceptedAnswer"]["text"])
+                md_lines.append("")
+
         meta_db[f"/{slug}"] = {
             "title": title,
             "description": description,
@@ -186,6 +231,7 @@ def generate_middleware():
             "image": img,
             "type": "website",
             "faqs": [{"q": item["name"], "a": item["acceptedAnswer"]["text"]} for item in faq_list[:4]],
+            "markdown": "\n".join(md_lines).strip(),
             "schema": json.dumps(schema_json)
         }
 
@@ -263,6 +309,19 @@ def generate_middleware():
             ]
         }
 
+        art_content_m = re.search(r'content:\s*`([\s\S]*?)`\s*\}', block_text)
+        art_md = html_to_markdown(art_content_m.group(1)) if art_content_m else description
+        art_md_doc = "\n".join([
+            f"# {title}",
+            "",
+            f"> **Canonical URL**: {site_url}/insights/{slug}",
+            f"> **Published**: {pub_date} | **Project**: Goel Ganga Legend County, Bavdhan | **MahaRERA**: P52100054578",
+            "",
+            description,
+            "",
+            art_md,
+        ]).strip()
+
         meta_db[f"/insights/{slug}"] = {
             "title": title,
             "description": description,
@@ -270,6 +329,7 @@ def generate_middleware():
             "canonical": f"{site_url}/insights/{slug}",
             "image": img,
             "type": "article",
+            "markdown": art_md_doc,
             "schema": json.dumps(article_schema)
         }
 
@@ -356,6 +416,32 @@ def generate_middleware():
             }
         ]
     }
+    home_md = "\n".join([
+        "# Goel Ganga Legend County, Bavdhan | 3 & 3.5 BHK ₹1.77 Cr*",
+        "",
+        f"> **Canonical URL**: {site_url}/",
+        "> **Developer**: Goel Ganga Developments (40+ Years, 40,000+ Homes)",
+        "> **MahaRERA Registration**: P52100054578",
+        "> **Address**: Sr. No. 34, NDA Road, Near Chandni Chowk, Bavdhan Budruk, Pune 411021",
+        "",
+        "4.9★ Rated 30-acre sports-first residential township in Bavdhan, Pune with 12.5 acres of dedicated sports infrastructure and 9+ international sports academies.",
+        "",
+        "## Configurations & Pricing (2026)",
+        "- **2 BHK Smart Luxury**: Starting ₹95 Lakhs*",
+        "- **3 BHK Luxe (1,124 Sq.Ft. Carpet)**: Starting ₹1.77 Cr*",
+        "- **3.5 BHK Premium (1,380 Sq.Ft. Carpet)**: Starting ₹2.10 Cr*",
+        "- **4 BHK Combined Duplex**: Starting ₹2.90 Cr*",
+        "- **5 BHK Sky Penthouse**: Starting ₹3.40 Cr*",
+        "",
+        "## International Sports Academies",
+        "- Michael Phelps Swimming Academy (Olympic-grade temperature-controlled pool)",
+        "- South United Football Academy (FIFA-standard turf)",
+        "- MS Dhoni's Tagda Raho Functional Fitness Protocol",
+        "",
+        "## Frequently Asked Questions",
+        *[f"### {item['q']}\n{item['a']}\n" for item in home_faqs],
+    ]).strip()
+
     meta_db["/"] = {
         "title": "Goel Ganga Legend County Bavdhan | 3 & 3.5 BHK ₹1.77 Cr*",
         "description": "4.9★ Rated 30-acre sports township in Bavdhan, Pune. Luxury 3 & 3.5 BHK from ₹1.77 Cr* with Michael Phelps Swimming & Dhoni's Tagda Raho. MahaRERA P52100054578.",
@@ -364,6 +450,7 @@ def generate_middleware():
         "image": f"{site_url}/hero-aerial.webp",
         "type": "website",
         "faqs": home_faqs,
+        "markdown": home_md,
         "schema": json.dumps(home_schema)
     }
 
@@ -383,6 +470,7 @@ interface PageMeta {{
   image: string;
   type: string;
   faqs?: Array<{{ q: string; a: string }}>;
+  markdown: string;
   schema?: string;
 }}
 
@@ -427,6 +515,35 @@ export const onRequest = async (context: {{ request: Request; next: () => Promis
     pathname.endsWith('.css')
   ) {{
     return context.next();
+  }}
+
+  // 2.5 Markdown for Agents Content Negotiation (Accept: text/markdown)
+  const acceptHeader = (context.request.headers.get('accept') || '').toLowerCase();
+  if (acceptHeader.includes('text/markdown')) {{
+    const meta = META_REGISTRY[pathname];
+    if (!meta) {{
+      return new Response('# 404 Not Found\\n\\nRequested route does not exist on https://www.goelgangalegend.com/.\\n', {{
+        status: 404,
+        headers: {{
+          'Content-Type': 'text/markdown; charset=utf-8',
+          'Vary': 'Accept, Accept-Encoding',
+          'X-Robots-Tag': 'noindex, nofollow',
+        }},
+      }});
+    }}
+    const approxTokens = Math.ceil(meta.markdown.length / 4);
+    return new Response(meta.markdown, {{
+      status: 200,
+      headers: {{
+        'Content-Type': 'text/markdown; charset=utf-8',
+        'Vary': 'Accept, Accept-Encoding',
+        'X-Markdown-Tokens': String(approxTokens),
+        'Content-Signal': 'ai-train=yes, search=yes, ai-input=yes',
+        'Cache-Control': 'public, max-age=3600, stale-while-revalidate=86400',
+        'X-Robots-Tag': url.hostname.endsWith('.pages.dev') ? 'noindex, nofollow' : 'index, follow',
+        'X-Edge-Origin': 'Cloudflare Pages Enterprise V8',
+      }},
+    }});
   }}
 
   // 3. Fetch the standard response from Cloudflare Pages origin
