@@ -47,6 +47,7 @@ export const onRequestGet = async (context: { request: Request }) => {
       status: 200,
       headers: {
         'Content-Type': 'text/markdown; charset=utf-8',
+        'Accept-Query': 'q',
         'Vary': 'Accept',
         'Access-Control-Allow-Origin': '*',
         'Cache-Control': 'public, max-age=3600',

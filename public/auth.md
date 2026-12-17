@@ -1,4 +1,4 @@
-# Authentication & Agent Access Policy — Goel Ganga Legend County, Bavdhan
+# auth.md — Authentication & Agent Access Policy (Goel Ganga Legend County, Bavdhan)
 
 ## Public Read-Only Endpoints (No Authentication Required)
 All informational, discovery, SEO, and property inventory endpoints for **Goel Ganga Legend County, Bavdhan, Pune** (MahaRERA `P52100054578`) are publicly accessible without credentials:
