@@ -80,8 +80,10 @@ export default function Navbar() {
             display: 'flex',
             alignItems: 'center',
             justifyContent: 'space-between',
-            gap: 'clamp(0.75rem, 2vw, 1.5rem)',
-            padding: scrolled ? '0.45rem 1.5rem' : '0.55rem 1.75rem',
+            gap: 'clamp(0.5rem, 2vw, 1.5rem)',
+            padding: scrolled
+              ? '0.4rem clamp(0.85rem, 2.5vw, 1.5rem)'
+              : '0.5rem clamp(1rem, 2.5vw, 1.75rem)',
             background: scrolled
               ? 'rgba(255, 253, 249, 0.95)'
               : 'rgba(251, 248, 243, 0.92)',
@@ -94,7 +96,7 @@ export default function Navbar() {
           }}
         >
           {/* Left - Brand */}
-          <div style={{ flexShrink: 0, display: 'flex', justifyContent: 'flex-start', alignItems: 'center' }}>
+          <div style={{ flexShrink: 1, minWidth: 0, display: 'flex', justifyContent: 'flex-start', alignItems: 'center' }}>
             <a
               href="#"
               aria-label="Goel Ganga Legend County — Home"
@@ -102,9 +104,10 @@ export default function Navbar() {
               style={{
                 display: 'flex',
                 alignItems: 'center',
+                maxWidth: '100%',
               }}
             >
-              <BrandLogo style={{ height: scrolled ? '44px' : '50px', width: 'auto', display: 'block', transition: 'height 0.3s ease' }} />
+              <BrandLogo style={{ height: scrolled ? 'clamp(34px, 5vw, 44px)' : 'clamp(38px, 5.5vw, 50px)', width: 'auto', maxWidth: '100%', display: 'block', transition: 'height 0.3s ease' }} />
             </a>
           </div>
 
@@ -179,7 +182,9 @@ export default function Navbar() {
               flexDirection: 'column',
               alignItems: 'center',
               justifyContent: 'center',
-              gap: '2rem',
+              gap: 'clamp(1.1rem, 3vh, 1.85rem)',
+              padding: '6rem 1.5rem 2.5rem',
+              overflowY: 'auto',
             }}
           >
             {navLinks.map((link, i) => (
