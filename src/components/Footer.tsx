@@ -142,9 +142,10 @@ export default function Footer() {
           {footerLinks.map((col) => (
             <div key={col.title}>
               <h2 style={{ fontSize: '0.7rem', fontWeight: 700, letterSpacing: '0.15em', textTransform: 'uppercase', color: 'var(--accent)', marginBottom: '1.25rem' }}>{col.title}</h2>
-              <div style={{ display: 'grid', gap: '0.6rem' }}>
+              <div style={{ display: 'grid', gap: '0.25rem' }}>
                 {col.links.map((link) => (
                   <a key={link.label} href={link.href} onClick={(e) => handleClick(e, link.href)}
+                    className="footer-link"
                     style={{ fontSize: '0.88rem', color: 'var(--text-white-muted)', transition: 'color 0.3s' }}
                     onMouseEnter={(e) => (e.currentTarget.style.color = 'var(--text-white)')}
                     onMouseLeave={(e) => (e.currentTarget.style.color = 'var(--text-white-muted)')}
@@ -166,11 +167,11 @@ export default function Footer() {
             </div>
             <div style={{ fontSize: '0.8rem', color: 'var(--text-white-subtle)', lineHeight: 1.6 }}>
               <div>© {new Date().getFullYear()} Goel Ganga Developments. All rights reserved.</div>
-              <div>MahaRERA Registered: <a href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)', fontWeight: 700, textDecoration: 'underline' }}>P52100054578</a> (Scan QR to verify)</div>
+              <div>MahaRERA Registered: <a href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)', fontWeight: 700, textDecoration: 'underline', display: 'inline-flex', alignItems: 'center', minHeight: 44 }}>P52100054578</a> (Scan QR to verify)</div>
             </div>
           </div>
           <button onClick={scrollTop} aria-label="Scroll to top" style={{
-            width: 40, height: 40, borderRadius: '50%',
+            width: 44, height: 44, minWidth: 44, minHeight: 44, borderRadius: '50%',
             background: 'rgba(255,255,255,0.05)', border: '1px solid var(--border-light)',
             display: 'flex', alignItems: 'center', justifyContent: 'center',
             color: 'var(--text-white-muted)', transition: 'all 0.3s',
@@ -181,31 +182,6 @@ export default function Footer() {
           >
             <ArrowUp size={16} />
           </button>
-        </div>
-
-        {/* SEO Injection Cloud */}
-        <div style={{ borderTop: '1px solid rgba(255,255,255,0.05)', paddingTop: '2rem', marginTop: '2rem' }}>
-          <div style={{ fontSize: '0.65rem', fontWeight: 800, textTransform: 'uppercase', color: 'var(--accent)', letterSpacing: '0.15em', marginBottom: '1rem', opacity: 0.6 }}>Project Metadata & Silo Index</div>
-          <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.4rem', opacity: 0.3 }}>
-            {[
-              'Pune Real Estate', 'West Pune Real Estate Market', 'luxury real estate Baner Pashan Link Road market',
-              'high end luxury Baner Pashan Link Road', 'Baner Pashan Link Road residential projects', 'properties near Baner Pashan Link Road',
-              'Goel Ganga Legend County Pune reviews', 'Goel Ganga Legend County Bavdhan price list', 'Goel Ganga Legend County Bavdhan brochure pdf',
-              'Goel Ganga Legend County Bavdhan possession', 'Goel Ganga Legend County Bavdhan photos', 'Goel Ganga Legend County Bavdhan master plan',
-              'Goel Ganga Legend County Bavdhan floor plans', 'Goel Ganga Legend County Bavdhan resale price', 'Goel Ganga Legend County Bavdhan rental yield',
-              'Goel Ganga Legend County Bavdhan location map', 'Goel Ganga Legend County Bavdhan construction update', 'Goel Ganga Legend County Bavdhan sample flat video',
-              'Goel Ganga Legend County Bavdhan virtual tour', 'Goel Ganga Legend County Bavdhan booking offers', 'Goel Ganga Legend County Bavdhan luxury project',
-              'Goel Ganga Legend County Bavdhan investment opportunity', 'Goel Ganga Legend County Bavdhan premium township', 'Goel Ganga Legend County Bavdhan gated project',
-              'Goel Ganga Legend County Bavdhan ready homes', 'Goel Ganga Legend County Bavdhan smart apartments', 'luxury flats in Bavdhan Pune',
-              'premium apartments in Bavdhan Pune', 'high rise apartments in Bavdhan', 'scenic view flats in Bavdhan', 'forest facing apartments Pune',
-              'nature homes in Bavdhan', 'premium township in Bavdhan Pune', 'modern gated community Bavdhan', 'luxury investment apartments Pune',
-              'family homes in Pune West', 'flats with modern amenities Pune', 'residential township Bavdhan', 'apartments near Chandni Chowk Pune',
-              'homes near Baner and Bavdhan', 'investment homes near Hinjewadi', 'luxury apartments near Kothrud', 'premium residences near NDA Road',
-              'flats near Pune Bangalore Highway', 'premium towers near Bavdhan hills', 'luxury homes with clubhouse Bavdhan'
-            ].map((kw) => (
-              <span key={kw} style={{ fontSize: '0.6rem', color: 'var(--text-white-subtle)' }}>{kw} · </span>
-            ))}
-          </div>
         </div>
       </div>
     </footer>

@@ -1,4 +1,3 @@
-import { motion, useScroll, useTransform } from 'framer-motion';
 import { ArrowDown, MapPin, Building, Trophy, ShieldCheck, Star } from 'lucide-react';
 
 const stats = [
@@ -8,11 +7,6 @@ const stats = [
 ];
 
 export default function Hero() {
-  const { scrollY } = useScroll();
-  const imgY = useTransform(scrollY, [0, 800], [0, 200]);
-  const textY = useTransform(scrollY, [0, 600], [0, -80]);
-  const opacity = useTransform(scrollY, [0, 500], [1, 0]);
-
   return (
     <section
       id="hero"
@@ -27,11 +21,8 @@ export default function Hero() {
         background: 'var(--bg-primary)',
       }}
     >
-      {/* Background Image with Parallax */}
-      <motion.div
-        style={{ y: imgY }}
-        className="hero-bg"
-      >
+      {/* Background Image */}
+      <div className="hero-bg">
         <img
           src="/hero-aerial.webp"
           srcSet="/hero-aerial-mobile.webp 800w, /hero-aerial.webp 1600w"
@@ -41,10 +32,10 @@ export default function Hero() {
           loading="eager"
           width={1600}
           height={900}
-          decoding="async"
+          decoding="sync"
           style={{
             width: '100%',
-            height: '120%',
+            height: '100%',
             objectFit: 'cover',
             objectPosition: 'center 40%',
             opacity: 0.38,
@@ -60,7 +51,7 @@ export default function Hero() {
           position: 'absolute', inset: 0,
           background: 'linear-gradient(to right, rgba(245,239,230,0.92) 0%, rgba(245,239,230,0.55) 55%, rgba(245,239,230,0.35) 100%)',
         }} />
-      </motion.div>
+      </div>
 
       {/* Decorative Orb */}
       <div className="orb orb-gold" style={{
@@ -70,10 +61,7 @@ export default function Hero() {
       }} />
 
       {/* Content */}
-      <motion.div
-        style={{ y: textY, opacity }}
-        className="container"
-      >
+      <div className="container">
         <div style={{ position: 'relative', zIndex: 10, maxWidth: 840 }}>
           {/* Prominent Trust, MahaRERA & Google 5-Star Rating Badges */}
           <div
@@ -96,6 +84,7 @@ export default function Hero() {
               style={{
                 display: 'inline-flex',
                 alignItems: 'center',
+                minHeight: '44px',
                 gap: '0.6rem',
                 padding: '0.55rem 1.25rem',
                 background: 'linear-gradient(135deg, rgba(16, 185, 129, 0.18) 0%, rgba(13, 21, 39, 0.95) 100%)',
@@ -124,6 +113,7 @@ export default function Hero() {
               style={{
                 display: 'inline-flex',
                 alignItems: 'center',
+                minHeight: '44px',
                 gap: '0.45rem',
                 padding: '0.55rem 1.15rem',
                 background: 'rgba(13, 21, 39, 0.85)',
@@ -219,26 +209,23 @@ export default function Hero() {
           <div
             style={{ display: 'flex', gap: '1.25rem', flexWrap: 'wrap' }}
           >
-            <motion.button 
-              whileHover={{ scale: 1.04, y: -2 }}
-              whileTap={{ scale: 0.97 }}
+            <button
+              type="button"
               onClick={() => window.dispatchEvent(new CustomEvent('openEnquiryModal'))}
               className="btn-primary"
               style={{ border: 'none', cursor: 'pointer' }}
             >
               Book VIP Site Visit
-            </motion.button>
-            <motion.a
-              whileHover={{ scale: 1.04, y: -2 }}
-              whileTap={{ scale: 0.97 }}
+            </button>
+            <a
               href="#floor-plans"
               className="btn-outline"
             >
               Explore Floor Plans
-            </motion.a>
+            </a>
           </div>
         </div>
-      </motion.div>
+      </div>
 
       {/* Floating Stats Bar */}
       <div

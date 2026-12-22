@@ -1,6 +1,5 @@
 import { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { motion, AnimatePresence } from 'framer-motion';
 import { Menu, X, Phone } from 'lucide-react';
 import BrandLogo from './BrandLogo';
 
@@ -59,10 +58,7 @@ export default function Navbar() {
 
   return (
     <>
-      <motion.header
-        initial={{ y: -100 }}
-        animate={{ y: 0 }}
-        transition={{ duration: 0.8, ease: [0.16, 1, 0.3, 1] }}
+      <header
         style={{
           position: 'fixed',
           top: scrolled ? '12px' : '20px',
@@ -72,7 +68,7 @@ export default function Navbar() {
           zIndex: 1000,
           width: 'calc(100% - clamp(1.5rem, 6vw, 4.5rem))',
           maxWidth: 'var(--container-max)',
-          transition: 'all 0.5s cubic-bezier(0.16, 1, 0.3, 1)',
+          transition: 'all 0.4s cubic-bezier(0.16, 1, 0.3, 1)',
         }}
       >
         <nav
@@ -162,87 +158,74 @@ export default function Navbar() {
             </button>
           </div>
         </nav>
-      </motion.header>
+      </header>
 
       {/* Mobile Menu */}
-      <AnimatePresence>
-        {mobileOpen && (
-          <motion.div
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            exit={{ opacity: 0 }}
-            transition={{ duration: 0.3 }}
-            style={{
-              position: 'fixed',
-              inset: 0,
-              zIndex: 999,
-              background: 'rgba(251, 248, 243, 0.98)',
-              backdropFilter: 'blur(30px)',
-              display: 'flex',
-              flexDirection: 'column',
-              alignItems: 'center',
-              justifyContent: 'center',
-              gap: 'clamp(1.1rem, 3vh, 1.85rem)',
-              padding: '6rem 1.5rem 2.5rem',
-              overflowY: 'auto',
-            }}
-          >
-            {navLinks.map((link, i) => (
-              <motion.a
-                key={link.label}
-                href={link.href}
-                onClick={(e) => { e.preventDefault(); handleClick(link.href); }}
-                initial={{ opacity: 0, y: 20 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ delay: i * 0.08 }}
-                style={{
-                  fontSize: '1.25rem',
-                  fontWeight: 700,
-                  color: 'var(--text-white)',
-                  transition: 'color 0.3s',
-                  textTransform: 'uppercase',
-                  letterSpacing: '0.15em',
-                  fontFamily: '"Outfit", sans-serif',
-                }}
-              >
-                {link.label}
-              </motion.a>
-            ))}
-            <motion.div
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ delay: 0.4 }}
-              style={{ width: '80%' }}
-            >
-              <button
-                onClick={() => {
-                  setMobileOpen(false);
-                  window.dispatchEvent(new CustomEvent('openEnquiryModal'));
-                }}
-                className="btn-primary"
-                style={{ width: '100%', justifyContent: 'center', marginTop: '1rem', border: 'none', cursor: 'pointer', padding: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}
-              >
-                <Phone size={18} />
-                ENQUIRE NOW
-              </button>
-            </motion.div>
-            <motion.div
-              initial={{ opacity: 0 }}
-              animate={{ opacity: 0.6 }}
-              transition={{ delay: 0.5 }}
+      {mobileOpen && (
+        <div
+          style={{
+            position: 'fixed',
+            inset: 0,
+            zIndex: 999,
+            background: 'rgba(251, 248, 243, 0.98)',
+            backdropFilter: 'blur(30px)',
+            display: 'flex',
+            flexDirection: 'column',
+            alignItems: 'center',
+            justifyContent: 'center',
+            gap: 'clamp(1.1rem, 3vh, 1.85rem)',
+            padding: '6rem 1.5rem 2.5rem',
+            overflowY: 'auto',
+          }}
+        >
+          {navLinks.map((link) => (
+            <a
+              key={link.label}
+              href={link.href}
+              onClick={(e) => { e.preventDefault(); handleClick(link.href); }}
               style={{
-                fontSize: '0.75rem',
+                fontSize: '1.25rem',
                 fontWeight: 700,
-                color: 'var(--text-white-muted)',
-                textAlign: 'center',
-                marginTop: '1rem'
+                color: 'var(--text-white)',
+                transition: 'color 0.3s',
+                textTransform: 'uppercase',
+                letterSpacing: '0.15em',
+                fontFamily: '"Outfit", sans-serif',
+                minHeight: '44px',
+                display: 'inline-flex',
+                alignItems: 'center',
               }}
             >
-              MahaRERA No: <a href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)', textDecoration: 'underline' }}>P52100054578</a>
-            </motion.div>
-          </motion.div>
-        )}
-      </AnimatePresence>
+              {link.label}
+            </a>
+          ))}
+          <div style={{ width: '80%', maxWidth: '340px' }}>
+            <button
+              onClick={() => {
+                setMobileOpen(false);
+                window.dispatchEvent(new CustomEvent('openEnquiryModal'));
+              }}
+              className="btn-primary"
+              style={{ width: '100%', justifyContent: 'center', marginTop: '0.5rem', border: 'none', cursor: 'pointer', padding: '1rem', display: 'flex', alignItems: 'center', gap: '0.5rem' }}
+            >
+              <Phone size={18} />
+              ENQUIRE NOW
+            </button>
+          </div>
+          <div
+            style={{
+              fontSize: '0.75rem',
+              fontWeight: 700,
+              color: 'var(--text-white-muted)',
+              textAlign: 'center',
+              marginTop: '0.5rem',
+              opacity: 0.85,
+            }}
+          >
+            MahaRERA No: <a href="https://maharera.maharashtra.gov.in/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--accent)', textDecoration: 'underline', display: 'inline-flex', alignItems: 'center', minHeight: '44px' }}>P52100054578</a>
+          </div>
+        </div>
+      )}
     </>
   );
 }
