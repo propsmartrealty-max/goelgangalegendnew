@@ -1,5 +1,4 @@
 import { useRef, useEffect, useState } from 'react';
-import { motion } from 'framer-motion';
 import { ShieldCheck, ExternalLink, QrCode, CheckCircle2 } from 'lucide-react';
 
 const counters = [
@@ -62,13 +61,7 @@ export default function Trust() {
           marginBottom: '3.5rem',
         }}>
           {counters.map((item, i) => (
-            <motion.div
-              key={i}
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true }}
-              transition={{ delay: i * 0.1, duration: 0.6 }}
-            >
+            <div key={i}>
               <div style={{
                 fontSize: 'clamp(2.2rem, 5vw, 3.2rem)',
                 fontWeight: 800,
@@ -92,16 +85,12 @@ export default function Trust() {
               }}>
                 {item.label}
               </div>
-            </motion.div>
+            </div>
           ))}
         </div>
 
         {/* Official MahaRERA & QR Code Verification Showcase */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.8, delay: 0.3 }}
+        <div
           className="glass-card-bold"
           style={{
             padding: 'clamp(1.75rem, 4vw, 2.5rem)',
@@ -196,14 +185,10 @@ export default function Trust() {
               Scan with Phone Camera to Verify
             </span>
           </div>
-        </motion.div>
+        </div>
 
         {/* Developer Badge */}
-        <motion.div
-          initial={{ opacity: 0 }}
-          whileInView={{ opacity: 1 }}
-          viewport={{ once: true }}
-          transition={{ delay: 0.5 }}
+        <div
           style={{
             textAlign: 'center',
             marginTop: 'clamp(2.5rem, 4vw, 3.5rem)',
@@ -219,7 +204,7 @@ export default function Trust() {
             By <span style={{ color: 'var(--accent)', fontWeight: 700 }}>Goel Ganga Group</span>
             {' · '}40+ Years of Excellence · 100+ Projects · Trusted by 50,000+ Families
           </p>
-        </motion.div>
+        </div>
       </div>
     </section>
   );

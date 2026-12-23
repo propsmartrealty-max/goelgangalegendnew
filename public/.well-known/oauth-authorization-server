@@ -23,5 +23,10 @@
     "client_secret_post",
     "none"
   ],
-  "service_documentation": "https://www.goelgangalegend.com/llms.txt"
+  "service_documentation": "https://www.goelgangalegend.com/llms.txt",
+  "agent_auth": {
+    "auth_md": "https://www.goelgangalegend.com/auth.md",
+    "public_read": true,
+    "supported_modes": ["anonymous", "oauth2", "oidc"]
+  }
 }
